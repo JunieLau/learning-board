@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>学习板 · Claude / GPT / 高斯泼溅</title>
   <meta name="description" content="Claude、GPT 与高斯泼溅的创意项目，一块一块钉在这块黑底的板上。">
-  <link rel="stylesheet" href="styles.css?v=2026-11-28-one-thread">
+  <link rel="stylesheet" href="styles.css?v=2026-11-30-round">
   <script>
     (function () {
       try {
@@ -24,7 +24,7 @@
   </header>
 
   <div class="local-tools">
-    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会按原发布日期从新到旧排开，桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版给 Claude 板点名收录 1 张 Ishu Agrawal 的 JS 逐帧短片 One Thread.（自称 Opus 5.6，未过 X/YouTube 工作门槛），现为 42 张，其中 6 张型号存疑。OpenAI 仍是 20 张，高斯泼溅仍是 13 张。点「查看本轮新增」会框住 Claude 板上的新卡；另外两块板这一版没有新卡。标注还留着，页面上不再显示输入框。</p>
+    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会按原发布日期从新到旧排开，桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版给 Claude 板新收 5 张已过线作品、给 OpenAI 板新收 1 张独立创作者的 GPT-6.2 Astra 作品，现为 Claude 47 张（仍含 6 张型号存疑、1 张点名收录）、OpenAI 21 张、高斯泼溅 13 张。点「查看本轮新增」会框住该板这一版的新卡。标注还留着，页面上不再显示输入框。</p>
     <div class="local-actions">
       <button type="button" id="show-cycle">查看本轮新增</button>
       <button type="button" id="arrange-date">按日期排开</button>
@@ -40,8 +40,8 @@
   </div>
 
   <nav class="board-nav" aria-label="目录">
-    <a href="#claude">Claude 学习板<small>42 张，含 1 条待核实参考、6 张型号存疑、1 张点名收录</small></a>
-    <a href="#openai">OpenAI 学习板<small>20 张：12 个社区作品，8 张官方 Showcase</small></a>
+    <a href="#claude">Claude 学习板<small>47 张，含 1 条待核实参考、6 张型号存疑、1 张点名收录</small></a>
+    <a href="#openai">OpenAI 学习板<small>21 张：13 个社区作品，8 张官方 Showcase</small></a>
     <a href="#gsplat">高斯泼溅学习板<small>13 张：开源作品、工具与可玩演示</small></a>
   </nav>
 
@@ -52,10 +52,43 @@
     <article class="card intro" data-id="intro-claude">
       <div class="meta">
         <p class="hello">Claude 学习板</p>
-        <p>42 张。其中 41 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 6 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。按原发布日期从新到旧，说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-28 点名收录 One Thread.（见本版）；上一版已新收 2 张自称 Opus 5.6 的过线作品（2026-11-28-opus56）。</p>
+        <p>47 张。其中 46 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 6 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。按原发布日期从新到旧，说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-30 新收 5 张已过线作品（见本版），其中 1 张是窗口内新作，4 张是此前因优先新型号而记下、现予补收的作品（Small Magic 在窗口内有实质更新，日期仍用首发）。</p>
       </div>
     </article>
-    <article class="card" data-id="claude-pelican-1" data-published="2026-11-26T02:32:16+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
+        <article class="card" data-id="voidlight-depths" data-published="2026-11-27T00:00:15+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener" aria-label="打开 Voidlight Depths 的原帖">
+          <img src="images/voidlight-depths/preview.jpg" alt="原帖视频封面：等距视角的废弃星舰甲板，披斗篷的星骑士提着灯笼，地面和舱壁是低分辨率的网格与洋红灯光，远处有敌人和粉紫星云。" width="1080" height="1080">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 单文件 WebGL2 游戏 · 可玩 · 源码公开</p>
+        <h2>Voidlight Depths</h2>
+        <p class="by">Kevin Ngo · @kevin_t_ngo</p>
+        <p class="when"><time datetime="2026-11-27T00:00:15+08:00">2026-11-27</time></p>
+        <p>一个 164kB 的单文件 HTML 太空地牢：废弃星舰的各层甲板，等距视角。页面一打开就会自己打，键盘、手柄或触控接过控制。没有外部素材，贴图、模型和声音都是代码生成的，引擎是手写 WebGL2，不用 Three.js。值得学的是把整局做成一条能自己玩下去的下行航线，以及各层甲板自己的主题。作者已在板上的着色器 RPG 和 Cinderwatch 是另两件作品，不和这一件重复计算。</p>
+        <p class="links">
+          <a href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener">原帖</a>
+          <a href="https://kevintngo.github.io/voidlight/" target="_blank" rel="noopener">打开演示</a>
+          <a href="https://github.com/kevintngo/voidlight" target="_blank" rel="noopener">源码</a>
+        </p>
+        <p>暂未找到公开制作教程，可从源码入手。</p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-27 00:00:15（亚洲/上海；源时间 2026-11-26T16:00:15Z），X 原帖。2026-11-28 因优先收录新型号，只记在审核表里，本轮补收。日期仍用首发，不改成补收日。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖：“I asked Fable 5.2 to make a space dungeon crawler. The game fits on a 164kB HTML file. No assets. Every texture, model, and sound is generated in code.” 仓库同一天的提交说明：自走的等距太空歌剧下行，手写 WebGL2 引擎，程序纹理、关卡、声音和音乐；可读源码和打包脚本一并公开。提交有 Co-Authored-By: Claude Fable 5.2。作者没有写用时和费用。源码里还有 18 层甲板主题、手柄和触控。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 111644，视频播放 50654，赞 1159，转发 83，引用 17，回复 78，收藏 1115。paid_partnership 为 false。仓库页面当时看到 0 星，不把星数写成传播依据。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸 164kB 和零外部素材有 demoscene 的味道，也有播客和平台来约授权。批评里有人说这是“没法维护的一堆代码”。抽样不是全量，不能写成所有人都喜欢。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。回复里有游戏平台和项目来约展示或授权，那是对方的邀请，不是原帖付费推广。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>演示页本身几乎没有说明文字。仓库未见许可证。本板打开过演示页和仓库说明，没有把整局复跑一遍，也不称审片。</p>
+          <p><b>上板判断：达标。</b>11 万曝光、过千赞，可玩且源码公开，是窗口内新的 Fable 5.2 成片。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="claude-pelican-1" data-published="2026-11-26T02:32:16+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/shneural/status/2125658847323017291" target="_blank" rel="noopener" aria-label="打开 Claude Pelican 1 发布会短片的原帖">
           <img src="images/claude-pelican-1/preview.jpg" alt="原帖视频约第 35 秒：一只白色鹈鹕骑着蓝色自行车，走在海边栏杆前的路上，背景是蓝海、满月和悬崖上的小镇。" width="1280" height="720">
@@ -439,7 +472,42 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="blender-ai-video-course" data-published="2026-11-17T00:33:20+08:00" data-audit="keep" data-audited="2026-11-25">
+        <article class="card" data-id="uno-com-escada" data-published="2026-11-17T19:06:11+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/ViktorKav/status/2122647483281015155" target="_blank" rel="noopener" aria-label="打开 Uno com Escada 的原帖">
+          <img src="images/uno-com-escada/fable-tv.jpg" alt="作者仓库官方截图：蓝色菲亚特 Uno Mille 车顶绑着铝梯，从类似电视转播的机位驶过林间赛道弯道，路边是密林和远山。" width="1600" height="900">
+        </a>
+        <figcaption>作者仓库官方截图（Fable 5.2 版本）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2（原帖） · 单文件 WebGPU 赛车 · 可玩 · 源码公开</p>
+        <h2>Uno com Escada</h2>
+        <p class="by">Victor Cavalcante · @ViktorKav</p>
+        <p class="when"><time datetime="2026-11-17T19:06:11+08:00">2026-11-17</time></p>
+        <p>作者向 Fable 5.2 要一辆车顶绑铝梯的 1996 年 Fiat Uno Mille，放在赛道上，只要一个 HTML 文件。7 小时后可以在浏览器里开：无引擎、无三维库、无外部贴图，车子、树林、天空和 1.0 发动机的声音都从代码里来，需要 WebGPU。仓库后来用同一任务又做了 Opus 5.5 和 GPT-6.2 Astra 两个对照版，分工写在仓库里；本板只在 Claude 板记这一条，不把对照版算成 OpenAI 板的新增。值得学的是把一辆很具体的国产改装箱货，当成纯代码场景的主角。</p>
+        <p class="links">
+          <a href="https://x.com/ViktorKav/status/2122647483281015155" target="_blank" rel="noopener">原帖</a>
+          <a href="https://viktorkav.com.br/apoio/uno-com-escada/fable/" target="_blank" rel="noopener">Fable 5.2 演示</a>
+          <a href="https://github.com/viktorkav/uno-com-escada" target="_blank" rel="noopener">源码（含三个版本）</a>
+          <a href="https://viktorkav.com.br/apoio/uno-com-escada/" target="_blank" rel="noopener">配套说明页</a>
+          <a href="https://viktorkav.com.br/apoio/uno-com-escada/opus/" target="_blank" rel="noopener">Opus 5.5 对照</a>
+          <a href="https://viktorkav.com.br/apoio/uno-com-escada/astra/" target="_blank" rel="noopener">GPT-6.2 Astra 对照</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-17 19:06:11（亚洲/上海；源时间 2026-11-17T11:06:11Z），X 原帖。2026-11-28 因优先新型号只记在审核表，本轮补收。日期仍用首发。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖葡语大意：向 Claude Fable 5.2 要一辆车顶有梯子的 Uno Mille 96，只要一个 HTML 文件；7 小时后得到 603 KB，无引擎、无三维库、无贴图，车子、树林、天空和 1.0 发动机的轰鸣都从代码里来，在浏览器里跑。仓库 README（本轮打开过）补充：三个版本是同一任务分别交给 Fable 5.2、Opus 5.5 和 GPT-6.2 Astra，各是一个 index.html，用 WebGPU。Fable 版用时 7 小时 12 分、高力度、视觉评审 8 轮后被打断、API 费用 347.64 美元，可玩文件 603 KB；Opus 5 小时、87.81 美元；Astra 6 小时 49 分、Ultra、371.02 美元。Fable 和 Opus 要先按“开始”，Astra 用 W 加速。目标机是 MacBook Pro M4 Max、2560×1440，更弱的机器会掉帧。原帖本身没有放演示链接，链接来自作者后来公开的仓库和配套页。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 612025，视频播放 353116，赞 9189，转发 433，引用 97，回复 341，收藏 2943。paid_partnership 为 false。仓库页面当时看到 0 星，不把星数写成传播依据。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸，有人 fork 做成那不勒斯的 Fiat 127。也有人说“这 Fable 也不是非用不可，Opus 也能做”；有人在 LinkedIn 看到未署名转载。有人觉得车很“肉”，想要手柄。抽样不是全量。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。配套页是作者自己的视频教材页，不是第三方广告。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>本卡的原作是 Fable 5.2 这一版。另外两个版本是同一项目的对照，不另开卡，也不算 OpenAI 板新增。本板打开过 Fable 演示页和仓库说明，没有在本机复跑，也不称审片。需要支持 WebGPU 的桌面浏览器。</p>
+          <p><b>上板判断：达标。</b>61 万曝光、九千余赞，可玩且源码和对照记录都公开。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="blender-ai-video-course" data-published="2026-11-17T00:33:20+08:00" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://www.youtube.com/watch?v=OO6J2w_FBnE" target="_blank" rel="noopener" aria-label="打开 Dan Kieft 课程的原片">
           <img src="images/blender-ai-video-course/anchor-hall.jpg" alt="作者配套页上的走廊场景：狭长旧楼道，日光灯，两侧掉漆的墙，地上堆着纸箱、鞋和一把伞。" width="1800" height="1005">
@@ -529,7 +597,43 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="fable-blender-walkthrough" data-published="2026-11-14T05:49:09+08:00" data-audit="keep" data-audited="2026-11-25">
+        <article class="card" data-id="small-magic" data-published="2026-11-14T21:22:09+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/BlendiByl/status/2121594536153718972" target="_blank" rel="noopener" aria-label="打开 Small Magic 的原帖">
+          <img src="images/small-magic/preview.jpg" alt="原帖视频封面：明亮的草地上，穿袍子的巫师站在可破坏的场景里，法术和碎块在空中散开，没有写实贴图，画面是纯代码搭出来的沙盒。" width="1200" height="675">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 纯代码巫师沙盒 · 可玩 · 开源</p>
+        <h2>Small Magic</h2>
+        <p class="by">Blendi · @BlendiByl</p>
+        <p class="when"><time datetime="2026-11-14T21:22:09+08:00">2026-11-14</time></p>
+        <p>一天做出的巫师沙盒，全是代码，没有三维模型或贴图，可在浏览器里玩。首发时有 7 个法术、约 1800 块可破坏的物理件。原发布是 11 月 14 日；11 月 27 日加了 Cleave，11 月 28 日可以毁掉整片草地，作者说还在 alpha。值得学的是用纯代码搭一套能破坏场景的法术，并在后来的版本里把破坏范围做大。和已上板的 Painted Valley、本轮同时收的 Oil Paint 都不是同一件作品。</p>
+        <p class="links">
+          <a href="https://x.com/BlendiByl/status/2121594536153718972" target="_blank" rel="noopener">原帖</a>
+          <a href="https://patch.gg/play/blendi/small-magic" target="_blank" rel="noopener">打开演示</a>
+          <a href="https://patch.gg/blendi/small-magic" target="_blank" rel="noopener">项目与源码页</a>
+          <a href="https://x.com/BlendiByl/status/2126227003057865207" target="_blank" rel="noopener">Cleave 更新</a>
+          <a href="https://x.com/BlendiByl/status/2126512195274232007" target="_blank" rel="noopener">毁掉草地（新版）</a>
+        </p>
+        <p>暂未找到逐步制作教程，可从公开项目页入手。</p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-14 21:22:09（亚洲/上海；源时间 2026-11-14T13:22:09Z），X 原帖。这是首次公开这款巫师沙盒的帖，演示地址已是 https://patch.gg/play/blendi/small-magic 。</p>
+          <p><b>新版日期：</b>2026-11-27 16:09:55（亚洲/上海）作者发布 Cleave 法术，该帖曝光约 284 万、赞 25108（2026-11-30 23:00 核验）。2026-11-28 11:03:10（亚洲/上海）又发“可以毁掉整片草地”，演示仍是同一地址，该帖曝光 256593，赞 4850，视频播放 112759。卡片日期仍用 11 月 14 日的首发，不改成更新日。</p>
+          <p><b>方法与工具（作者自述）：</b>首发原帖：“i used fable 5.2 to make this wizard sandbox game in 1 day。there are 7 spells right now, about 1800 physics pieces to destroy and zero 3D models or textures, it's ALL CODE, and runs in the browser. open source and playable”。后来的更新帖没有再写型号，本卡把型号依据留在首发原话，不把更新帖写成一次新的型号核验。11 月 16 日作者说过这是“退休巫师住在这片草地里”的游戏，并加过 Time Rewind。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>首发原帖曝光 1052961，赞 4707，转发 245，引用 39，回复 173，收藏 3374。paid_partnership 为 false。传播认定以首发帖为准，更新帖的数字只用来说明后续版本的影响，不把两次曝光加总。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>毁掉草地那条下，有人夸法术和打击感，也有人说破坏时会卡、问模型是不是很贵（有人猜 Tripo，作者在这条里没有回应费用）。有人建议做法术解谜或联机。抽样不是全量。</p>
+          <p><b>推广与利益：</b>原帖和两则更新的 paid_partnership 均为 false。游戏托管在 patch.gg，作者把多件作品放在这个平台上开源。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>作者说“一天做完”是首发时的说法，不能当成后来所有更新的工期。本板打开过演示页，没有把全部法术复跑一遍。11 月 27 日作者另发过一款浏览器 Rocket League，赞和曝光未过本轮工作线，不作为本卡的一部分。</p>
+          <p><b>上板判断：达标。</b>首发已过百万曝光，可玩且开源；窗口内的更新证明这是还在长的作品，但日期仍记首发。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="fable-blender-walkthrough" data-published="2026-11-14T05:49:09+08:00" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://www.youtube.com/watch?v=zVmnw-sgJPA" target="_blank" rel="noopener" aria-label="打开 Fable 5.2 接入 Blender 的视频">
           <img src="images/fable-blender-walkthrough/maxresdefault.jpg" alt="教程封面：作者指向一座白蓝相间的现代建筑群三维模型，上方写着 Copy This，下方是 Fable 5.2 和 Blender 图标。" width="1280" height="720">
@@ -802,7 +906,40 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="blender-code-film" data-published="2026-11-11T07:18:06+08:00" data-audit="recommend-removal" data-audited="2026-11-25">
+        <article class="card" data-id="oil-paint" data-published="2026-11-11T10:22:02+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/BlendiByl/status/2120341251178594532" target="_blank" rel="noopener" aria-label="打开 Oil Paint 的原帖">
+          <img src="images/oil-paint/preview.jpg" alt="原帖视频封面：厚油画笔触画出的雪地或林地，一个旅人走在风景里，树、雪和衣服都是一块块颜料，不是贴图。" width="1200" height="675">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 油画笔触场景 · 可玩 · 开源</p>
+        <h2>Oil Paint</h2>
+        <p class="by">Blendi · @BlendiByl</p>
+        <p class="when"><time datetime="2026-11-11T10:22:02+08:00">2026-11-11</time></p>
+        <p>不到一小时做出来的“厚油画”浏览器场景：每一帧大约 150 万笔触，作者称能跑到 200 fps。笔触钉在场景里，镜头移动时油画颗粒还在。演示里有极光雪岭和秋林两段路。值得学的是把笔触当成世界坐标里的 dab，而不是给成品做一层滤镜。和已上板的 Painted Valley 不是同一件作品。开源，作者后来说已收到 patch 工具箱里，作为手绘风的起点。</p>
+        <p class="links">
+          <a href="https://x.com/BlendiByl/status/2120341251178594532" target="_blank" rel="noopener">原帖</a>
+          <a href="https://patch.gg/blendi/oil-paint" target="_blank" rel="noopener">打开演示</a>
+          <a href="https://patch.gg/blendi/oil-paint/files" target="_blank" rel="noopener">源码页</a>
+        </p>
+        <p>暂未找到逐步制作教程，可从公开源码页入手。</p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-11 10:22:02（亚洲/上海；源时间 2026-11-11T02:22:02Z），X 原帖。2026-11-28 因优先新型号只记在审核表，本轮补收。日期仍用首发。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖：“i used fable 5.2 to make this "hand-painted" game in less than an hour。Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open source too!” 原帖没有直接放演示链接。项目页说明：用 three.js 把场景画成厚油画，每片叶子、树干、雪、极光和衣褶都是钉在世界里的一笔，镜头移动时颜料还在物体上；不是后期滤镜，也不能套到做好的游戏上。演示有极光雪岭和秋林两段，点击视角、WASD 移动，也可用手柄。没有声音。作者在回复里说，这基本就是直接交给 Fable 5.2，并已加进 patch 工具箱，给想做手绘风的人当起点。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 465290，视频播放 212477，赞 8018，转发 404，引用 80，回复 394，收藏 4282。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸笔触有重量、镜头移动后颗粒还在，也有人要看开源代码才信“一帧 150 万笔、200 fps”。有一条直接说：“一个角色在风景里跑，这不是游戏。” 抽样不是全量。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。作品托管在作者使用的 patch.gg。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>“不到一小时”和“200 fps”都是作者自述，本板没有复跑，也没有在本机测帧率。本板打开过演示说明页。</p>
+          <p><b>上板判断：达标。</b>46 万曝光、八千余赞，画法说得清楚，和 Painted Valley 不重复。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="blender-code-film" data-published="2026-11-11T07:18:06+08:00" data-audit="recommend-removal" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://varg.ai/how-to/skills/blender-code-film" target="_blank" rel="noopener" aria-label="打开 Blender 代码短片技能 的教程">
           <img src="images/blender-code-film/og.jpg" alt="varg 官方分享图：左侧是标题 Turn a brief into a Blender film written in Python，右侧是技能示例画面——黄昏的低多边形山谷里，一盏灯笼光球从树间升起，地上有光点，右下角标明 8 秒。" width="1200" height="630">
@@ -828,7 +965,39 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="crosstown" data-published="2026-11-11T06:27:08+08:00" data-cycle="2026-11-19" data-verification="verified" data-audit="borderline" data-audited="2026-11-25">
+        <article class="card" data-id="starry-nightrider" data-published="2026-11-11T06:35:35+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://starrynightrider.com" target="_blank" rel="noopener" aria-label="打开 Starry Nightrider 的官方页面">
+          <img src="images/starry-nightrider/og-painting.jpg" alt="游戏官方封面：梵高《星夜》风格的旋涡夜空、深色柏树和山下小镇，黄月和笔触都按原画的感觉来排，像一张可以走进去的招贴。" width="1200" height="630">
+        </a>
+        <figcaption>游戏官方封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 可进入的画中骑行 · 可玩</p>
+        <h2>Starry Nightrider</h2>
+        <p class="by">Ebby Amir · @ebbyamir</p>
+        <p class="when"><time datetime="2026-11-11T06:35:35+08:00">2026-11-11</time></p>
+        <p>把梵高《星夜》做成可以骑进去的浏览器游戏：旋涡天空一直在头顶，不是把名画贴在背景里。也可以在 VR 里骑，页面上有把光球送进塔尖的玩法。值得学的是把一幅画变成可进入的空间，而不是一张会动的壁纸。暂未找到公开源码或制作教程。</p>
+        <p class="links">
+          <a href="https://x.com/ebbyamir/status/2120284261089673376" target="_blank" rel="noopener">原帖</a>
+          <a href="https://starrynightrider.com" target="_blank" rel="noopener">打开演示</a>
+        </p>
+        <p>暂未找到公开教程或源码。</p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-11 06:35:35（亚洲/上海；源时间 2026-11-10T22:35:35Z），X 原帖。2026-11-28 因优先新型号只记在审核表，本轮补收。日期仍用首发。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖：“I turned Van Gogh riding through his Starry Night into a game with Fable 5.2。” 没有写用时、费用、是不是纯代码，也没有公开提示词。官方页写 after Vincent van Gogh · The Starry Night, 1889，并提供进入画面、VR 和排行榜。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 2001196，视频播放 851052，赞 17957，转发 2306，引用 487，回复 507，收藏 9950。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人专门写：骑进街道以后，那片旋涡天空还一直在头顶，不是把名画挂在背景里。也有人被它启发去做“能走进去的画廊”。批评里有人直接说 “Looks shitty”。抽样不是全量，不能写成所有人都喜欢。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。回复里有游戏商店来约上架，那是对方的邀请，不是原帖付费推广。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>本轮检索未找到公开源码或制作教程。本板打开过官方页，没有在 VR 里复跑，也不称审片。画作本身的权利仍属于原作体系，这是向《星夜》致敬的互动作品。</p>
+          <p><b>上板判断：达标。</b>约 200 万曝光、近 1.8 万赞，可玩，导演能直接借鉴“把画变成可进入空间”的做法。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="crosstown" data-published="2026-11-11T06:27:08+08:00" data-cycle="2026-11-19" data-verification="verified" data-audit="borderline" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://nyc.somethingbig.ai/" target="_blank" rel="noopener" aria-label="打开 CROSSTOWN 可玩页">
           <img src="images/crosstown/og.jpg" alt="CROSSTOWN 官方预览：白天的城市天际线，中央是一座很高的浅色塔楼，周围是密集的高楼。" width="1200" height="630">
@@ -1291,10 +1460,44 @@
     <article class="card intro" data-id="intro-openai">
       <div class="meta">
         <p class="hello">OpenAI 学习板</p>
-        <p>20 张。12 张是独立创作者的作品，8 张是官方 Showcase 或官方发布。按原发布日期从新到旧；其中 5 张官方作品本轮找到了作者在 X 的首发帖，按那个时间排，另外 2 张找不到日期，排在最后。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法、当天数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-25 新一轮按同一标准新增，见「查看本轮新增」。</p>
+        <p>21 张。13 张是独立创作者的作品，8 张是官方 Showcase 或官方发布。按原发布日期从新到旧；其中 5 张官方作品此前找到了作者在 X 的首发帖，按那个时间排，另外 2 张找不到日期，排在最后。2026-11-25 全板复核仍然有效。2026-11-30 新收 1 张独立创作者用已核 GPT-6.2 Astra 做的可玩作品 Cloud Pass，见「查看本轮新增」。</p>
       </div>
     </article>
-    <article class="card" data-id="saltmere" data-published="2026-11-24T15:12:11+08:00" data-cycle="2026-11-25-audit" data-verification="author-reported" data-audit="keep" data-audited="2026-11-25">
+        <article class="card" data-id="cloud-pass" data-published="2026-11-27T00:51:56+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/MengTo/status/2125995984400654658" target="_blank" rel="noopener" aria-label="打开 Cloud Pass 的原帖">
+          <img src="images/cloud-pass/preview.jpg" alt="原帖视频封面：骑手在红色摩托上沿着草坡向前，远处有城堡和翻滚的云，路边草木比远山走得更快，画面带着一点鱼眼的边缘弯曲。" width="1200" height="675">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · GPT-6.2 Astra · Three.js 无尽骑行 · 可玩 · 技能开源</p>
+        <h2>Cloud Pass</h2>
+        <p class="by">Meng To · @MengTo</p>
+        <p class="when"><time datetime="2026-11-27T00:51:56+08:00">2026-11-27</time></p>
+        <p>用 GPT-6.2 Astra 做的无尽摩托骑行：红摩托在草坡上一直开，远处城堡总也到不了。作者靠视差和鱼眼镜头做出一直向前的感觉，路段过了就把镜头挪到前面复用。演示可在浏览器里骑，鱼眼、视差、粒子和天空三套技能开源。值得学的是用镜头和场景复用，而不是真的铺一条无限之路。和已上板的 Saltmere 不是同一件作品。灵感来自他引用的一条影片，不是自己先拍的实拍片。</p>
+        <p class="links">
+          <a href="https://x.com/MengTo/status/2125995984400654658" target="_blank" rel="noopener">原帖</a>
+          <a href="https://threeui.com/cloud-pass" target="_blank" rel="noopener">打开演示</a>
+          <a href="https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-fisheye-dolly-zoom" target="_blank" rel="noopener">鱼眼技能</a>
+          <a href="https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax" target="_blank" rel="noopener">视差技能</a>
+          <a href="https://github.com/MengTo/Skills/tree/main/agent-skills/3d/ride-particles-and-clouds" target="_blank" rel="noopener">粒子与天空</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-27 00:51:56（亚洲/上海；源时间 2026-11-26T16:51:56Z），X 原帖。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖原文是 “I built an endless three.js motorcycle ride with GPT-6.2 Astra. I used parallax and fisheye camera tricks to achieve this.” 并给出演示地址，以及三个开源技能：Fisheye、Parallax、Particles & sky。另引用一条影片作为灵感。原帖没有写用时和费用，也没有把完整源码仓库和提示词一并公开。本板没有复跑这些技能。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 277033，视频播放 117367，赞 4981，转发 402，引用 40，回复 145，收藏 4920。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸路像不会结束、鱼眼在弯道上有用，也有人专门谢谢开源技能。有人问老笔记本核显能不能跑，建议做自适应画质；有人来问课程地区定价。抽样不是全量。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。作者经营 Design+Code 和 ThreeUI，也在推销 three.js 课程；本帖本身是可玩演示和开源技能，不是付费推广帖。11 月 29 日另有一条赛博朋克开车更新（曝光约 10 万、赞 1516）没有公开可玩地址，作者后来说项目超过 100MB、不好免费托管，本轮不另开卡。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>演示页是 Three.js 加载页，本板核对过地址可打开，没有长时间试玩，也不称审片。完整游戏源码没有整库公开，公开的是三套技能。</p>
+          <p><b>上板判断：达标。</b>27 万曝光、近五千赞、近五千收藏，是窗口内独立创作者用已核 GPT-6.2 Astra 做的可玩影像，技能可直接拿来学。</p>
+        </details>
+      </div>
+    </article>
+
+<article class="card" data-id="saltmere" data-published="2026-11-24T15:12:11+08:00" data-cycle="2026-11-25-audit" data-verification="author-reported" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://x.com/MengTo/status/2125125308991090749" target="_blank" rel="noopener" aria-label="打开 Saltmere 的原帖">
           <img src="images/saltmere/preview.jpg" alt="原帖视频封面：雾林溪边插着一把蓝色油纸伞，左侧大字 A closer look at the coast，右侧浮着潮差和水温两张小卡片。" width="1200" height="675">
@@ -2322,7 +2525,7 @@
   </footer>
   <script>
     (function () {
-      var expected = "2026-11-28-one-thread";
+      var expected = "2026-11-30-round";
       function check() {
         fetch("revision.json?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
           if (!res.ok) return null;
@@ -2347,6 +2550,6 @@
       });
     })();
   </script>
-  <script src="board.js?v=2026-11-28-one-thread"></script>
+  <script src="board.js?v=2026-11-30-round"></script>
 </body>
 </html>

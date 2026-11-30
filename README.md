@@ -12,7 +12,9 @@ Junie Lau 的学习 moodboard：黑底网页，每块是一个想学的项目—
 
 型号存疑规则（2026-11-25 起）：作者自称的型号还不在官方型号表里的作品，达到传播和学习门槛也可以上 Claude 板，但卡面必须有「型号存疑」徽标和一行说明（作者称的型号、官方型号表查于何时、提交里的 Co-Authored-By），标记为 `data-model-claim="unverified"`。首批 3 张：noroi-iwai、the-tea-ride、the-last-page（`records/cycles/2026-11-25-opus56.json`）。
 
-2026-11-28（`2026-11-28-one-thread`）：Claude 板点名收录 1 张 Ishu Agrawal（@ishuagra02）的 JS 逐帧短片 One Thread.。作者自称 Opus 5.6 (routed)，官方型号表仍无这一号，标「型号存疑」。2026-11-28 08:49（亚洲/上海）核验原帖曝光 15399、赞 219，未过 X/YouTube 工作门槛；Junie 看过审核后要求收录，按与 WASCAPE、Gracia F1 相同的点名写法标明限度，不假装已经过线。没通过或只写入报告的细节见 `AUDIT.md` 和 `records/cycles/2026-11-28-one-thread.json`。之后 Claude 42 张（6 张型号存疑，其中 1 张点名收录），OpenAI 20 张，高斯泼溅 13 张，合计 75 张。
+2026-11-28（`2026-11-30（`2026-11-30-round`）：72 小时例行更新。Claude 板新收 5 张已过线作品：窗口内的 Voidlight Depths（Kevin Ngo，Fable 5.2），以及此前因优先新型号而记下的 Uno com Escada、Small Magic、Oil Paint、Starry Nightrider（Small Magic 在窗口内有实质更新，卡片日期仍用 11 月 14 日首发）。OpenAI 板新收 1 张独立创作者作品 Cloud Pass（Meng To，已核 GPT-6.2 Astra）。官方型号表当天仍无 Opus 5.6，旗舰仍是 Fable 5.2 与 GPT-6.2 Astra。没通过或只写入报告的候选见 `AUDIT.md` 和 `records/cycles/2026-11-30-round.json`。之后 Claude 47 张（6 张型号存疑，其中 1 张点名收录），OpenAI 21 张，高斯泼溅 13 张，合计 81 张。
+
+2026-11-28-one-thread`）：Claude 板点名收录 1 张 Ishu Agrawal（@ishuagra02）的 JS 逐帧短片 One Thread.。作者自称 Opus 5.6 (routed)，官方型号表仍无这一号，标「型号存疑」。2026-11-28 08:49（亚洲/上海）核验原帖曝光 15399、赞 219，未过 X/YouTube 工作门槛；Junie 看过审核后要求收录，按与 WASCAPE、Gracia F1 相同的点名写法标明限度，不假装已经过线。没通过或只写入报告的细节见 `AUDIT.md` 和 `records/cycles/2026-11-28-one-thread.json`。之后 Claude 42 张（6 张型号存疑，其中 1 张点名收录），OpenAI 20 张，高斯泼溅 13 张，合计 75 张。
 
 2026-11-28（`2026-11-28-gracia-f1`）：给既有「高斯泼溅」板点名收录 1 张 Gracia AI 的 F1 拉斯维加斯大奖赛 4D 进站转播案例。它未过 X/YouTube 工作门槛，按与 WASCAPE 相同的写法标明限度，不假装已经过线。更早的公开提及已核到 Michael Rubloff 的 LinkedIn 专帖和 *This Week in 3DGS* 第 14 集。没通过的候选和原因见 `AUDIT.md` 和 `records/cycles/2026-11-28-gracia-f1.json`。本版合并时 main 已含上一版 Claude 的 2 张新卡，故 Claude 为 41 张，OpenAI 仍是 20 张，高斯泼溅现为 13 张，合计 74 张。
 
