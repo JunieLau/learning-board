@@ -1,0 +1,171 @@
+{
+  "cycle": "2026-11-30-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-11-30T23:00:00+08:00",
+  "official_model_check": {
+    "checked_at": "2026-11-30T22:54:00+08:00",
+    "sources": [
+      "https://platform.claude.com/docs/en/models/overview",
+      "https://www.anthropic.com/news",
+      "https://developers.openai.com/api/docs/models.md",
+      "https://platform.openai.com/docs/models"
+    ],
+    "claude_current": [
+      "Claude Fable 5.2 (claude-fable-5-2)",
+      "Claude Opus 5.5 (claude-opus-5-5)",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "Claude Mythos 5.2 (limited)"
+    ],
+    "opus_56": "not on official model table",
+    "openai_current_flagship": "GPT-6.2 Astra (gpt-6.2-astra)",
+    "do_not_confuse": [
+      "GPT-6 Astra",
+      "GPT-6.2 Sol",
+      "Astra Max"
+    ]
+  },
+  "news_source": "Read AI NEWS REPORTER published issues already on the box through 2026-11-30 evening. No additional message was sent to that agent.",
+  "live_counts_after": {
+    "claude": 47,
+    "openai": 21,
+    "gsplat": 13,
+    "total": 81
+  },
+  "added": [
+    {
+      "id": "voidlight-depths",
+      "board": "claude",
+      "title": "Voidlight Depths",
+      "author": "@kevin_t_ngo",
+      "url": "https://x.com/kevin_t_ngo/status/2125982976483975534",
+      "original_published_at": "2026-11-27T00:00:15+08:00",
+      "model": "Claude Fable 5.2 (author-reported; repo Co-Authored-By)",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 111644,
+        "likes": 1159,
+        "reposts": 83,
+        "replies": 78,
+        "quotes": 17,
+        "bookmarks": 1115,
+        "video_views": 50654
+      },
+      "note": "In-window. Previously deferred on 2026-11-28 for new-model priority."
+    },
+    {
+      "id": "uno-com-escada",
+      "board": "claude",
+      "title": "Uno com Escada",
+      "author": "@ViktorKav",
+      "url": "https://x.com/ViktorKav/status/2122647483281015155",
+      "original_published_at": "2026-11-17T19:06:11+08:00",
+      "model": "Claude Fable 5.2 (original post); repo also has Opus 5.5 and GPT-6.2 Astra versions, not counted separately",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 612025,
+        "likes": 9189,
+        "reposts": 433,
+        "replies": 341,
+        "quotes": 97,
+        "bookmarks": 2943,
+        "video_views": 353116
+      },
+      "note": "30-day leftover, previously listed in AUDIT.md."
+    },
+    {
+      "id": "small-magic",
+      "board": "claude",
+      "title": "Small Magic",
+      "author": "@BlendiByl",
+      "url": "https://x.com/BlendiByl/status/2121594536153718972",
+      "original_published_at": "2026-11-14T21:22:09+08:00",
+      "model": "Claude Fable 5.2 (author-reported on first post)",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 1052961,
+        "likes": 4707,
+        "reposts": 245,
+        "replies": 173,
+        "quotes": 39,
+        "bookmarks": 3374
+      },
+      "updates": [
+        {
+          "at": "2026-11-27T16:09:55+08:00",
+          "label": "Cleave",
+          "impressions": 2843884,
+          "likes": 25108
+        },
+        {
+          "at": "2026-11-28T11:03:10+08:00",
+          "label": "destroy meadow",
+          "impressions": 256593,
+          "likes": 4850,
+          "video_views": 112759
+        }
+      ],
+      "note": "30-day leftover with in-window substantial updates. Card date stays first publish."
+    },
+    {
+      "id": "oil-paint",
+      "board": "claude",
+      "title": "Oil Paint",
+      "author": "@BlendiByl",
+      "url": "https://x.com/BlendiByl/status/2120341251178594532",
+      "original_published_at": "2026-11-11T10:22:02+08:00",
+      "model": "Claude Fable 5.2 (author-reported)",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 465290,
+        "likes": 8018,
+        "reposts": 404,
+        "replies": 394,
+        "quotes": 80,
+        "bookmarks": 4282,
+        "video_views": 212477
+      },
+      "note": "30-day leftover, distinct from Painted Valley."
+    },
+    {
+      "id": "starry-nightrider",
+      "board": "claude",
+      "title": "Starry Nightrider",
+      "author": "@ebbyamir",
+      "url": "https://x.com/ebbyamir/status/2120284261089673376",
+      "original_published_at": "2026-11-11T06:35:35+08:00",
+      "model": "Claude Fable 5.2 (author-reported)",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 2001196,
+        "likes": 17957,
+        "reposts": 2306,
+        "replies": 507,
+        "quotes": 487,
+        "bookmarks": 9950,
+        "video_views": 851052
+      },
+      "note": "30-day leftover. No public source found."
+    },
+    {
+      "id": "cloud-pass",
+      "board": "openai",
+      "title": "Cloud Pass",
+      "author": "@MengTo",
+      "url": "https://x.com/MengTo/status/2125995984400654658",
+      "original_published_at": "2026-11-27T00:51:56+08:00",
+      "model": "GPT-6.2 Astra (author-reported; official model name in the original post)",
+      "metrics_at": "2026-11-30T23:00:00+08:00",
+      "metrics": {
+        "impressions": 277033,
+        "likes": 4981,
+        "reposts": 402,
+        "replies": 145,
+        "quotes": 40,
+        "bookmarks": 4920,
+        "video_views": 117367
+      },
+      "note": "In-window independent Astra work. Distinct from Saltmere."
+    }
+  ]
+}

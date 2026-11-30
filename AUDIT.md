@@ -1,3 +1,45 @@
+# 补充 · 2026-11-30（`2026-11-30-round`）：72 小时例行更新，Claude 5 张、OpenAI 1 张
+
+这是每 72 小时的例行更新，不是点名收录。窗口优先最近 3 天，回看 7 天，并补收 30 天内此前因优先新型号而记下、已经过线、板上还没有的作品。不降低传播/口碑门槛，不为凑满 5 项把未过线作品做成新卡。
+
+官方型号（2026-11-30 22:54 亚洲/上海）：再查 https://platform.claude.com/docs/en/models/overview 、https://www.anthropic.com/news 、https://developers.openai.com/api/docs/models.md 、https://platform.openai.com/docs/models 。现行公开 Claude 型号仍是 Claude Fable 5.2（claude-fable-5-2）、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5，以及有限开放的 Mythos 5.2。官方型号表和新闻室仍没有 Opus 5.6 或 claude-opus-5-6。OpenAI 旗舰仍是 GPT-6.2 Astra（gpt-6.2-astra）。不要和前代 GPT-6 Astra、GPT-6.2 Sol 混用，也没有叫 Astra Max 的官方型号。
+
+AI NEWS REPORTER 已发表到 2026-11-30 晚报的材料已在盒子上读过，本轮没有另发协作消息。新闻侧没有再给出已过线、且尚未上板的 Claude / GPT-6.2 Astra 独立成片；The Collaboration 短片用的是 Kling 4.0，不在这两块板的范围。
+
+工作线仍是本板沿用的证据标准（不是用户写死的数字）：X 曝光至少约 5 万或赞至少约 1000，或 YouTube 原作播放至少约 2 万，并同时要求学习价值和正面社区反馈，不把作者自夸、付费推广或夸大星数当成共识。
+
+- 核验时间（亚洲/上海）：官方型号表 2026-11-30 22:54；候选原帖指标与回复抽样主要在 23:00–23:05。
+- 去重：6 张新卡都不在既有三块板上。Oil Paint、Small Magic 与已上板的 Painted Valley 不是同一件作品。Uno com Escada 仓库后来还有 Opus 5.5 和 GPT-6.2 Astra 对照版，只在 Claude 板记 Fable 原作这一条，不在 OpenAI 板重复计算。Kevin Ngo 的 Voidlight Depths 与已上板的着色器 RPG、Cinderwatch 是不同项目。Meng To 的 Cloud Pass 与已上板的 Saltmere 不是同一件作品。
+- 封面：Voidlight Depths、Oil Paint、Small Magic、Cloud Pass 用原帖视频封面；Starry Nightrider 用游戏官方封面 og-painting.jpg；Uno com Escada 用作者仓库官方截图 fable-tv.jpg（Fable 5.2 版本）。几张图都查过亮度，不是近黑或空白图。
+- 之后 Claude 47 张（6 张型号存疑，其中 1 张点名收录），OpenAI 21 张（13 个社区作品，8 张官方 Showcase），高斯泼溅 13 张，合计 81 张。
+
+| 板 | id | 标题 | 原发布（亚洲/上海） | 判定 | 数据（2026-11-30 23:00） | 备注 |
+|---|---|---|---|---|---|---|
+| claude | `voidlight-depths` | Voidlight Depths | 2026-11-27T00:00:15+08:00 | 达标 | 曝光 111644，视频播放 50654，赞 1159，转发 83，引用 17，回复 78，收藏 1115 | 窗口内新作。可玩 https://kevintngo.github.io/voidlight/ ，源码 https://github.com/kevintngo/voidlight ，提交有 Co-Authored-By: Claude Fable 5.2。2026-11-28 已过线但因优先新型号未上板，本轮补收。 |
+| claude | `uno-com-escada` | Uno com Escada | 2026-11-17T19:06:11+08:00 | 达标 | 曝光 612025，视频播放 353116，赞 9189，转发 433，引用 97，回复 341，收藏 2943 | 30 天遗漏补收。可玩 https://viktorkav.com.br/apoio/uno-com-escada/fable/ ，源码 https://github.com/viktorkav/uno-com-escada 。对照版不另开卡。 |
+| claude | `small-magic` | Small Magic | 2026-11-14T21:22:09+08:00 | 达标 | 首发曝光 1052961，赞 4707，转发 245，引用 39，回复 173，收藏 3374 | 30 天遗漏补收。可玩 https://patch.gg/play/blendi/small-magic 。新版日期：2026-11-27 Cleave（曝光约 284 万、赞 25108）；2026-11-28 毁掉草地（曝光 256593、赞 4850）。卡片日期仍用首发。 |
+| claude | `oil-paint` | Oil Paint | 2026-11-11T10:22:02+08:00 | 达标 | 曝光 465290，视频播放 212477，赞 8018，转发 404，引用 80，回复 394，收藏 4282 | 30 天遗漏补收。可玩与源码：https://patch.gg/blendi/oil-paint 。与 Painted Valley 不同。 |
+| claude | `starry-nightrider` | Starry Nightrider | 2026-11-11T06:35:35+08:00 | 达标 | 曝光 2001196，视频播放 851052，赞 17957，转发 2306，引用 487，回复 507，收藏 9950 | 30 天遗漏补收。可玩 https://starrynightrider.com 。暂未找到公开源码或教程。 |
+| openai | `cloud-pass` | Cloud Pass | 2026-11-27T00:51:56+08:00 | 达标 | 曝光 277033，视频播放 117367，赞 4981，转发 402，引用 40，回复 145，收藏 4920 | 窗口内新作。作者明确写 GPT-6.2 Astra。可玩 https://threeui.com/cloud-pass ，三个技能开源。 |
+
+未作为本轮新卡、记在这里备查：
+
+| 候选 | 链接 | 原因 |
+|---|---|---|
+| Tokyo（Kevin Ngo） | https://x.com/kevin_t_ngo/status/2125288449788019168 | 2026-11-30 23:00：曝光 33290，赞 890，视频播放 13741。口碑正面，仍未过工作线，继续保留候选。 |
+| Built for Two（Chetaslua） | https://x.com/chetaslua/status/2125346298606014955 | 曝光 22287，赞 360，视频播放 11385。可玩且源码公开，传播仍不够。 |
+| Lowlight 11kB（Kevin Ngo） | https://x.com/kevin_t_ngo/status/2126584490084700569 | 2026-11-28。曝光 22849，赞 525。原帖未写型号，未过线。 |
+| Ant by Sonnet Next（Chetaslua） | https://x.com/chetaslua/status/2126710611652608348 | 曝光 28468，赞 448。未过线；型号是未官宣的 Sonnet Next。 |
+| spaceship racing（vib3coded，GPT-6.2 Astra） | https://x.com/vib3coded/status/2126738851066478899 | 曝光 12277，赞 221。正是板上要的独立 Astra 作品类型，传播不够，保留候选。 |
+| markerless mocap 教程（zer0point_eth） | https://x.com/zer0point_eth/status/2124827825756680525 | 曝光 51498，赞 543。刚过曝光线，但没有公开脚本或仓库，帖子是“收藏再做”的步骤体，本轮不上板。 |
+| GKev1n 鹈鹕骑车（自称 Opus 5.6） | https://x.com/GKev1n/status/2125114694113567093 | 曝光 138690，赞只有 263，文案是大喊碾压的营销口吻，板上已有鹈鹕主题，不把这种流量当成作品共识。 |
+| Lemo-Opuscar 转述帖 | https://x.com/shenxiankk/status/2126475409441300495 | 转述帖曝光 29651、赞 460，未过线。仓库 https://github.com/lemomo-ai/lemo-opuscar 约 2.3 万星（转述写成 21.9 万，不实），项目 9 月已创建，本轮不拿来充数。 |
+| v2video（Riley Brown） | https://x.com/rileybrown/status/2126431351914233943 | 曝光 305761，赞 3851，过线，但是多代理视频编辑工具发布，不是 Claude 或 GPT-6.2 Astra 的成片案例，不归入这两块板。 |
+| Meng To 赛博朋克开车更新 | https://x.com/MengTo/status/2126904192682033293 | 曝光 101475，赞 1516。自称 Astra 6.2，无公开可玩地址，作者说体积超过 100MB。不另开卡。 |
+| 各类模型对比演示（teddyaisi、EnvolDev 等） | 多帖 | 曝光和赞都在工作线以下，且主要是模型对打，不是独立项目。 |
+
+窗口内检索到的 Opus 5.6 / 5.5 新成片，没有同时通过传播口碑与学习价值门槛的；OpenAI 板本轮有 1 张独立创作者 Astra 作品过线。高斯泼溅板本轮不改。
+
 # 补充 · 2026-11-28（`2026-11-28-one-thread`）：Claude 板点名收录 One Thread.
 
 Junie 先发来一张中文转述截图，要求追到原文并按门槛审核。2026-11-28 01:49（亚洲/上海）核验原帖未过 X/YouTube 工作线，审核结论是不上板，并说明如需点名收录可以再定。随后 Junie 回复要收。本轮 08:49 再查原帖和官方型号表后上板：传播仍未过线，按点名收录处理，同时因型号未经官宣，标「型号存疑」。不把转述热度或点名本身写成已经达到工作门槛。高斯泼溅板本轮不动。
