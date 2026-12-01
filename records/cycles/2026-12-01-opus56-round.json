@@ -1,0 +1,201 @@
+{
+  "cycle": "2026-12-01-opus56-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-01T10:59:00+08:00",
+  "request": "Junie: 更新五条火热的claude 5.6 (find five hot new works whose authors claim Claude/Opus 5.6)",
+  "official_model_check": {
+    "checked_at": "2026-12-01T10:58:00+08:00",
+    "sources": [
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://www.anthropic.com/news"
+    ],
+    "claude_current": [
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "Claude Mythos 5.2 (limited)"
+    ],
+    "opus_56": "not on official model table",
+    "sonnet_56": "not on official model table"
+  },
+  "live_counts_after": {
+    "claude": 52,
+    "openai": 21,
+    "gsplat": 13,
+    "total": 86,
+    "claude_model_unverified": 11
+  },
+  "added": [
+    {
+      "id": "keep-warm",
+      "board": "claude",
+      "title": "Keep Warm",
+      "author": "@chetaslua",
+      "url": "https://x.com/chetaslua/status/2127470136512954771",
+      "original_published_at": "2026-12-01T02:29:41+08:00",
+      "author_claim": "Opus 5.6/Next, using Blender.",
+      "repo": "https://github.com/awesomeguy2323/keep-warm",
+      "repo_commit_coauthor": "Claude Opus 5.5",
+      "metrics_at": "2026-12-01T10:59:00+08:00",
+      "metrics": {
+        "impressions": 187379,
+        "likes": 3199,
+        "reposts": 115,
+        "quotes": 37,
+        "replies": 126,
+        "bookmarks": 1423,
+        "video_views": 86350
+      }
+    },
+    {
+      "id": "ainthropos-world",
+      "board": "claude",
+      "title": "两小时代码造出的外星世界",
+      "author": "@Ainthropos",
+      "url": "https://x.com/Ainthropos/status/2127051476904063206",
+      "original_published_at": "2026-11-29T22:46:05+08:00",
+      "author_claim": "OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS",
+      "metrics_at": "2026-12-01T10:59:00+08:00",
+      "metrics": {
+        "impressions": 168733,
+        "likes": 1505,
+        "reposts": 74,
+        "quotes": 24,
+        "replies": 121,
+        "bookmarks": 612,
+        "video_views": 70682
+      },
+      "note": "No public playable link found for this world; NACRE (itch) is a later, different work."
+    },
+    {
+      "id": "periapsis",
+      "board": "claude",
+      "title": "PERIAPSIS",
+      "author": "@gosrum",
+      "url": "https://x.com/gosrum/status/2125982268414136472",
+      "original_published_at": "2026-11-26T23:57:26+08:00",
+      "author_claim": "Opus 5.6 と思しきモデルが作ったゲーム (a game made by a model believed to be Opus 5.6)",
+      "playable": "https://periapsis.robustonian.com/",
+      "metrics_at": "2026-12-01T10:59:00+08:00",
+      "metrics": {
+        "impressions": 146185,
+        "likes": 451,
+        "reposts": 51,
+        "quotes": 35,
+        "replies": 5,
+        "bookmarks": 414,
+        "video_views": 44298
+      },
+      "note": "Passes on impressions only."
+    },
+    {
+      "id": "rsi-clawd",
+      "board": "claude",
+      "title": "Clawd 自我改进：RSI 短片",
+      "author": "@fluxxrider",
+      "url": "https://x.com/fluxxrider/status/2125639426416202093",
+      "original_published_at": "2026-11-26T01:15:06+08:00",
+      "author_claim": "Claude Opus 5.6 makes a video on RSI",
+      "metrics_at": "2026-12-01T10:59:00+08:00",
+      "metrics": {
+        "impressions": 314858,
+        "likes": 3516,
+        "reposts": 142,
+        "quotes": 43,
+        "replies": 107,
+        "bookmarks": 1098,
+        "video_views": 148702
+      },
+      "note": "Same author as The Last Boring Slide; different work."
+    },
+    {
+      "id": "don-film",
+      "board": "claude",
+      "title": "ドン！（DON!）",
+      "author": "@chetaslua",
+      "url": "https://x.com/chetaslua/status/2125590864043082001",
+      "original_published_at": "2026-11-25T22:02:08+08:00",
+      "author_claim": "One Punch Man by Opus 5.6 (author corrected to One Piece 18 minutes later)",
+      "repo": "https://github.com/ChetasLua/don-film",
+      "repo_commit_coauthor": "Claude Opus 5.5",
+      "metrics_at": "2026-12-01T10:59:00+08:00",
+      "metrics": {
+        "impressions": 179710,
+        "likes": 1055,
+        "reposts": 43,
+        "quotes": 10,
+        "replies": 88,
+        "bookmarks": 509,
+        "video_views": 78294
+      },
+      "note": "Fan work of One Piece."
+    }
+  ],
+  "not_added": {
+    "no_56_in_authors_words": [
+      {
+        "author": "@synthwavedd",
+        "id": "2126375716518252889",
+        "impressions": 379041,
+        "likes": 3276,
+        "claim": "Claude Sonnet Next"
+      },
+      {
+        "author": "@prasenx",
+        "id": "2127035541594296533",
+        "impressions": 189240,
+        "likes": 2256,
+        "claim": "routed to sonnet next"
+      },
+      {
+        "author": "@chetaslua",
+        "id": "2125533613907382396",
+        "impressions": 113550,
+        "likes": 688,
+        "claim": "what I'm calling Opus Next"
+      }
+    ],
+    "passes_bar_held_back": [
+      {
+        "author": "@chetaslua",
+        "id": "2125288009990103316",
+        "work": "bide (Danny Boy)",
+        "impressions": 65484,
+        "likes": 980,
+        "claim": "Opus 5.6 : are you crying ?"
+      }
+    ],
+    "benchmark_clips": [
+      {
+        "author": "@pr0mptcat",
+        "id": "2126671870447817084",
+        "impressions": 72794,
+        "likes": 679
+      },
+      {
+        "author": "@pr0mptcat",
+        "id": "2127084673738133825",
+        "impressions": 51272,
+        "likes": 250
+      }
+    ],
+    "recaps_of_the_last_boring_slide": [
+      "2125986784853262662",
+      "2125738432886612240",
+      "2125781282349076981",
+      "2125784465951896043",
+      "2126740850701226168",
+      "2125910807943037163",
+      "2125848255355670556"
+    ],
+    "previously_rejected_unchanged": [
+      {
+        "author": "@GKev1n",
+        "id": "2125114694113567093",
+        "impressions": 138806,
+        "likes": 263
+      }
+    ]
+  }
+}
