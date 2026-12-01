@@ -2,8 +2,8 @@
 function boot(section) {
   var KEY = "learning-board-freeform-v1-" + (section.getAttribute("data-board") || "claude");
   var OLD_KEY = "learning-board-local-v1";
-  var LAYOUT_REVISION = "2026-12-01-opus56-round";
-  var CYCLE = "2026-12-01-opus56-round";
+  var LAYOUT_REVISION = "2026-12-01-opus56-front";
+  var CYCLE = "2026-12-01-opus56-front";
   var NOTE_MAX = 2000;
   var FILE_MAX = 500000;
   var CARD_W = 280;
@@ -45,6 +45,9 @@ function boot(section) {
   }
 
   function byPublishedDesc(a, b) {
+    var aPinned = a.dataset.priority === "opus56";
+    var bPinned = b.dataset.priority === "opus56";
+    if (aPinned !== bPinned) return aPinned ? -1 : 1;
     var aUnknown = unknownDate(a);
     var bUnknown = unknownDate(b);
     if (aUnknown !== bUnknown) return aUnknown ? 1 : -1;
@@ -559,7 +562,7 @@ function boot(section) {
     arrange(dateList());
     showNewest();
     if (!persist()) return;
-    setStatus("已按发布日期排开，这一行八张放进了窗口。这次会换掉之前摆放的位置。还不会同步到其他设备。");
+    setStatus("已按推荐顺序排开，这一行八张放进了窗口。这次会换掉之前摆放的位置。还不会同步到其他设备。");
   }
 
   function exportBackup() {
@@ -632,7 +635,7 @@ function boot(section) {
     arrange(dateList());
     showNewest();
     applyCamera();
-    setStatus("这台浏览器里的自由摆放记录读不出来。没有覆盖它，先按日期排开。");
+    setStatus("这台浏览器里的自由摆放记录读不出来。没有覆盖它，先按推荐顺序排开。");
   } else {
     function takeNotes(bag) {
       if (!bag || !bag.notes) return;
@@ -670,7 +673,7 @@ function boot(section) {
       autoPlaced = true;
       loadNotice = hadSavedLayout
         ? "这次打开已按原发布日期从新到旧排开，并把这一行八张放进窗口。以前保存的摆放和视角已让位，标注还留在这台浏览器里。还不会同步到其他设备。"
-        : "已按发布日期排开，这一行八张放进了窗口，并写在这台浏览器。还不会同步到其他设备。";
+        : "已按推荐顺序排开，这一行八张放进了窗口，并写在这台浏览器。还不会同步到其他设备。";
     } else {
       var beforeCount = Object.keys(state.positions).length;
       placeMissing();

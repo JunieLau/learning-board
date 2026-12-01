@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>学习板 · Claude / GPT / 高斯泼溅</title>
   <meta name="description" content="Claude、GPT 与高斯泼溅的创意项目，一块一块钉在这块黑底的板上。">
-  <link rel="stylesheet" href="styles.css?v=2026-12-01-opus56-round">
+  <link rel="stylesheet" href="styles.css?v=2026-12-01-opus56-front">
   <script>
     (function () {
       try {
@@ -24,10 +24,10 @@
   </header>
 
   <div class="local-tools">
-    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会按原发布日期从新到旧排开，桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版只给 Claude 板新收 5 张作者自称 Opus 5.6 的作品（均为型号存疑），OpenAI 和高斯泼溅两块板没有变，现为 Claude 52 张（含 11 张型号存疑、1 张点名收录）、OpenAI 21 张、高斯泼溅 13 张。点「查看本轮新增」会框住 Claude 板这一版的 5 张新卡，另两块板这一版没有新卡。标注还留着，页面上不再显示输入框。</p>
+    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会把 Claude 板的 Opus 5.6 / Next 社区案例放在前面，同组内按首发从新到旧；其他板仍按首发从新到旧。桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版只给 Claude 板新收 3 张 Opus 5.6 社区案例，并把 14 张型号存疑的 Opus 5.6 / Next 作品集中放在最前面。现为 Claude 55 张、OpenAI 21 张、高斯泼溅 13 张。点「查看本轮新增」可框住新收的 3 张。标注还留着，页面上不再显示输入框。</p>
     <div class="local-actions">
       <button type="button" id="show-cycle">查看本轮新增</button>
-      <button type="button" id="arrange-date">按日期排开</button>
+      <button type="button" id="arrange-date">按推荐顺序排开</button>
       <button type="button" id="zoom-out" aria-label="缩小">缩小</button>
       <button type="button" id="zoom-in" aria-label="放大">放大</button>
       <button type="button" id="fit-board">看全板</button>
@@ -40,7 +40,7 @@
   </div>
 
   <nav class="board-nav" aria-label="目录">
-    <a href="#claude">Claude 学习板<small>52 张，含 1 条待核实参考、11 张型号存疑、1 张点名收录</small></a>
+    <a href="#claude">Claude 学习板<small>55 张，含 1 条待核实参考、14 张型号存疑、1 张点名收录</small></a>
     <a href="#openai">OpenAI 学习板<small>21 张：13 个社区作品，8 张官方 Showcase</small></a>
     <a href="#gsplat">高斯泼溅学习板<small>13 张：开源作品、工具与可玩演示</small></a>
   </nav>
@@ -52,10 +52,10 @@
     <article class="card intro" data-id="intro-claude">
       <div class="meta">
         <p class="hello">Claude 学习板</p>
-        <p>52 张。其中 51 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 11 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。按原发布日期从新到旧，说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-30 新收 5 张已过线作品，其中 1 张是窗口内新作，4 张是此前因优先新型号而记下、现予补收的作品（Small Magic 在窗口内有实质更新，日期仍用首发）。2026-12-01 又新收 5 张作者自称 Opus 5.6 的作品（见本版）：Keep Warm、两小时代码造出的外星世界、PERIAPSIS、Clawd 的 RSI 短片、ドン！（DON!）。它们都是型号存疑：官方型号表仍无 Opus 5.6，卡面只按作者自述记录，并写明每位作者的原话和仓库提交署名的型号。</p>
+        <p>55 张。其中 54 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 14 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。Opus 5.6 / Next 社区案例置前，组内仍按原发布日期从新到旧；说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-30 新收 5 张已过线作品，其中 1 张是窗口内新作，4 张是此前因优先新型号而记下、现予补收的作品（Small Magic 在窗口内有实质更新，日期仍用首发）。2026-12-01 又新收 5 张作者自称 Opus 5.6 的作品（见本版）：Keep Warm、两小时代码造出的外星世界、PERIAPSIS、Clawd 的 RSI 短片、ドン！（DON!）。它们都是型号存疑：官方型号表仍无 Opus 5.6，卡面只按作者自述记录，并写明每位作者的原话和仓库提交署名的型号。随后补收三件：《Opus Creates》《The Last Star》和《bide》，均附 X 原帖与核对限度。</p>
       </div>
     </article>
-    <article class="card" data-id="keep-warm" data-published="2026-12-01T02:29:41+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+    <article class="card" data-id="keep-warm" data-published="2026-12-01T02:29:41+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
         <a class="still" href="https://x.com/chetaslua/status/2127470136512954771" target="_blank" rel="noopener" aria-label="打开Keep Warm的原帖">
           <img src="images/keep-warm/preview.jpg" alt="原帖视频截帧：风雪夜里，一只毛茸茸的企鹅幼崽睁着橙色大眼睛，手边一颗发光的小星星，背景是雪地与冰岩。" width="1280" height="536">
@@ -88,7 +88,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="ainthropos-world" data-published="2026-11-29T22:46:05+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+    <article class="card" data-id="ainthropos-world" data-published="2026-11-29T22:46:05+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
         <a class="still" href="https://x.com/Ainthropos/status/2127051476904063206" target="_blank" rel="noopener" aria-label="打开两小时代码造出的外星世界的原帖">
           <img src="images/ainthropos-world/preview.jpg" alt="原帖视频截帧：仰视白色镂空钢架与环形塔组成的外星城市，天空淡蓝，右下有一块深红色的翼状结构。" width="1280" height="536">
@@ -120,40 +120,7 @@
         </details>
       </div>
     </article>
-        <article class="card" data-id="voidlight-depths" data-published="2026-11-27T00:00:15+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
-      <figure>
-        <a class="still" href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener" aria-label="打开 Voidlight Depths 的原帖">
-          <img src="images/voidlight-depths/preview.jpg" alt="原帖视频封面：等距视角的废弃星舰甲板，披斗篷的星骑士提着灯笼，地面和舱壁是低分辨率的网格与洋红灯光，远处有敌人和粉紫星云。" width="1080" height="1080">
-        </a>
-        <figcaption>原帖视频封面</figcaption>
-      </figure>
-      <div class="meta">
-        <p class="badge">独立创作者 · Claude Fable 5.2 · 单文件 WebGL2 游戏 · 可玩 · 源码公开</p>
-        <h2>Voidlight Depths</h2>
-        <p class="by">Kevin Ngo · @kevin_t_ngo</p>
-        <p class="when"><time datetime="2026-11-27T00:00:15+08:00">2026-11-27</time></p>
-        <p>一个 164kB 的单文件 HTML 太空地牢：废弃星舰的各层甲板，等距视角。页面一打开就会自己打，键盘、手柄或触控接过控制。没有外部素材，贴图、模型和声音都是代码生成的，引擎是手写 WebGL2，不用 Three.js。值得学的是把整局做成一条能自己玩下去的下行航线，以及各层甲板自己的主题。作者已在板上的着色器 RPG 和 Cinderwatch 是另两件作品，不和这一件重复计算。</p>
-        <p class="links">
-          <a href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener">原帖</a>
-          <a href="https://kevintngo.github.io/voidlight/" target="_blank" rel="noopener">打开演示</a>
-          <a href="https://github.com/kevintngo/voidlight" target="_blank" rel="noopener">源码</a>
-        </p>
-        <p>暂未找到公开制作教程，可从源码入手。</p>
-        <details class="more">
-          <summary>依据与限度</summary>
-          <p><b>原发布：</b>2026-11-27 00:00:15（亚洲/上海；源时间 2026-11-26T16:00:15Z），X 原帖。2026-11-28 因优先收录新型号，只记在审核表里，本轮补收。日期仍用首发，不改成补收日。</p>
-          <p><b>方法与工具（作者自述）：</b>原帖：“I asked Fable 5.2 to make a space dungeon crawler. The game fits on a 164kB HTML file. No assets. Every texture, model, and sound is generated in code.” 仓库同一天的提交说明：自走的等距太空歌剧下行，手写 WebGL2 引擎，程序纹理、关卡、声音和音乐；可读源码和打包脚本一并公开。提交有 Co-Authored-By: Claude Fable 5.2。作者没有写用时和费用。源码里还有 18 层甲板主题、手柄和触控。</p>
-          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 111644，视频播放 50654，赞 1159，转发 83，引用 17，回复 78，收藏 1115。paid_partnership 为 false。仓库页面当时看到 0 星，不把星数写成传播依据。</p>
-          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸 164kB 和零外部素材有 demoscene 的味道，也有播客和平台来约授权。批评里有人说这是“没法维护的一堆代码”。抽样不是全量，不能写成所有人都喜欢。</p>
-          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。回复里有游戏平台和项目来约展示或授权，那是对方的邀请，不是原帖付费推广。</p>
-          <p><b>本轮核对的限度：</b></p>
-          <p>演示页本身几乎没有说明文字。仓库未见许可证。本板打开过演示页和仓库说明，没有把整局复跑一遍，也不称审片。</p>
-          <p><b>上板判断：达标。</b>11 万曝光、过千赞，可玩且源码公开，是窗口内新的 Fable 5.2 成片。</p>
-        </details>
-      </div>
-    </article>
-
-    <article class="card" data-id="periapsis" data-published="2026-11-26T23:57:26+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+    <article class="card" data-id="periapsis" data-published="2026-11-26T23:57:26+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
         <a class="still" href="https://x.com/gosrum/status/2125982268414136472" target="_blank" rel="noopener" aria-label="打开PERIAPSIS的原帖">
           <img src="images/periapsis/preview.jpg" alt="游戏官方封面：深青色网格背景上有橙色恒星、带环的红色行星、青绿色星球和一颗探测器，一条发光轨迹弯过行星，标题 PERIAPSIS，日文副标题“借行星的重力，把探测器送到信标”。" width="1200" height="630">
@@ -185,7 +152,30 @@
         </details>
       </div>
     </article>
-<article class="card" data-id="claude-pelican-1" data-published="2026-11-26T02:32:16+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
+    <article class="card" data-id="opus-creates" data-published="2026-11-26T09:40:03+08:00" data-cycle="2026-12-01-opus56-front" data-priority="opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/RezAIT00/status/2125766502985224495" target="_blank" rel="noopener" aria-label="打开 Opus Creates｜从零写 WebGPU 渲染器的短片 的原帖">
+          <img src="images/opus-creates/preview.jpg" alt="Opus Creates 原帖视频的画面，来自公开案例索引。" width="1280" height="720">
+        </a>
+        <figcaption>公开视频截帧 · Claude Motion 索引出处</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · WebGPU 代码短片</p>
+        <h2>Opus Creates｜从零写 WebGPU 渲染器的短片</h2>
+        <p class="by">Rez · @RezAIT00</p>
+        <p class="when"><time datetime="2026-11-26T09:40:03+08:00">2026-11-26</time></p>
+        <p class="model-flag">作者在 X 原帖称 Opus 5.6 (Next)；没有可独立核验的模型 ID、完整会话或公开工程，不当成模型发布证据。 <a href="https://platform.claude.com/docs/en/models/overview" target="_blank" rel="noopener">Anthropic 官方型号表</a>截至 2026-12-01 仍只列 Opus 5.5 为最新 Opus。</p>
+        <p>约 55 秒的代码短片。作者说没有调用 Blender 或 Three.js，而是用代码构建 WebGPU 渲染器，画面和声音也由代码生成。适合拿来对照 Blender 案例：前者自己写一套渲染器，后者是让 Claude 操作一个现成工具。</p>
+        <p class="links"><a href="https://x.com/RezAIT00/status/2125766502985224495" target="_blank" rel="noopener">X 原帖</a> <a href="https://claude-motion.com/opus-5-6-videos" target="_blank" rel="noopener">带封面和传播快照的索引</a></p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>首发：</b>2026-11-26 09:40:03（北京时间）。通过 X 的官方公开嵌入重新核对作者归因。</p>
+          <p><b>方法、热度与限度：</b>X 官方公开嵌入可核到作者归因、约两小时和自写 WebGPU 的自述。12 月 1 日 19:38（北京时间）从 X 公开嵌入数据读取 2076 赞，达到热度线。没有找到可独立复跑的公开工程。</p>
+          <p><b>推广与利益：</b>只计作者原作，不以转载的互动量替代；未独立核实是否有付费推广。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="claude-pelican-1" data-published="2026-11-26T02:32:16+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/shneural/status/2125658847323017291" target="_blank" rel="noopener" aria-label="打开 Claude Pelican 1 发布会短片的原帖">
           <img src="images/claude-pelican-1/preview.jpg" alt="原帖视频约第 35 秒：一只白色鹈鹕骑着蓝色自行车，走在海边栏杆前的路上，背景是蓝海、满月和悬崖上的小镇。" width="1280" height="720">
@@ -219,7 +209,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="rsi-clawd" data-published="2026-11-26T01:15:06+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+    <article class="card" data-id="rsi-clawd" data-published="2026-11-26T01:15:06+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
         <a class="still" href="https://x.com/fluxxrider/status/2125639426416202093" target="_blank" rel="noopener" aria-label="打开Clawd 的 RSI 短片的原帖">
           <img src="images/rsi-clawd/preview.jpg" alt="原帖视频截帧：奶黄色背景下，一只红色方块形的 Clawd 站在齿轮与传送带组成的小工厂前，左右各有一位像素人物，画面左上角显示 v4 和 4.0s。" width="1280" height="720">
@@ -250,7 +240,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="the-last-boring-slide" data-published="2026-11-26T00:06:48+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
+    <article class="card" data-id="the-last-boring-slide" data-published="2026-11-26T00:06:48+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/fluxxrider/status/2125622238481371372" target="_blank" rel="noopener" aria-label="打开 The Last Boring Slide 的原帖">
           <img src="images/the-last-boring-slide/preview.jpg" alt="原帖分享卡封面：浅米色底上是 Anthropic 的橙色星标和黑色 Claude 字标，这是作者在 X 上分享的 Claude Artifact 官方预览图。" width="1138" height="640">
@@ -284,7 +274,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="don-film" data-published="2026-11-25T22:02:08+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+    <article class="card" data-id="don-film" data-published="2026-11-25T22:02:08+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
         <a class="still" href="https://x.com/chetaslua/status/2125590864043082001" target="_blank" rel="noopener" aria-label="打开ドン！（DON!）的原帖">
           <img src="images/don-film/preview.jpg" alt="原帖视频截帧：港口木栈桥上，披黑斗篷的红发男人把草帽戴到小男孩头上，背后是大船和粉色云。" width="1280" height="720">
@@ -315,7 +305,30 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="one-thread" data-published="2026-11-25T05:45:17+08:00" data-cycle="2026-11-28-one-thread" data-verification="author-reported" data-model-claim="unverified" data-audit="borderline" data-audited="2026-11-28">
+    <article class="card" data-id="the-last-star-python" data-published="2026-11-25T09:36:52+08:00" data-cycle="2026-12-01-opus56-front" data-priority="opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/LeeLinAI123/status/2125403314221142191" target="_blank" rel="noopener" aria-label="打开 The Last Star｜小机器人与最后一颗星星 的原帖">
+          <img src="images/the-last-star-python/preview.jpg" alt="The Last Star 原帖公开视频的截帧，来自署名案例索引。" width="1280" height="692">
+        </a>
+        <figcaption>公开视频截帧 · Claude Motion 索引出处</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · Python 逐帧动画</p>
+        <h2>The Last Star｜小机器人与最后一颗星星</h2>
+        <p class="by">Lee Lin · @LeeLinAI123</p>
+        <p class="when"><time datetime="2026-11-25T09:36:52+08:00">2026-11-25</time></p>
+        <p class="model-flag">作者在 X 原帖称 Claude Opus 5.6；没有可独立核验的模型 ID，也没有看到公开的工程或完整会话。 <a href="https://platform.claude.com/docs/en/models/overview" target="_blank" rel="noopener">Anthropic 官方型号表</a>截至 2026-12-01 仍只列 Opus 5.5 为最新 Opus。</p>
+        <p>约一分钟的小机器人短片，场景设在天文台。作者说每一帧都是 Python 画出来的，没有用图像或视频生成模型。和用 Blender 的《Keep Warm》放一起看，能看出“让语言模型写动画”和“让语言模型调用三维工具”是两条不同的路。</p>
+        <p class="links"><a href="https://x.com/LeeLinAI123/status/2125403314221142191" target="_blank" rel="noopener">X 原帖</a> <a href="https://claude-motion.com/opus-5-6-videos" target="_blank" rel="noopener">带封面和传播快照的索引</a></p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>首发：</b>2026-11-25 09:36:52（北京时间）。通过 X 的官方公开嵌入重新核对作者归因。</p>
+          <p><b>方法、热度与限度：</b>经 X 官方公开嵌入接口核对到作者原文；12 月 1 日 19:38（北京时间）从 X 公开嵌入数据读取 2260 赞，达到热度线。没有找到公开源码，不能独立确认逐帧生成的制作过程。</p>
+          <p><b>推广与利益：</b>只计作者原作，不以转载的互动量替代；未独立核实是否有付费推广。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="one-thread" data-published="2026-11-25T05:45:17+08:00" data-cycle="2026-11-28-one-thread" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="borderline" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/ishuagra02/status/2125345032697999523" target="_blank" rel="noopener" aria-label="打开 One Thread. 的原帖">
           <img src="images/one-thread/preview.jpg" alt="原帖视频截帧：埃及纸莎草画风格的尼罗河谷，金色螺旋太阳、星星、飞鸟和金字塔，河上有船，画面左下角标明 nub rope, cord 与 NILE VALLEY, EGYPT papyrus painting，一根红白绳子穿过画面。" width="1280" height="720">
@@ -349,7 +362,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="noroi-iwai" data-published="2026-11-25T04:53:25+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="noroi-iwai" data-published="2026-11-25T04:53:25+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://x.com/chetaslua/status/2125331978891461023" target="_blank" rel="noopener" aria-label="打开呪い / 祝い 的原帖">
           <img src="images/noroi-iwai/title-card.jpg" alt="本板自制的文字标题卡：深色底上写着呪い / 祝い、Noroi / Iwai · 114 秒同人动画，以及“本板不转载画面：片中是他人版权角色，请点开原帖观看”。" width="1280" height="720">
@@ -382,38 +395,30 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="procedural-rpg" data-published="2026-11-25T04:10:45+08:00" data-cycle="2026-11-25-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="bide-danny-boy" data-published="2026-11-25T01:58:42+08:00" data-cycle="2026-12-01-opus56-front" data-priority="opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
       <figure>
-        <a class="still" href="https://x.com/kevin_t_ngo/status/2125321244686029289" target="_blank" rel="noopener" aria-label="打开程序生成 RPG 的原帖">
-          <img src="images/procedural-rpg/preview.jpg" alt="原帖视频封面：铅笔线条画的草地上，戴帽子的小勇士站在几只蘑菇和粉色小怪中间，头顶写着它们的名字和等级。" width="1080" height="1080">
+        <a class="still" href="https://x.com/chetaslua/status/2125288009990103316" target="_blank" rel="noopener" aria-label="打开 bide｜让 Python 唱出《Danny Boy》 的原帖">
+          <img src="images/bide-danny-boy/preview.jpg" alt="作者公开剧照：两只手从画面两侧伸出，中间牵着红线。" width="1280" height="720">
         </a>
-        <figcaption>原帖视频封面</figcaption>
+        <figcaption>作者 GitHub 仓库的剧照（MIT 项目）</figcaption>
       </figure>
       <div class="meta">
-        <p class="badge">独立创作者 · Claude Fable 5.2 · 作者自述</p>
-        <h2>着色器画的开放世界 RPG</h2>
-        <p class="by">Kevin Ngo · @kevin_t_ngo</p>
-        <p class="when"><time datetime="2026-11-25T04:10:45+08:00">2026-11-25</time></p>
-        <p>浏览器里就能玩的程序生成开放世界 RPG，画面是铅笔线条和彩铅质感的草地、蘑菇和小怪。作者说没用任何素材、图像生成或 3D 建模工具，画面全是 Claude 写的代码。值得学的是先定一种手绘画风，再让程序生成去铺满整个世界。</p>
-        <p class="links">
-          <a href="https://x.com/kevin_t_ngo/status/2125321244686029289" target="_blank" rel="noopener">原帖</a>
-          <a href="https://kevintngo.github.io/procedural-rpg/" target="_blank" rel="noopener">在线试玩</a>
-          <a href="https://github.com/kevintngo/procedural-rpg" target="_blank" rel="noopener">源码（MIT）</a>
-        </p>
+        <p class="badge">型号存疑 · 独立创作者 · Python 声音合成 + WebGL2 动画</p>
+        <h2>bide｜让 Python 唱出《Danny Boy》</h2>
+        <p class="by">Chetaslua · @chetaslua</p>
+        <p class="when"><time datetime="2026-11-25T01:58:42+08:00">2026-11-25</time></p>
+        <p class="model-flag">X 帖把作品归为 Opus 5.6，但作者仓库 README 署名 Claude Opus 5.5 与子代理。两者并列，不能用来确认实际运行的模型。 <a href="https://platform.claude.com/docs/en/models/overview" target="_blank" rel="noopener">Anthropic 官方型号表</a>截至 2026-12-01 仍只列 Opus 5.5 为最新 Opus。</p>
+        <p>2 分 32 秒，19 个镜头，把母亲织的红围巾变成贯穿一生的一根线。声音用 Python 模拟声道、气息和颤音；画面用 WebGL2 逐帧重绘蜡笔和铅笔笔触。最值得拆的是怎么让每一句歌词带出一个镜头，而不是先做画面，再硬配歌。</p>
+        <p class="links"><a href="https://x.com/chetaslua/status/2125288009990103316" target="_blank" rel="noopener">X 原帖</a> <a href="https://github.com/ChetasLua/bide" target="_blank" rel="noopener">作者源码与制作说明</a> <a href="https://github.com/ChetasLua/bide/blob/main/dist/bide.html" target="_blank" rel="noopener">下载网页成片，Chrome 打开</a></p>
         <details class="more">
           <summary>依据与限度</summary>
-          <p><b>原发布：</b>2026-11-25 04:10:45（亚洲/上海），X 原帖。</p>
-          <p><b>方法与工具（作者自述）：</b>原帖说是让 Fable 5.2 做的，单个约 300kB 的 HTML，每个像素都由着色器绘制。作者在回复里说没有素材，没用图像生成器或 3D 建模工具；Fable 5.2 做得更好，Opus 5.5 也能做；首版之后他改用 Opus 5.5 加新角色、敌人和区域。</p>
-          <p><b>数据（2026-11-25 13:58 亚洲/上海 核验）：</b>原帖曝光 41271，视频播放 19411，赞 1224，转发 87，引用 13，回复 66，收藏 843。</p>
-          <p><b>社区反馈（X 回复，2026-11-25 13:56–13:57 亚洲/上海 抽样，不是全量）：</b>多数夸画风（“帽子上的铅笔线”“画风可爱”），也谢谢作者开源；有人问画风是 Fable 自己定的还是作者引导的。批评也不少：有人说文案是“AI slop”“fableslop”；有人指出页面除了 HTML 还加载 JS、CSS、字体等文件，“着色器画每个像素”也是 3D 游戏的常规做法。</p>
-          <p><b>推广与利益：</b>作者 X 简介是 fal（AI 模型平台）的 creative engineer。这条原帖没有推广链接，也没说用了 fal。</p>
-          <p><b>本轮核对的限度：</b></p>
-          <p>原帖发出后，仓库在 2026-11-25 09:59（亚洲/上海）有一次提交，说明写着改用 TypeScript 栈重建：三个职业、技能树、战利品和地下城，之后改成 GitHub Actions 自动部署。所以现在的在线版是构建后的多文件版本，不一定还是原帖说的单个 300kB 文件。没有公开提示词和花费。本板没有复跑。</p>
-          <p><b>上板判断：达标。</b>赞过千（1224），能玩、开源；但曝光只有 4.1 万，反馈里有明显批评。学的时候看画风和程序生成，不要拿它当“单文件”的证明。</p>
+          <p><b>首发：</b>2026-11-25 01:58:42（北京时间）。通过 X 的官方公开嵌入重新核对作者归因。</p>
+          <p><b>方法、热度与限度：</b>作者仓库可查，有 Python 声音、WebGL2 场景和单文件成片；本轮未复跑。README 核证署名为 5.5 与子代理，X 的说法不一致。旧轮已核原帖约 6.55 万曝光、980 赞、3.39 万视频播放（12 月 1 日 10:59 北京时间），符合曝光门槛；本轮 19:38 又从 X 公开嵌入数据读到 984 赞；该接口不提供原帖曝光。</p>
+          <p><b>推广与利益：</b>只计作者原作，不以转载的互动量替代；未独立核实是否有付费推广。</p>
         </details>
       </div>
     </article>
-    <article class="card" data-id="the-tea-ride" data-published="2026-11-24T23:40:57+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="the-tea-ride" data-published="2026-11-24T23:40:57+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://x.com/chetaslua/status/2125253343480275008" target="_blank" rel="noopener" aria-label="打开 The Tea Ride 的原帖">
           <img src="images/the-tea-ride/preview.jpg" alt="原帖视频封面：黄昏的湖面上漂着许多纸灯笼，一个年轻人骑着一只大鹈鹕飞过，远处是热气球、红瓦小镇和一座塔。" width="1920" height="1080">
@@ -445,7 +450,7 @@
         </details>
       </div>
     </article>
-    <article class="card" data-id="the-last-page" data-published="2026-11-24T21:53:06+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="the-last-page" data-published="2026-11-24T21:53:06+08:00" data-cycle="2026-11-25-opus56" data-verification="author-reported" data-priority="opus56" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://x.com/chetaslua/status/2125226204764733481" target="_blank" rel="noopener" aria-label="打开 The Last Page 的原帖">
           <img src="images/the-last-page/preview.jpg" alt="原帖视频封面：淡黄天空和云层里，一只由书页碎片组成的白色大鸟展翅飞起，纸片在身后飘散。" width="2048" height="1152">
@@ -474,6 +479,69 @@
           <p>型号：作者原帖写 Opus 5.6，自己又说是从 Opus 5.5 extra 路由来的，提交署名是 Claude Opus 5.5，官方型号表没有 Opus 5.6。只能写成“作者自称”。</p>
           <p>本板没有复跑，也没有核对渲染用时。</p>
           <p><b>上板判断：收录（型号存疑）。</b>近 29 万曝光、三千多赞，提示词和镜头说明公开，是这三张里方法最完整的；型号说法有争议。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="voidlight-depths" data-published="2026-11-27T00:00:15+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+      <figure>
+        <a class="still" href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener" aria-label="打开 Voidlight Depths 的原帖">
+          <img src="images/voidlight-depths/preview.jpg" alt="原帖视频封面：等距视角的废弃星舰甲板，披斗篷的星骑士提着灯笼，地面和舱壁是低分辨率的网格与洋红灯光，远处有敌人和粉紫星云。" width="1080" height="1080">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 单文件 WebGL2 游戏 · 可玩 · 源码公开</p>
+        <h2>Voidlight Depths</h2>
+        <p class="by">Kevin Ngo · @kevin_t_ngo</p>
+        <p class="when"><time datetime="2026-11-27T00:00:15+08:00">2026-11-27</time></p>
+        <p>一个 164kB 的单文件 HTML 太空地牢：废弃星舰的各层甲板，等距视角。页面一打开就会自己打，键盘、手柄或触控接过控制。没有外部素材，贴图、模型和声音都是代码生成的，引擎是手写 WebGL2，不用 Three.js。值得学的是把整局做成一条能自己玩下去的下行航线，以及各层甲板自己的主题。作者已在板上的着色器 RPG 和 Cinderwatch 是另两件作品，不和这一件重复计算。</p>
+        <p class="links">
+          <a href="https://x.com/kevin_t_ngo/status/2125982976483975534" target="_blank" rel="noopener">原帖</a>
+          <a href="https://kevintngo.github.io/voidlight/" target="_blank" rel="noopener">打开演示</a>
+          <a href="https://github.com/kevintngo/voidlight" target="_blank" rel="noopener">源码</a>
+        </p>
+        <p>暂未找到公开制作教程，可从源码入手。</p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-27 00:00:15（亚洲/上海；源时间 2026-11-26T16:00:15Z），X 原帖。2026-11-28 因优先收录新型号，只记在审核表里，本轮补收。日期仍用首发，不改成补收日。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖：“I asked Fable 5.2 to make a space dungeon crawler. The game fits on a 164kB HTML file. No assets. Every texture, model, and sound is generated in code.” 仓库同一天的提交说明：自走的等距太空歌剧下行，手写 WebGL2 引擎，程序纹理、关卡、声音和音乐；可读源码和打包脚本一并公开。提交有 Co-Authored-By: Claude Fable 5.2。作者没有写用时和费用。源码里还有 18 层甲板主题、手柄和触控。</p>
+          <p><b>数据（2026-11-30 23:00 亚洲/上海 核验）：</b>原帖曝光 111644，视频播放 50654，赞 1159，转发 83，引用 17，回复 78，收藏 1115。paid_partnership 为 false。仓库页面当时看到 0 星，不把星数写成传播依据。</p>
+          <p><b>社区反馈（X 回复，2026-11-30 23:00 亚洲/上海 抽样，不是全量）：</b>有人夸 164kB 和零外部素材有 demoscene 的味道，也有播客和平台来约授权。批评里有人说这是“没法维护的一堆代码”。抽样不是全量，不能写成所有人都喜欢。</p>
+          <p><b>推广与利益：</b>原帖 paid_partnership 为 false。回复里有游戏平台和项目来约展示或授权，那是对方的邀请，不是原帖付费推广。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>演示页本身几乎没有说明文字。仓库未见许可证。本板打开过演示页和仓库说明，没有把整局复跑一遍，也不称审片。</p>
+          <p><b>上板判断：达标。</b>11 万曝光、过千赞，可玩且源码公开，是窗口内新的 Fable 5.2 成片。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="procedural-rpg" data-published="2026-11-25T04:10:45+08:00" data-cycle="2026-11-25-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-25">
+      <figure>
+        <a class="still" href="https://x.com/kevin_t_ngo/status/2125321244686029289" target="_blank" rel="noopener" aria-label="打开程序生成 RPG 的原帖">
+          <img src="images/procedural-rpg/preview.jpg" alt="原帖视频封面：铅笔线条画的草地上，戴帽子的小勇士站在几只蘑菇和粉色小怪中间，头顶写着它们的名字和等级。" width="1080" height="1080">
+        </a>
+        <figcaption>原帖视频封面</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">独立创作者 · Claude Fable 5.2 · 作者自述</p>
+        <h2>着色器画的开放世界 RPG</h2>
+        <p class="by">Kevin Ngo · @kevin_t_ngo</p>
+        <p class="when"><time datetime="2026-11-25T04:10:45+08:00">2026-11-25</time></p>
+        <p>浏览器里就能玩的程序生成开放世界 RPG，画面是铅笔线条和彩铅质感的草地、蘑菇和小怪。作者说没用任何素材、图像生成或 3D 建模工具，画面全是 Claude 写的代码。值得学的是先定一种手绘画风，再让程序生成去铺满整个世界。</p>
+        <p class="links">
+          <a href="https://x.com/kevin_t_ngo/status/2125321244686029289" target="_blank" rel="noopener">原帖</a>
+          <a href="https://kevintngo.github.io/procedural-rpg/" target="_blank" rel="noopener">在线试玩</a>
+          <a href="https://github.com/kevintngo/procedural-rpg" target="_blank" rel="noopener">源码（MIT）</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-25 04:10:45（亚洲/上海），X 原帖。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖说是让 Fable 5.2 做的，单个约 300kB 的 HTML，每个像素都由着色器绘制。作者在回复里说没有素材，没用图像生成器或 3D 建模工具；Fable 5.2 做得更好，Opus 5.5 也能做；首版之后他改用 Opus 5.5 加新角色、敌人和区域。</p>
+          <p><b>数据（2026-11-25 13:58 亚洲/上海 核验）：</b>原帖曝光 41271，视频播放 19411，赞 1224，转发 87，引用 13，回复 66，收藏 843。</p>
+          <p><b>社区反馈（X 回复，2026-11-25 13:56–13:57 亚洲/上海 抽样，不是全量）：</b>多数夸画风（“帽子上的铅笔线”“画风可爱”），也谢谢作者开源；有人问画风是 Fable 自己定的还是作者引导的。批评也不少：有人说文案是“AI slop”“fableslop”；有人指出页面除了 HTML 还加载 JS、CSS、字体等文件，“着色器画每个像素”也是 3D 游戏的常规做法。</p>
+          <p><b>推广与利益：</b>作者 X 简介是 fal（AI 模型平台）的 creative engineer。这条原帖没有推广链接，也没说用了 fal。</p>
+          <p><b>本轮核对的限度：</b></p>
+          <p>原帖发出后，仓库在 2026-11-25 09:59（亚洲/上海）有一次提交，说明写着改用 TypeScript 栈重建：三个职业、技能树、战利品和地下城，之后改成 GitHub Actions 自动部署。所以现在的在线版是构建后的多文件版本，不一定还是原帖说的单个 300kB 文件。没有公开提示词和花费。本板没有复跑。</p>
+          <p><b>上板判断：达标。</b>赞过千（1224），能玩、开源；但曝光只有 4.1 万，反馈里有明显批评。学的时候看画风和程序生成，不要拿它当“单文件”的证明。</p>
         </details>
       </div>
     </article>
@@ -631,7 +699,7 @@
         </details>
       </div>
     </article>
-        <article class="card" data-id="uno-com-escada" data-published="2026-11-17T19:06:11+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+    <article class="card" data-id="uno-com-escada" data-published="2026-11-17T19:06:11+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
       <figure>
         <a class="still" href="https://x.com/ViktorKav/status/2122647483281015155" target="_blank" rel="noopener" aria-label="打开 Uno com Escada 的原帖">
           <img src="images/uno-com-escada/fable-tv.jpg" alt="作者仓库官方截图：蓝色菲亚特 Uno Mille 车顶绑着铝梯，从类似电视转播的机位驶过林间赛道弯道，路边是密林和远山。" width="1600" height="900">
@@ -665,8 +733,7 @@
         </details>
       </div>
     </article>
-
-<article class="card" data-id="blender-ai-video-course" data-published="2026-11-17T00:33:20+08:00" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="blender-ai-video-course" data-published="2026-11-17T00:33:20+08:00" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://www.youtube.com/watch?v=OO6J2w_FBnE" target="_blank" rel="noopener" aria-label="打开 Dan Kieft 课程的原片">
           <img src="images/blender-ai-video-course/anchor-hall.jpg" alt="作者配套页上的走廊场景：狭长旧楼道，日光灯，两侧掉漆的墙，地上堆着纸箱、鞋和一把伞。" width="1800" height="1005">
@@ -756,7 +823,7 @@
         </details>
       </div>
     </article>
-        <article class="card" data-id="small-magic" data-published="2026-11-14T21:22:09+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+    <article class="card" data-id="small-magic" data-published="2026-11-14T21:22:09+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
       <figure>
         <a class="still" href="https://x.com/BlendiByl/status/2121594536153718972" target="_blank" rel="noopener" aria-label="打开 Small Magic 的原帖">
           <img src="images/small-magic/preview.jpg" alt="原帖视频封面：明亮的草地上，穿袍子的巫师站在可破坏的场景里，法术和碎块在空中散开，没有写实贴图，画面是纯代码搭出来的沙盒。" width="1200" height="675">
@@ -791,8 +858,7 @@
         </details>
       </div>
     </article>
-
-<article class="card" data-id="fable-blender-walkthrough" data-published="2026-11-14T05:49:09+08:00" data-audit="keep" data-audited="2026-11-25">
+    <article class="card" data-id="fable-blender-walkthrough" data-published="2026-11-14T05:49:09+08:00" data-audit="keep" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://www.youtube.com/watch?v=zVmnw-sgJPA" target="_blank" rel="noopener" aria-label="打开 Fable 5.2 接入 Blender 的视频">
           <img src="images/fable-blender-walkthrough/maxresdefault.jpg" alt="教程封面：作者指向一座白蓝相间的现代建筑群三维模型，上方写着 Copy This，下方是 Fable 5.2 和 Blender 图标。" width="1280" height="720">
@@ -1065,7 +1131,7 @@
         </details>
       </div>
     </article>
-        <article class="card" data-id="oil-paint" data-published="2026-11-11T10:22:02+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+    <article class="card" data-id="oil-paint" data-published="2026-11-11T10:22:02+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
       <figure>
         <a class="still" href="https://x.com/BlendiByl/status/2120341251178594532" target="_blank" rel="noopener" aria-label="打开 Oil Paint 的原帖">
           <img src="images/oil-paint/preview.jpg" alt="原帖视频封面：厚油画笔触画出的雪地或林地，一个旅人走在风景里，树、雪和衣服都是一块块颜料，不是贴图。" width="1200" height="675">
@@ -1097,8 +1163,7 @@
         </details>
       </div>
     </article>
-
-<article class="card" data-id="blender-code-film" data-published="2026-11-11T07:18:06+08:00" data-audit="recommend-removal" data-audited="2026-11-25">
+    <article class="card" data-id="blender-code-film" data-published="2026-11-11T07:18:06+08:00" data-audit="recommend-removal" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://varg.ai/how-to/skills/blender-code-film" target="_blank" rel="noopener" aria-label="打开 Blender 代码短片技能 的教程">
           <img src="images/blender-code-film/og.jpg" alt="varg 官方分享图：左侧是标题 Turn a brief into a Blender film written in Python，右侧是技能示例画面——黄昏的低多边形山谷里，一盏灯笼光球从树间升起，地上有光点，右下角标明 8 秒。" width="1200" height="630">
@@ -1124,7 +1189,7 @@
         </details>
       </div>
     </article>
-        <article class="card" data-id="starry-nightrider" data-published="2026-11-11T06:35:35+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
+    <article class="card" data-id="starry-nightrider" data-published="2026-11-11T06:35:35+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
       <figure>
         <a class="still" href="https://starrynightrider.com" target="_blank" rel="noopener" aria-label="打开 Starry Nightrider 的官方页面">
           <img src="images/starry-nightrider/og-painting.jpg" alt="游戏官方封面：梵高《星夜》风格的旋涡夜空、深色柏树和山下小镇，黄月和笔触都按原画的感觉来排，像一张可以走进去的招贴。" width="1200" height="630">
@@ -1155,8 +1220,7 @@
         </details>
       </div>
     </article>
-
-<article class="card" data-id="crosstown" data-published="2026-11-11T06:27:08+08:00" data-cycle="2026-11-19" data-verification="verified" data-audit="borderline" data-audited="2026-11-25">
+    <article class="card" data-id="crosstown" data-published="2026-11-11T06:27:08+08:00" data-cycle="2026-11-19" data-verification="verified" data-audit="borderline" data-audited="2026-11-25">
       <figure>
         <a class="still" href="https://nyc.somethingbig.ai/" target="_blank" rel="noopener" aria-label="打开 CROSSTOWN 可玩页">
           <img src="images/crosstown/og.jpg" alt="CROSSTOWN 官方预览：白天的城市天际线，中央是一座很高的浅色塔楼，周围是密集的高楼。" width="1200" height="630">
@@ -2684,7 +2748,7 @@
   </footer>
   <script>
     (function () {
-      var expected = "2026-12-01-opus56-round";
+      var expected = "2026-12-01-opus56-front";
       function check() {
         fetch("revision.json?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
           if (!res.ok) return null;
@@ -2709,6 +2773,6 @@
       });
     })();
   </script>
-  <script src="board.js?v=2026-12-01-opus56-round"></script>
+  <script src="board.js?v=2026-12-01-opus56-front"></script>
 </body>
 </html>

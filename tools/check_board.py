@@ -25,12 +25,16 @@ for sec in soup.select('section.board-view'):
     counts[b] = len(arts)
     def key(a):
         unk = (not a.get('data-published')) or a.get('data-date-precision') == 'unknown'
-        return (unk, '' if unk else a['data-published'])
-    known = [a['data-published'] for a in arts if not key(a)[0]]
-    if known != sorted(known, reverse=True): err(f'{b}: not newest-first in static HTML')
+        return (a.get('data-priority') != 'opus56', unk, '' if unk else a['data-published'])
+    for priority in (False, True):
+        known = [key(a)[2] for a in arts if key(a)[:2] == (priority, False)]
+        if known != sorted(known, reverse=True): err(f'{b}: not newest-first within group in static HTML')
+    priority_flags = [key(a)[0] for a in arts]
+    if priority_flags != sorted(priority_flags): err(f'{b}: priority cards are not first')
+    if b != 'claude' and not all(priority_flags): err(f'{b}: only Claude can contain Opus priority cards')
     seen_unknown = False
     for a in arts:
-        if key(a)[0]: seen_unknown = True
+        if key(a)[1]: seen_unknown = True
         elif seen_unknown: err(f'{b}: dated card after unknown-date card: {a["data-id"]}')
         cid = a['data-id']
         if cid in ids: err(f'duplicate id {cid}')
@@ -63,7 +67,7 @@ httpd = http.server.ThreadingHTTPServer(('127.0.0.1', port), handler)
 threading.Thread(target=httpd.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{port}/index.html'
 with sync_playwright() as p:
-    br = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+    br = p.chromium.launch(executable_path=next((p for p in ('/usr/bin/google-chrome','/usr/bin/chromium') if os.path.exists(p)), None), args=['--no-sandbox'])
     # static fallback (no JS)
     ctx = br.new_context(java_script_enabled=False, viewport={'width': 1600, 'height': 1000})
     pg = ctx.new_page()
@@ -95,7 +99,7 @@ with sync_playwright() as p:
             if st.get('revision') != rev: err(f'{label} {b}: stored revision {st.get("revision")}')
             print(label, b, 'first-row', [x[0] for x in pos[:8]], 'visible', info['vis'])
         # cycle framing on each board
-        for b, want in (('claude', 'keep-warm'), ('openai', None), ('gsplat', None)):
+        for b, want in (('claude', 'opus-creates'), ('openai', None), ('gsplat', None)):
             pg.goto(base + '#' + b); pg.wait_for_timeout(800)
             pg.click('#show-cycle'); pg.wait_for_timeout(500)
             h = pg.evaluate('location.hash')

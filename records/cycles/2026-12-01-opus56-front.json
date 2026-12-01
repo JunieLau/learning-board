@@ -1,0 +1,50 @@
+{
+  "cycle": "2026-12-01-opus56-front",
+  "timezone": "Asia/Shanghai",
+  "model_status": "author attribution only; Opus 5.6 not on the official public catalog",
+  "live_counts_after": {
+    "claude": 55,
+    "claude_model_unverified": 14,
+    "openai": 21,
+    "gsplat": 13
+  },
+  "priority_ids": [
+    "keep-warm",
+    "ainthropos-world",
+    "periapsis",
+    "opus-creates",
+    "claude-pelican-1",
+    "rsi-clawd",
+    "the-last-boring-slide",
+    "don-film",
+    "the-last-star-python",
+    "one-thread",
+    "noroi-iwai",
+    "bide-danny-boy",
+    "the-tea-ride",
+    "the-last-page"
+  ],
+  "added": [
+    {
+      "id": "bide-danny-boy",
+      "title": "bide｜让 Python 唱出《Danny Boy》",
+      "date": "2026-11-25T01:58:42+08:00",
+      "url": "https://x.com/chetaslua/status/2125288009990103316",
+      "proof": "作者仓库可查，有 Python 声音、WebGL2 场景和单文件成片；本轮未复跑。README 核证署名为 5.5 与子代理，X 的说法不一致。旧轮已核原帖约 6.55 万曝光、980 赞、3.39 万视频播放（12 月 1 日 10:59 北京时间），符合曝光门槛；本轮 19:38 又从 X 公开嵌入数据读到 984 赞；该接口不提供原帖曝光。"
+    },
+    {
+      "id": "opus-creates",
+      "title": "Opus Creates｜从零写 WebGPU 渲染器的短片",
+      "date": "2026-11-26T09:40:03+08:00",
+      "url": "https://x.com/RezAIT00/status/2125766502985224495",
+      "proof": "X 官方公开嵌入可核到作者归因、约两小时和自写 WebGPU 的自述。12 月 1 日 19:38（北京时间）从 X 公开嵌入数据读取 2076 赞，达到热度线。没有找到可独立复跑的公开工程。"
+    },
+    {
+      "id": "the-last-star-python",
+      "title": "The Last Star｜小机器人与最后一颗星星",
+      "date": "2026-11-25T09:36:52+08:00",
+      "url": "https://x.com/LeeLinAI123/status/2125403314221142191",
+      "proof": "经 X 官方公开嵌入接口核对到作者原文；12 月 1 日 19:38（北京时间）从 X 公开嵌入数据读取 2260 赞，达到热度线。没有找到公开源码，不能独立确认逐帧生成的制作过程。"
+    }
+  ]
+}
