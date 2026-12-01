@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>学习板 · Claude / GPT / 高斯泼溅</title>
   <meta name="description" content="Claude、GPT 与高斯泼溅的创意项目，一块一块钉在这块黑底的板上。">
-  <link rel="stylesheet" href="styles.css?v=2026-11-30-round">
+  <link rel="stylesheet" href="styles.css?v=2026-12-01-opus56-round">
   <script>
     (function () {
       try {
@@ -24,7 +24,7 @@
   </header>
 
   <div class="local-tools">
-    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会按原发布日期从新到旧排开，桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版给 Claude 板新收 5 张已过线作品、给 OpenAI 板新收 1 张独立创作者的 GPT-6.2 Astra 作品，现为 Claude 47 张（仍含 6 张型号存疑、1 张点名收录）、OpenAI 21 张、高斯泼溅 13 张。点「查看本轮新增」会框住该板这一版的新卡。标注还留着，页面上不再显示输入框。</p>
+    <p class="local-explain">上方目录分成 Claude、OpenAI 和高斯泼溅三块学习板，点一下就换。地址用 #claude、#openai 或 #gsplat，不带记号时打开 Claude。可以拖动、平移和缩放。每次内容更新后，第一次打开会按原发布日期从新到旧排开，桌面窗口里一行八张内容卡同时可见，说明卡单独占上面一行。板上不足八张时，就按实际张数排在这一行，空位留空，不拿说明卡凑数。没有脚本时也会按这个行列排，不会把说明卡算进八张里。同一版里再拖动，仍留在这台浏览器，三块板分开记。每张卡右下角有一个小开关：默认滑块在左边，是未学；滑到右边，变成已学，卡片会稍稍变淡。只记在这台浏览器里，不会同步。这一版只给 Claude 板新收 5 张作者自称 Opus 5.6 的作品（均为型号存疑），OpenAI 和高斯泼溅两块板没有变，现为 Claude 52 张（含 11 张型号存疑、1 张点名收录）、OpenAI 21 张、高斯泼溅 13 张。点「查看本轮新增」会框住 Claude 板这一版的 5 张新卡，另两块板这一版没有新卡。标注还留着，页面上不再显示输入框。</p>
     <div class="local-actions">
       <button type="button" id="show-cycle">查看本轮新增</button>
       <button type="button" id="arrange-date">按日期排开</button>
@@ -40,7 +40,7 @@
   </div>
 
   <nav class="board-nav" aria-label="目录">
-    <a href="#claude">Claude 学习板<small>47 张，含 1 条待核实参考、6 张型号存疑、1 张点名收录</small></a>
+    <a href="#claude">Claude 学习板<small>52 张，含 1 条待核实参考、11 张型号存疑、1 张点名收录</small></a>
     <a href="#openai">OpenAI 学习板<small>21 张：13 个社区作品，8 张官方 Showcase</small></a>
     <a href="#gsplat">高斯泼溅学习板<small>13 张：开源作品、工具与可玩演示</small></a>
   </nav>
@@ -52,7 +52,72 @@
     <article class="card intro" data-id="intro-claude">
       <div class="meta">
         <p class="hello">Claude 学习板</p>
-        <p>47 张。其中 46 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 6 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。按原发布日期从新到旧，说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-30 新收 5 张已过线作品（见本版），其中 1 张是窗口内新作，4 张是此前因优先新型号而记下、现予补收的作品（Small Magic 在窗口内有实质更新，日期仍用首发）。</p>
+        <p>52 张。其中 51 张是项目，1 张是指定参考、制作细节待核实，不计入已核实案例。另有 11 张标「型号存疑」：作者自称的型号不在 Anthropic 官方型号表里，只按作者自述记录。其中 1 张是点名收录，未过 X/YouTube 工作门槛。按原发布日期从新到旧，说明卡不占内容位。2026-11-25 全板复核：每张卡的「依据与限度」写了原发布时间、作者自述的方法和工具、当天重新查的数据、社区反馈抽样、推广与利益关系，以及上板判断。2026-11-30 新收 5 张已过线作品，其中 1 张是窗口内新作，4 张是此前因优先新型号而记下、现予补收的作品（Small Magic 在窗口内有实质更新，日期仍用首发）。2026-12-01 又新收 5 张作者自称 Opus 5.6 的作品（见本版）：Keep Warm、两小时代码造出的外星世界、PERIAPSIS、Clawd 的 RSI 短片、ドン！（DON!）。它们都是型号存疑：官方型号表仍无 Opus 5.6，卡面只按作者自述记录，并写明每位作者的原话和仓库提交署名的型号。</p>
+      </div>
+    </article>
+    <article class="card" data-id="keep-warm" data-published="2026-12-01T02:29:41+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/chetaslua/status/2127470136512954771" target="_blank" rel="noopener" aria-label="打开Keep Warm的原帖">
+          <img src="images/keep-warm/preview.jpg" alt="原帖视频截帧：风雪夜里，一只毛茸茸的企鹅幼崽睁着橙色大眼睛，手边一颗发光的小星星，背景是雪地与冰岩。" width="1280" height="536">
+        </a>
+        <figcaption>原帖视频截帧（约第 15 秒，企鹅幼崽与小星星）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · Blender 代码短片 · 作者自述</p>
+        <h2>Keep Warm：企鹅幼崽与坠落的星星</h2>
+        <p class="by">Chetaslua · @chetaslua</p>
+        <p class="when"><time datetime="2026-12-01T02:29:41+08:00">2026-12-01</time></p>
+        <p class="model-flag">作者原帖写 “Opus 5.6/Next, using Blender.”，自己也没有定下是哪个名字；Anthropic 官方型号表尚无 Opus 5.6 或 claude-opus-5-6（查于 2026-12-01 10:58 亚洲/上海，现行公开型号仍是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，以及有限开放的 Mythos 5.2）。</p>
+        <p>一支约 21 秒的短片：暴风雪夜里迷路的企鹅幼崽，遇到一颗坠落、光在变弱的小星星，学企鹅孵蛋那样坐到上面，四周一黑，随后金光从羽毛里透出来。公开仓库把做法写得很细：音乐只有一个四音动机，小调里的 A-D-E-F♮ 在星星醒来时变成大调的 A-D-E-F♯，一个半音把冷变成暖；雾和光晕用公式写进材质，省掉体积雾的噪点和渲染时间；有一个脚本专门量肢体穿模和脚底滑步。值得看的是这种“用数字去量眼睛看不出来的毛病”的做法，也要看争议。</p>
+        <p class="links">
+          <a href="https://x.com/chetaslua/status/2127470136512954771" target="_blank" rel="noopener">原帖</a>
+          <a href="https://github.com/awesomeguy2323/keep-warm" target="_blank" rel="noopener">作者公开的 GitHub 仓库</a>
+          <a href="https://github.com/awesomeguy2323/keep-warm/blob/main/media/Keep_Warm.mp4" target="_blank" rel="noopener">仓库里的成片文件</a>
+          <a href="https://x.com/chetaslua/status/2127490483501113462" target="_blank" rel="noopener">作者贴出仓库并称“Blender 加代码”</a>
+          <a href="https://x.com/chetaslua/status/2127498226391769495" target="_blank" rel="noopener">作者给出的用时拆分</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-12-01 02:29:41（亚洲/上海；源时间 2026-11-30T18:29:41Z），X 原帖，视频 21.2 秒，1920×804。原帖只有一句话和视频，没有写片名；“Keep Warm”取自作者贴出的仓库。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖原文：“Opus 5.6/Next, using Blender. It's over for video/image gen models.” 作者在回复里反复说这是 Blender 加代码、不是视频生成，并贴出 GitHub 仓库“作为证明”。仓库 README 说：整部片子由 Claude 根据一份书面任务写成，没有手工建模、没有下载的模型、贴图、动画、音效或音乐；工具是 Python 驱动的 Blender 5.1（Cycles），另用 NumPy、SciPy、OpenCV、OpenColorIO 和 ffmpeg；乐队音色来自 VSCO 2 Community Edition 的单音录音（CC0，仓库不含，由脚本下载），所以并不是“一个采样都没有”，README 自己写明了这一点。作者给的用时：主渲染 2 小时 37 分，修补一处冰块的局部重渲约 9 分钟，合计约 2 小时 46 分；测试渲染约 1 小时 30 分；全部渲染约 4 小时 20 分；设计、代码、动画、音乐、声音、检查、调色和导出另约 2 小时。README 写明机器是一台无风扇的苹果芯片笔记本，并说 AI 听不到声音，是用电平表和频谱去检查的。仓库里没有公开原始提示词；README 只说是“一份书面任务”。</p>
+          <p><b>数据（2026-12-01 10:59 亚洲/上海 核验）：</b>原帖曝光 187379，赞 3199，转发 115，引用 37，回复 126，收藏 1423，视频播放 86350。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-12-01 抽样，不是全量，含批评）：</b>称赞：@adamNsingh 说把源码放上 GitHub 很好，并问毛发做了多久；@aifineprint 说作者几乎总是附上提示词和仓库链接。质疑很多，核心是“这是视频模型做的，不是 Blender”：@SmolXyus 说要看 Blender 里的三维场景截图或视频才信；@DizietSmaSCA 说很难相信，想要烘焙后的 Blender 文件，还问乐队音色是怎么控制的；@0xMae_ 用法语说一秒也不信；@alexi_space 挖苦“祝你渲染五个小时”；@hootventurous 说这样的场景要渲染很久、占满机器，所以“视频生成模型完了”说过头了。作者的回应是贴出仓库并让对方“用源码去渲染”。另有人拿 “Where did Andrej Karpathy go in May 2026?” 这类提问去测自己是不是被路由到 5.6，本轮没有看到作者对此作答。</p>
+          <p><b>推广与利益：</b>原帖没有付费合作标记。作者主页写 “AI researcher & reporter”，链接到他自己的 GitHub 和 YouTube 频道；回复里有人问怎么加入他的 Discord，作者在另一条回复里提到有一个上千人一起跑测试的 Discord 社群。这个社群是否收费、有没有赞助，本轮没有查到。没有找到这支片子的商品页或带广告的未署名镜像。</p>
+          <p><b>本轮核对的限度：</b>型号：作者写的是带斜杠的 “Opus 5.6/Next”。2026-12-01 10:58 查官方型号表和新闻室，没有 Opus 5.6、claude-opus-5-6、Sonnet 5.6 或 Opus Next。仓库的提交署名是 Co-Authored-By: Claude Opus 5.5，这与“显示为 5.5、实际被路由”的说法不冲突，但也证明不了任何一边。仓库属于另一个 GitHub 账号 awesomeguy2323（注册于 2025-11-23，只有这一个仓库），是作者在多条回复里自己贴出的；本轮无法独立证明它和 @chetaslua 是同一个人，所以仓库只算作者出示的材料。作者还说在上传“今天的会话”，我没有找到会话文件。没有复跑：README 要求苹果芯片、Blender 5.1、约 10 GB 空间和数小时渲染，并写明“没有从干净副本完整跑过一遍”。也没有逐帧核对 17 MB 成片。“全部由代码生成”是作者与 README 的说法。</p>
+          <p><b>上板判断：</b>收录（型号存疑）。原帖曝光约 18.7 万、赞约 3200，过线；对导演有方法价值，因为仓库把“一个半音换冷暖的配乐”“公式雾”“量穿模”“按时间预算调采样”都写出来了。争议同样写在这里：很多人不信，作者给出的是自己的仓库与计时，不是第三方复现。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="ainthropos-world" data-published="2026-11-29T22:46:05+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/Ainthropos/status/2127051476904063206" target="_blank" rel="noopener" aria-label="打开两小时代码造出的外星世界的原帖">
+          <img src="images/ainthropos-world/preview.jpg" alt="原帖视频截帧：仰视白色镂空钢架与环形塔组成的外星城市，天空淡蓝，右下有一块深红色的翼状结构。" width="1280" height="536">
+        </a>
+        <figcaption>原帖视频截帧（约第 24 秒，塔群与穹顶一段）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · 代码生成的 3D 世界 · 作者自述</p>
+        <h2>两小时代码造出的外星世界</h2>
+        <p class="by">Ainthropos · @Ainthropos</p>
+        <p class="when"><time datetime="2026-11-29T22:46:05+08:00">2026-11-29</time></p>
+        <p class="model-flag">作者原帖写 “OPUS 5.6 BUILT THIS WHOLE WORLD IN 2 HOURS”；后来他在回复里说 “My account apparently got routed to the 5.6 model”，另一条写 “Opus 5.5 (apparently 5.6 checkpoint)”，措辞比原帖松；Anthropic 官方型号表尚无 Opus 5.6 或 claude-opus-5-6（查于 2026-12-01 10:58 亚洲/上海，现行公开型号仍是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，以及有限开放的 Mythos 5.2）。</p>
+        <p>一段约 81 秒的录屏：镜头在一颗外星行星上漫游，水面、群山、白色镂空塔楼与环形结构，进到粉红色玻璃穹顶里，有一块会发光的晶体。作者称整个世界是代码写出来的、没有外部素材，用了两小时、约占他每周额度的 1%，并说这是可以漫游的世界，不是视频。要注意：原帖只放了录屏，我没有找到这个世界本身的公开可玩链接。值得学的是尺度、材质和镜头语言，以及他公开的那句很短的提示词。</p>
+        <p class="links">
+          <a href="https://x.com/Ainthropos/status/2127051476904063206" target="_blank" rel="noopener">原帖（录屏）</a>
+          <a href="https://x.com/Ainthropos/status/2127063162121756868" target="_blank" rel="noopener">作者说“这是可漫游的世界，不是视频”</a>
+          <a href="https://x.com/Ainthropos/status/2127124800803848445" target="_blank" rel="noopener">作者贴出的提示词</a>
+          <a href="https://ainthropos.itch.io/nacre" target="_blank" rel="noopener">作者后续可玩作品 NACRE（另一件作品）</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-29 22:46:05（亚洲/上海；源时间 2026-11-29T14:46:05Z），X 原帖，视频 81.3 秒，2560×1072。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖原文：“OPUS 5.6 BUILT THIS WHOLE WORLD FROM SCRATCH … ALL CODE … ZERO EXTERNAL ASSETS … 2 HOURS … 1% of my weekly usage”。作者在回复里公布的提示词（回复挂在他后来发的“预告片”帖下，提示词写的是外星行星的三维场景，与原帖的世界相符）是一句话：“I want you to create a technically astounding demo showcasing your capabilities to their max, creating a 3D scene of an alien planet with fauna, flora and a whole world only in code, No internet access only you coding.” 他说 5.5 时也因为提示词只有一句被人叫“骗子”。没有公开会话、代码仓库或工具设置。回复里有人说他把代码放在了 GitHub，说的是单个 HTML 文件加 itch 上的音频文件，更像是后来的游戏 NACRE，而不是这个世界；我试过 github.com/Ainthropos，是 404，没有找到。</p>
+          <p><b>数据（2026-12-01 10:59 亚洲/上海 核验）：</b>原帖曝光 168733，赞 1505，转发 74，引用 24，回复 121，收藏 612，视频播放 70682。paid_partnership 为 false。作者有 1574 个关注者。同一天 23:32 的“可漫游”后续帖曝光 17813、赞 200，不单算。</p>
+          <p><b>社区反馈（X 回复，2026-12-01 抽样，不是全量，含批评）：</b>有惊叹，也有直接质疑：@ziwenxu_ 说“如果只用了 1%，肯定是塞进去了素材”；@armytanky85、@LongNotes_、@RavenYYTT 追问他怎么拿到 5.6、Anthropic 并没有公布，作者答 “It's apparently pretty random.”；@bozoid 说是“浪费雨林的 slop”；@SpiteBench 用“让它做个不触发安全警告的加法”来挖苦；@AlStevens2017 问镜头怎么回事，作者回 “that's me, lol”。抽样回复中没有看到有人给出复现。</p>
+          <p><b>推广与利益：</b>原帖没有付费合作标记。作者主页只有一句 “Surfing the dead internet.”，没有链接。他在 itch.io 发自己做的游戏，并在回复里一再请人去玩，是自我推广，不是付费合作；itch 页面是否收费没有逐一核。</p>
+          <p><b>本轮核对的限度：</b>型号：只是作者自称，而且他后来用了 “apparently”。2026-12-01 10:58 查官方型号表和新闻室，没有 Opus 5.6。原帖没有可玩链接，所以“零外部素材”“两小时”“可漫游”都无法核实，只能照作者说的记。作者在后续游戏里说声音用了 Magnific MCP，说明他的其他作品用了外部工具；这个世界的声音和素材来源无从核对。没有复跑，也没有逐帧核对录屏。</p>
+          <p><b>上板判断：</b>收录（型号存疑）。原帖曝光约 16.9 万、赞 1505，过线；一句话提示词出大场景，对导演有关于世界观、尺度和材质的参考价值。限度已写明：没有可玩链接，不能当成已核实的做法。</p>
+        </details>
       </div>
     </article>
         <article class="card" data-id="voidlight-depths" data-published="2026-11-27T00:00:15+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
@@ -88,6 +153,38 @@
       </div>
     </article>
 
+    <article class="card" data-id="periapsis" data-published="2026-11-26T23:57:26+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/gosrum/status/2125982268414136472" target="_blank" rel="noopener" aria-label="打开PERIAPSIS的原帖">
+          <img src="images/periapsis/preview.jpg" alt="游戏官方封面：深青色网格背景上有橙色恒星、带环的红色行星、青绿色星球和一颗探测器，一条发光轨迹弯过行星，标题 PERIAPSIS，日文副标题“借行星的重力，把探测器送到信标”。" width="1200" height="630">
+        </a>
+        <figcaption>游戏官方封面（作者站点 og-image.png）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · 可玩网页游戏 · 作者自述（原话为“疑似”）</p>
+        <h2>PERIAPSIS：轨道重力弹弓谜题</h2>
+        <p class="by">金のニワトリ · @gosrum</p>
+        <p class="when"><time datetime="2026-11-26T23:57:26+08:00">2026-11-26</time></p>
+        <p class="model-flag">作者原帖写 “Opus 5.6 と思しきモデルが作ったゲーム”（大意：被认为是 Opus 5.6 的模型做的游戏），措辞本身就是推测；他此前写过 “どうやら自分のところにも Opus 5.6 が来たらしい”（看来我这里也被分到了 Opus 5.6）；Anthropic 官方型号表尚无 Opus 5.6 或 claude-opus-5-6（查于 2026-12-01 10:58 亚洲/上海，现行公开型号仍是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，以及有限开放的 Mythos 5.2）。</p>
+        <p>一个全 12 关的轨道重力谜题：拖拽决定角度和力度，借行星引力、弹弓、小行星带、黑洞和虫洞，收齐三颗星尘，把探测器送进信标。网页直接打开就能玩。值得学的是规则只有“拉、瞄、放”，难度前半很顺，后半陡然变难（作者自己说“普通にむずい”），以及不用下载、一个链接就能试玩的交付方式。</p>
+        <p class="links">
+          <a href="https://x.com/gosrum/status/2125982268414136472" target="_blank" rel="noopener">原帖</a>
+          <a href="https://periapsis.robustonian.com/" target="_blank" rel="noopener">可玩</a>
+          <a href="https://x.com/gosrum/status/2125965577676329025" target="_blank" rel="noopener">作者此前“我这里也来了 5.6”的帖</a>
+          <a href="https://x.com/grmchn4ai/status/2126223697157783705" target="_blank" rel="noopener">第三方通关视频（@grmchn4ai）</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-26 23:57:26（亚洲/上海；源时间 2026-11-26T15:57:26Z），X 原帖，视频 45.8 秒，带可玩链接。23:53 作者先发过一条没有游戏链接的同文帖（曝光 296），不算。</p>
+          <p><b>方法与工具（作者自述）：</b>作者没有公开提示词、代码、会话或用时，只说是模型做的。他在 22:51 的帖里引用了别人的“路由测试”并说自己也被分到了 5.6，附图我没有逐条核对。作者主页写自己在制造业公司做研究，在 Zenn 写生成 AI 方面的博客。游戏页自己的说明写明：全 12 关，借重力、弹弓、黑洞、虫洞，收三颗星尘。</p>
+          <p><b>数据（2026-12-01 10:59 亚洲/上海 核验）：</b>原帖曝光 146185，赞 451，转发 51，引用 35，回复 5，收藏 414，视频播放 44298。赞数不到 1000，过线靠曝光超过 5 万。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-11-27 抽样，不是全量，含批评）：</b>原帖下回复很少：@hasshin138 说全部通关，第 11 关“脑汁”；@PagenoPa31249 说好玩；@kusodoudemo 说音乐好听；一位韩文用户说相当难。作者自己说前半简单、后面难度陡增（“途中まで簡単なのですが、急に難易度が上がります”）。11-27 15:29 作者说反响超出预期。第三方 @grmchn4ai 做了通关视频，帖子里把它叫成“Opus 5.6 制游戏”，那是转述。针对型号的批评不多，因为作者本来用的就是“疑似”。</p>
+          <p><b>推广与利益：</b>原帖没有付费合作标记。游戏免费网页；本轮只读取了标题和说明，没有看到广告或付费墙，但没有完整玩过。第三方游戏聚合站 VibeGamer 收录了它，作者署名与此一致。</p>
+          <p><b>本轮核对的限度：</b>型号：作者只说“と思しき”。2026-12-01 10:58 查官方型号表和新闻室，没有 Opus 5.6。没有提示词和代码，不能说明模型扮演了什么角色，也无法验证“模型做的”之外的分工，比如关卡数值是谁调的。没有玩通，也没有测手机上的表现。封面是游戏自己站点的官方封面，不是 X 视频截帧，因为录屏只有第 11 关的小界面。</p>
+          <p><b>上板判断：</b>收录（型号存疑）。原帖曝光约 14.6 万，过线；可玩、规则极简、难度曲线清楚，对导演和游戏设计都有参考价值。型号只是作者的推测，卡面如实写出。</p>
+        </details>
+      </div>
+    </article>
 <article class="card" data-id="claude-pelican-1" data-published="2026-11-26T02:32:16+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/shneural/status/2125658847323017291" target="_blank" rel="noopener" aria-label="打开 Claude Pelican 1 发布会短片的原帖">
@@ -122,6 +219,37 @@
         </details>
       </div>
     </article>
+    <article class="card" data-id="rsi-clawd" data-published="2026-11-26T01:15:06+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/fluxxrider/status/2125639426416202093" target="_blank" rel="noopener" aria-label="打开Clawd 的 RSI 短片的原帖">
+          <img src="images/rsi-clawd/preview.jpg" alt="原帖视频截帧：奶黄色背景下，一只红色方块形的 Clawd 站在齿轮与传送带组成的小工厂前，左右各有一位像素人物，画面左上角显示 v4 和 4.0s。" width="1280" height="720">
+        </a>
+        <figcaption>原帖视频截帧（约第 27 秒，v4 一段）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · 纯代码短片 · 作者自述</p>
+        <h2>Clawd 自我改进：RSI 短片</h2>
+        <p class="by">Nikita · @fluxxrider</p>
+        <p class="when"><time datetime="2026-11-26T01:15:06+08:00">2026-11-26</time></p>
+        <p class="model-flag">作者原帖写 “Claude Opus 5.6 makes a video on RSI:”；Anthropic 官方型号表尚无 Opus 5.6 或 claude-opus-5-6（查于 2026-12-01 10:58 亚洲/上海，现行公开型号仍是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，以及有限开放的 Mythos 5.2）。</p>
+        <p>一支约 2 分 04 秒的短片，主角是 Claude Code 的红色像素吉祥物 Clawd。终端里先出现 “make yourself better”，它一版一版地重画自己：8 位平台游戏风的 v2、粉彩卡通的 v4、积木体素、纸模；角落有版本号和计时，结尾有人举起 “stop” 的牌子，终端回一句 “Stopped.”。RSI 在这里指递归自我改进，这是我看片得出的，作者原帖没有展开。值得学的是同一角色跨画风迭代、用版本号计时器给节奏，以及片尾的“停”回应主题。这是作者的第二件作品，和板上的 The Last Boring Slide 不是同一件。</p>
+        <p class="links">
+          <a href="https://x.com/fluxxrider/status/2125639426416202093" target="_blank" rel="noopener">原帖</a>
+          <a href="https://x.com/fluxxrider/status/2125712628677013710" target="_blank" rel="noopener">作者给出的提示词（大意）</a>
+          <a href="https://x.com/fluxxrider/status/2125683822650093905" target="_blank" rel="noopener">作者说用时与渲染</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-26 01:15:06（亚洲/上海；源时间 2026-11-25T17:15:06Z），X 原帖，视频 124 秒，1920×1080。这比 The Last Boring Slide（2026-11-26 00:06:48）晚约 68 分钟。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖只有一句话。作者在回复里给提示词，大意是：用 Claude 的标志做一段关于 RSI 的动画，附上一张 Clawd 的形象让模型照着建模，要做到很好，像推特上那些演示，祝好运。我取到的回复文本在 “The prompt” 处就结束了，后面还有没有内容没看到。关于用时，作者回复：“这是一小时（只是因为我得渲染），不算渲染大概 35 分钟”，并回答别人“渲染在什么上”：“My 4080 super :P some of the 3d scenes had to be rendered”，也就是有些三维场景要在他本机渲染，不是全程实时网页。没有公开代码、会话或成片以外的文件。</p>
+          <p><b>数据（2026-12-01 10:59 亚洲/上海 核验）：</b>原帖曝光 314858，赞 3516，转发 142，引用 43，回复 107，收藏 1098，视频播放 148702。paid_partnership 为 false。</p>
+          <p><b>社区反馈（X 回复，2026-11-27 前后抽样，不是全量，含批评）：</b>有称赞，也有质疑：@StillWireAI、@Krishiv_V22 问他怎么拿到 5.6；@itsjessenth 只回 “holy larp”；@Dokitrader（中文）挖苦“做个 RSI 视频就吹上了，倒要看这视频除了好看能不能帮我看懂 RSI”；@kamikofun 调侃“AI 做一支讲 AI 自我改进的片子，我这周的自我改进是学会按时眨眼”。</p>
+          <p><b>推广与利益：</b>原帖没有付费合作标记。作者主页留了咨询邮箱和自己的 YouTube 频道，没有看到赞助或带货。</p>
+          <p><b>本轮核对的限度：</b>型号：只是作者自称，没有说明如何确认。2026-12-01 10:58 查官方型号表和新闻室，没有 Opus 5.6。没有公开提示词全文，没有复跑，也没有逐帧核对。因为有渲染步骤，这不是一份可以直接打开的网页。</p>
+          <p><b>上板判断：</b>收录（型号存疑）。原帖曝光约 31.5 万、赞 3516，过线；叙事结构清楚，对导演有参考价值。</p>
+        </details>
+      </div>
+    </article>
     <article class="card" data-id="the-last-boring-slide" data-published="2026-11-26T00:06:48+08:00" data-cycle="2026-11-28-opus56" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://x.com/fluxxrider/status/2125622238481371372" target="_blank" rel="noopener" aria-label="打开 The Last Boring Slide 的原帖">
@@ -153,6 +281,37 @@
           <p>型号：作者称 Opus 5.6，并说是在显示为 5.5 的隐蔽测试里做的。2026-11-28 00:56 查过官方型号表和新闻室，没有这一号。只能写成“作者自称”。</p>
           <p>提示词是作者自己公布的；中间是否还有未公开的修改，看不到。部分三维场景据作者说需要本机渲染，本板没有复跑，也没有打开那份 HTML 逐项核对哪些是实时、哪些是预渲染。</p>
           <p><b>上板判断：收录（型号存疑）。</b>原帖现时约 1221 万曝光、四万多赞，过线；提示词、用时和花费是作者自己写的，对导演有方法价值。微信文章里的“1000 万”只是转述当时的量级，本轮以原帖 12212618 次曝光为准。</p>
+        </details>
+      </div>
+    </article>
+    <article class="card" data-id="don-film" data-published="2026-11-25T22:02:08+08:00" data-cycle="2026-12-01-opus56-round" data-verification="author-reported" data-model-claim="unverified" data-audit="keep" data-audited="2026-12-01">
+      <figure>
+        <a class="still" href="https://x.com/chetaslua/status/2125590864043082001" target="_blank" rel="noopener" aria-label="打开ドン！（DON!）的原帖">
+          <img src="images/don-film/preview.jpg" alt="原帖视频截帧：港口木栈桥上，披黑斗篷的红发男人把草帽戴到小男孩头上，背后是大船和粉色云。" width="1280" height="720">
+        </a>
+        <figcaption>原帖视频截帧（约第 12 秒，栈桥上的草帽一段）</figcaption>
+      </figure>
+      <div class="meta">
+        <p class="badge">型号存疑 · 独立创作者 · 纯代码同人短片 · 作者自述</p>
+        <h2>ドン！（DON!）：纯代码《海贼王》同人短片</h2>
+        <p class="by">Chetaslua · @chetaslua</p>
+        <p class="when"><time datetime="2026-11-25T22:02:08+08:00">2026-11-25</time></p>
+        <p class="model-flag">作者原帖写 “One Punch Man by Opus 5.6 / Pure code - song , visuals”，片名写错了；18 分钟后他更正为 “sorry my bad one piece”；Anthropic 官方型号表尚无 Opus 5.6 或 claude-opus-5-6（查于 2026-12-01 10:58 亚洲/上海，现行公开型号仍是 Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，以及有限开放的 Mythos 5.2）。</p>
+        <p>106 秒、44 个镜头的《海贼王》同人短片：画面用 Python 画出，声音是零依赖的 JavaScript。故事线是一颗心跳——“ドン”既是鼓声也是心跳——它从脚手架下开始，聚起船员，停住，再被九只手重新启动，草帽从一个头传到另一个头。值得学的是用一个声音母题贯穿全片，以及整片的镜头调度。它是同人作品，片中人物版权属原作者。同一作者的纯代码动画已有 noroi-iwai 等三张卡，这是另一部作品，仓库和题材都不同。</p>
+        <p class="links">
+          <a href="https://x.com/chetaslua/status/2125590864043082001" target="_blank" rel="noopener">原帖</a>
+          <a href="https://x.com/chetaslua/status/2125595392276607315" target="_blank" rel="noopener">作者更正：是 One Piece</a>
+          <a href="https://github.com/ChetasLua/don-film" target="_blank" rel="noopener">公开仓库 ChetasLua/don-film</a>
+        </p>
+        <details class="more">
+          <summary>依据与限度</summary>
+          <p><b>原发布：</b>2026-11-25 22:02:08（亚洲/上海；源时间 2026-11-25T14:02:08Z），X 原帖，视频 106 秒，1920×1080。22:20 作者自己更正片名，把“One Punch Man”改成 “one piece”，解释说他当时在做 One Punch Man 的视频、打字打错了。板上写的片名以仓库和片内内容为准。</p>
+          <p><b>方法与工具（作者自述）：</b>原帖原文：“One Punch Man by Opus 5.6  Pure code - song , visuals”。仓库 README 写：1920×1080、24 帧、2544 帧、44 个镜头；没有图像模型、图像文件、采样、语音合成或屏幕字体；画面用 Python（numpy、opencv、scipy、pycairo、numba、Pillow），声音用 Node 24 以上的零依赖脚本，包括人声（声门脉冲加 44 段声道模型）、九位船员歌手和合成乐队，最后 ffmpeg 合成 dist/don.mp4。仓库第一个提交是 2026-11-25 21:43（亚洲/上海），比原帖早约 19 分钟，署名 Co-Authored-By: Claude Opus 5.5。提示词没有在原帖或 README 里公开。</p>
+          <p><b>数据（2026-12-01 10:59 亚洲/上海 核验）：</b>原帖曝光 179710，赞 1055，转发 43，引用 10，回复 88，收藏 509，视频播放 78294。paid_partnership 为 false。仓库在 GitHub 有 91 颗星（同一时间读取）。</p>
+          <p><b>社区反馈（X 回复，2026-11-26 至 11-29 抽样，不是全量，含批评）：</b>称赞居多。批评和疑问：@NewMemeYork 问“大家怎么绕过 Claude 对版权角色的拒绝”；@po1ntDraw 说这是“claudeslop 的终极阶段”，问除了“哇 Claude 做得真好”还能怎么欣赏；@devloperhs、@primenic_eth 指出作者把片名写错成 One Punch Man。也有人在回复里点单《我独自升级》《火影》。</p>
+          <p><b>推广与利益：</b>原帖没有付费合作标记。作者主页是 GitHub 和 YouTube，介绍写 “I test new models on launch day”。没有看到赞助或带货；这是未经授权的同人作品，README 写明非官方、非商业。</p>
+          <p><b>本轮核对的限度：</b>型号：只是作者自称 Opus 5.6，仓库提交署名是 Claude Opus 5.5，这与“显示为 5.5、被路由”的说法不冲突，也证明不了。2026-12-01 10:58 查官方型号表和新闻室，没有 Opus 5.6。没有复跑，没有逐帧核对 106 秒成片。同人 IP 的合规问题板上不替作者判断，卡面只写明。</p>
+          <p><b>上板判断：</b>收录（型号存疑）。原帖曝光约 18 万、赞 1055，过线；对导演有关于母题、镜头调度和纯代码音画同步的参考价值。</p>
         </details>
       </div>
     </article>
@@ -1460,7 +1619,7 @@
     <article class="card intro" data-id="intro-openai">
       <div class="meta">
         <p class="hello">OpenAI 学习板</p>
-        <p>21 张。13 张是独立创作者的作品，8 张是官方 Showcase 或官方发布。按原发布日期从新到旧；其中 5 张官方作品此前找到了作者在 X 的首发帖，按那个时间排，另外 2 张找不到日期，排在最后。2026-11-25 全板复核仍然有效。2026-11-30 新收 1 张独立创作者用已核 GPT-6.2 Astra 做的可玩作品 Cloud Pass，见「查看本轮新增」。</p>
+        <p>21 张。13 张是独立创作者的作品，8 张是官方 Showcase 或官方发布。按原发布日期从新到旧；其中 5 张官方作品此前找到了作者在 X 的首发帖，按那个时间排，另外 2 张找不到日期，排在最后。2026-11-25 全板复核仍然有效。2026-11-30 新收 1 张独立创作者用已核 GPT-6.2 Astra 做的可玩作品 Cloud Pass。</p>
       </div>
     </article>
         <article class="card" data-id="cloud-pass" data-published="2026-11-27T00:51:56+08:00" data-cycle="2026-11-30-round" data-verification="author-reported" data-audit="keep" data-audited="2026-11-30">
@@ -2525,7 +2684,7 @@
   </footer>
   <script>
     (function () {
-      var expected = "2026-11-30-round";
+      var expected = "2026-12-01-opus56-round";
       function check() {
         fetch("revision.json?t=" + Date.now(), { cache: "no-store" }).then(function (res) {
           if (!res.ok) return null;
@@ -2550,6 +2709,6 @@
       });
     })();
   </script>
-  <script src="board.js?v=2026-11-30-round"></script>
+  <script src="board.js?v=2026-12-01-opus56-round"></script>
 </body>
 </html>
