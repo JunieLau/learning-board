@@ -57,6 +57,7 @@ body:has(#openai:target) .board-nav a[href="#openai"],
 body:has(#claude:target) .board-nav a[href="#claude"],
 body:has(#gsplat:target) .board-nav a[href="#gsplat"],
 body:has(#pico:target) .board-nav a[href="#pico"],
+body:has(#seedance:target) .board-nav a[href="#seedance"],
 body:not(:has(.board-view:target)) .board-nav a[href="#claude"] {
   background: #f3efe6;
   color: #161412;
@@ -67,6 +68,7 @@ body:has(#openai:target) .board-nav a[href="#openai"] small,
 body:has(#claude:target) .board-nav a[href="#claude"] small,
 body:has(#gsplat:target) .board-nav a[href="#gsplat"] small,
 body:has(#pico:target) .board-nav a[href="#pico"] small,
+body:has(#seedance:target) .board-nav a[href="#seedance"] small,
 body:not(:has(.board-view:target)) .board-nav a[href="#claude"] small {
   color: #6a655c;
 }
@@ -77,6 +79,7 @@ body:not(:has(.board-view:target)) .board-nav a[href="#claude"] small {
 #openai:target,
 #gsplat:target,
 #pico:target,
+#seedance:target,
 body:not(:has(.board-view:target)) #claude {
   display: block;
 }
@@ -253,6 +256,7 @@ body.is-freeform #claude:target,
 body.is-freeform #openai:target,
 body.is-freeform #gsplat:target,
 body.is-freeform #pico:target,
+body.is-freeform #seedance:target,
 body.is-freeform:not(:has(.board-view:target)) #claude {
   display: flex;
   flex-direction: column;

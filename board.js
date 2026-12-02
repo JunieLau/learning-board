@@ -3,7 +3,7 @@ function boot(section) {
   var KEY = "learning-board-freeform-v1-" + (section.getAttribute("data-board") || "claude");
   var OLD_KEY = "learning-board-local-v1";
   var LAYOUT_REVISION = "2026-12-01-claude-workflows";
-  var CYCLE = section.id === "pico" ? "2026-12-02-pico-vibe" : "2026-12-01-claude-workflows";
+  var CYCLE = section.id === "seedance" ? "2026-12-02-seedance-space" : section.id === "pico" ? "2026-12-02-pico-vibe" : "2026-12-01-claude-workflows";
   var NOTE_MAX = 2000;
   var FILE_MAX = 500000;
   var CARD_W = 280;
@@ -885,7 +885,7 @@ document.querySelectorAll(".board-view").forEach(function (section) {
 });
 
 function isBoardId(id) {
-  return id === "claude" || id === "openai" || id === "gsplat" || id === "pico";
+  return id === "claude" || id === "openai" || id === "gsplat" || id === "pico" || id === "seedance";
 }
 
 function boardIdFromLocation() {
