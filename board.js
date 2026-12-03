@@ -3,7 +3,7 @@ function boot(section) {
   var KEY = "learning-board-freeform-v1-" + (section.getAttribute("data-board") || "claude");
   var OLD_KEY = "learning-board-local-v1";
   var LAYOUT_REVISION = section.id === "claude" ? "2026-12-03-observer" : "2026-12-01-claude-workflows";
-  var CYCLE = section.id === "seedance" ? "2026-12-02-immersive-only" : section.id === "pico" ? "2026-12-02-pico-vibe" : "2026-12-03-observer";
+  var CYCLE = section.id === "seedance" ? "2026-12-02-immersive-only" : section.id === "pico" ? "2026-12-03-pico-vibelab" : "2026-12-03-observer";
   var NOTE_MAX = 2000;
   var FILE_MAX = 500000;
   var CARD_W = 280;
