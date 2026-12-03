@@ -1,0 +1,726 @@
+/* Creator-published, case-matched prompt sources. Do not substitute reconstructions. */
+window.learningPrompts = {
+  "ainthropos-world":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 作者公开的外星世界输入",
+        "url":"https://x.com/Ainthropos/status/2127124800803848445",
+        "quote":"creating a 3D scene of an alien planet with fauna, flora and a whole world\n\nonly in code, No internet access only you coding."
+      }
+    ],
+    "note":[
+      "出处是作者后来公开的回复。以下是原文节录，完整指令见源帖。NACRE 是另一件作品。",
+      "This is the author’s later reply. The excerpt below is verbatim; the linked post has the full instruction. NACRE is a separate work."
+    ]
+  },
+  "emberwick":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude Fable 5.2 · 游戏总提示词",
+        "url":"https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525",
+        "quote":"Build a high quality complete pixel style metroidvania game in the browser."
+      }
+    ]
+  },
+  "golden-line":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude Code · 网页火车完整输入",
+        "url":"https://github.com/StarKnightt/golden-line/blob/master/PROMPT.md",
+        "quote":"everything made in code: train, terrain, trees, water, sky, sound. no image files, no 3d model files."
+      }
+    ]
+  },
+  "rsi-clawd":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 作者回复中的指令",
+        "url":"https://x.com/fluxxrider/status/2125712628677013710",
+        "quote":"Make an animation about Claude using the Claude logo. about RSI\nHere is a Clawd (model this)"
+      }
+    ]
+  },
+  "claude-pelican-1":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 虚构产品发布片输入",
+        "url":"https://x.com/shneural/status/2125660484472820005",
+        "quote":"make a 1:1 Anthropic-style launch video (like Opus 5.5 or Fable) for Pelican 1"
+      }
+    ]
+  },
+  "the-last-boring-slide":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 互动简报原始请求",
+        "url":"https://x.com/fluxxrider/status/2125701190872915996",
+        "quote":"make a presentation on the future of AI and basically the intelligence explosion."
+      }
+    ]
+  },
+  "noroi-iwai":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 作者发布的提示词截图",
+        "url":"https://x.com/chetaslua/status/2125331990144798783"
+      }
+    ],
+    "note":[
+      "作者以截图公开。点出处直接看图，不用推写文本替代。",
+      "The creator published a screenshot. Open the source to read it as posted."
+    ]
+  },
+  "the-last-page":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 项目仓库保留的原始消息",
+        "url":"https://github.com/ChetasLua/the-last-page/blob/main/PROMPT.md",
+        "quote":"Create a launch film for Fable 5.5 as a 2D anime short for the web."
+      }
+    ]
+  },
+  "saltline":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude Fable 5.2 · 作者回复中的游戏输入",
+        "url":"https://x.com/felixrieseberg/status/2119927483994907024",
+        "quote":"Make it small in scope (like a tiny level) but otherwise impressive photorealistic graphics"
+      }
+    ]
+  },
+  "escape-velocity":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Midjourney · 分批画面提示词",
+        "url":"https://claudia.gallery/record/escape-velocity/prompts-midjourney/"
+      },
+      {
+        "name":"Seedance 2.5 · 各镜头视频提示词",
+        "url":"https://claudia.gallery/record/escape-velocity/prompts-seedance/"
+      },
+      {
+        "name":"Suno · 音乐输入和迭代",
+        "url":"https://claudia.gallery/record/escape-velocity/prompts-suno/"
+      },
+      {
+        "name":"Claude · 最初输入和制作记录",
+        "url":"https://claudia.gallery/record/escape-velocity/readme/"
+      }
+    ]
+  },
+  "blender-ai-video-course":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Dan Kieft · 两套工作流的实录输入",
+        "url":"https://claude-and-blender.vercel.app/"
+      }
+    ]
+  },
+  "fable-blender-walkthrough":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude Fable 5.2 · 三个 Blender 实例的创作者原始输入",
+        "url":"https://www.aiformortals.co/blog/fable-5-2-blender"
+      }
+    ]
+  },
+  "atat-threejs-blender":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"作者发布的场景提示词",
+        "url":"https://x.com/vib3coded/status/2124327971565527275",
+        "quote":"Build an interactive 3D scene of an Imperial AT-AT walking across Hoth from The Empire Strikes Back."
+      }
+    ]
+  },
+  "kasane-valley":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"作者公开的山村场景长提示词",
+        "url":"https://x.com/givros/status/2122816315542925338",
+        "quote":"Create a complete, coherent, fully explorable JAPANESE MOUNTAIN VILLAGE environment based initially on the provided reference image."
+      }
+    ]
+  },
+  "wontfix-station":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 工单转语音日志的原始模板",
+        "url":"https://github.com/emollick/audiologs/blob/main/prompts/voice-log.md"
+      },
+      {
+        "name":"角色分配模板",
+        "url":"https://github.com/emollick/audiologs/blob/main/prompts/casting.md"
+      },
+      {
+        "name":"场景与叙事设定模板",
+        "url":"https://github.com/emollick/audiologs/blob/main/prompts/station-bible.md"
+      }
+    ],
+    "note":[
+      "这是制作时调用的模板，不是完成整款游戏的单条聊天输入。",
+      "These are production templates, not a single chat message that built the entire game."
+    ]
+  },
+  "playable-worlds-video-to-game":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Seedance 等 · 对应原型的源视频提示词",
+        "url":"https://github.com/lovisdotio/video-to-game/blob/main/prompts/gameplay-video-prompts.md"
+      }
+    ],
+    "note":[
+      "源视频的提示词按原型列出；项目的 Claude 基础 Skill 不是某个案例的完整聊天记录。",
+      "Video prompts are organized by prototype; the Claude skill is not a complete chat transcript."
+    ]
+  },
+  "gulliver-jinkun-sun":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Meshy · 格列佛角色描述和全项目通用风格输入",
+        "url":"https://www.meshy.ai/tutorials/make-a-gullivers-travels-3d-game-with-claude-code-and-meshy",
+        "quote":"gently exaggerated proportions, soft sculpted forms, hand-painted PBR textures with visible but subtle brush detail"
+      }
+    ],
+    "note":[
+      "作者公开的是角色描述、通用风格及部分直接给 Claude 的迭代要求，不是整套会话。",
+      "The author shows asset prompts and several Claude iteration messages, not the complete conversation."
+    ]
+  },
+  "crosstown":{
+    "kind":"original",
+    "items":[
+      {
+        "name":"Claude · 作者视频 10:01 进入逐条提示词讲解",
+        "url":"https://www.youtube.com/watch?v=M--oC9_5HI8&t=601s"
+      }
+    ],
+    "note":[
+      "作者在视频章节标出逐条讲解原输入；这里直达该章节，不另转录未经逐字核实的文本。",
+      "The author labels this chapter as a prompt-by-prompt breakdown. The site links to it without supplying an unverified transcript."
+    ]
+  },
+  "stone-pool-diorama":{
+    "kind":"reviewed",
+    "note":[
+      "作者说明了 Blender 到 Three.js 的复刻过程；没有核实该场景的逐字指令。",
+      "The author discusses the Blender-to-Three.js rebuild, but no verbatim input was verified."
+    ],
+    "url":"https://x.com/SolutionB2u/status/2127910838048559254"
+  },
+  "serpents-sun":{
+    "kind":"reviewed",
+    "note":[
+      "作者公布了模型和可玩版本；没有核实用于这个世界的逐字提示词。",
+      "The author shared the model and playable build, but no verbatim prompt was verified."
+    ],
+    "url":"https://x.com/Izkimar/status/2127835103841681724"
+  },
+  "blade-runner-ue-street":{
+    "kind":"reviewed",
+    "note":[
+      "作者公开了 Unreal 制作拆解，明确不是一个提示词生成；未找到可核实的指令全文。",
+      "The author shared an Unreal breakdown and said this was not a single-prompt build; exact inputs were not verified."
+    ],
+    "url":"https://x.com/echtzeittokyo/status/2127813220690010219"
+  },
+  "observer-ryan-allen":{
+    "kind":"reviewed",
+    "url":"https://github.com/ryanallen/observer",
+    "note":[
+      "源码和作者讨论可查；公开仓库没有找到用于作品的提示词文件。",
+      "The public repo and creator discussion are available, but no project prompt file was verified."
+    ]
+  },
+  "anime-budget-cut":{
+    "kind":"limited"
+  },
+  "sac-shenzhen-huaqiangbei":{
+    "kind":"reviewed",
+    "note":[
+      "可查看作者工作流；未核实原始输入。",
+      "The creator workflow is available; its exact input was not verified."
+    ],
+    "url":"https://x.com/Saccc_c/status/2127356976036503957"
+  },
+  "platform-0":{
+    "kind":"limited"
+  },
+  "sac-little-prince":{
+    "kind":"limited"
+  },
+  "keep-warm":{
+    "kind":"reviewed",
+    "url":"https://github.com/awesomeguy2323/keep-warm"
+  },
+  "higgsfield-fable-motion-four-formats":{
+    "kind":"reviewed",
+    "note":[
+      "作者提供教程及素材入口；未核实四个成片各自采用的完整输入。",
+      "The tutorial and resource entry are public; the exact inputs for each finished example were not verified."
+    ],
+    "url":"https://www.youtube.com/watch?v=aI3GJhX8rQs"
+  },
+  "dan-kieft-seedance25-threejs-previs":{
+    "kind":"limited"
+  },
+  "tetsuo-claude-code-warhammer-selects":{
+    "kind":"limited"
+  },
+  "periapsis":{
+    "kind":"limited"
+  },
+  "opus-creates":{
+    "kind":"limited"
+  },
+  "don-film":{
+    "kind":"limited"
+  },
+  "the-last-star-python":{
+    "kind":"limited"
+  },
+  "bide-danny-boy":{
+    "kind":"limited"
+  },
+  "voidlight-depths":{
+    "kind":"limited"
+  },
+  "uno-com-escada":{
+    "kind":"limited"
+  },
+  "small-magic":{
+    "kind":"limited"
+  },
+  "oil-paint":{
+    "kind":"limited"
+  },
+  "starry-nightrider":{
+    "kind":"limited"
+  },
+  "one-thread":{
+    "kind":"limited"
+  },
+  "procedural-rpg":{
+    "kind":"limited"
+  },
+  "the-tea-ride":{
+    "kind":"reviewed",
+    "url":"https://x.com/chetaslua/status/2125253343480275008"
+  },
+  "cinderwatch":{
+    "kind":"reviewed",
+    "url":"https://x.com/kevin_t_ngo/status/2125119969109418333"
+  },
+  "riemann-anime-intro":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=UoGY-e8_sss"
+  },
+  "claude-blender-commercial":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+  },
+  "rourke-claude-blender":{
+    "kind":"limited",
+    "url":"https://www.youtube.com/watch?v=DU9vZGXkD0Y",
+    "note":[
+      "作者链接了提示词指南，但公开页面要留邮箱，未核实原文。",
+      "The creator links a guide behind an email form; the exact text was not verified."
+    ]
+  },
+  "gta-cursed-trailer":{
+    "kind":"reviewed",
+    "url":"https://x.com/thedorbrothers/status/2123139649992311027"
+  },
+  "bilibili-fable-moba":{
+    "kind":"limited"
+  },
+  "wusuo-shanmen":{
+    "kind":"reviewed",
+    "url":"https://x.com/op7418/status/2120694045299327187"
+  },
+  "the-edge":{
+    "kind":"reviewed",
+    "url":"https://x.com/rileybrown/status/2119902109709537708"
+  },
+  "matt-pure-code-film":{
+    "kind":"reviewed",
+    "url":"https://x.com/mattshumer_/status/2119900920347828670"
+  },
+  "welcome-fable-worlds":{
+    "kind":"reviewed",
+    "url":"https://x.com/jeremyberman/status/2119869358679712206"
+  },
+  "legal-documents-scale":{
+    "kind":"reviewed",
+    "url":"https://aiwithayushman.com/blog/opus-5-5-is-insane-at-producing-videos"
+  },
+  "cat-garden":{
+    "kind":"reviewed",
+    "url":"https://x.com/BubbleBrain/status/2122313967473434639"
+  },
+  "fable-of-clawd":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=Bvb4DxB35MM"
+  },
+  "python-blender-ads":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=qyaHfXiT6d8"
+  },
+  "astral-realm":{
+    "kind":"reviewed",
+    "url":"https://x.com/scottstts/status/2121262812228141395"
+  },
+  "no-external-assets":{
+    "kind":"reviewed",
+    "url":"https://x.com/chetaslua/status/2121176151234330707"
+  },
+  "painted-valley":{
+    "kind":"reviewed",
+    "url":"https://x.com/BlendiByl/status/2120694003230560585"
+  },
+  "apimodels-blender-python":{
+    "kind":"reviewed",
+    "url":"https://apimodels.app/blender-python-claude-code"
+  },
+  "apimodels-threejs-export":{
+    "kind":"reviewed",
+    "url":"https://apimodels.app/claude-code-threejs"
+  },
+  "animated-show-intro":{
+    "kind":"reviewed",
+    "url":"https://x.com/kevin_t_ngo/status/2120540964909711415"
+  },
+  "blender-code-film":{
+    "kind":"reviewed",
+    "url":"https://varg.ai/how-to/skills/blender-code-film"
+  },
+  "nineties-toy-commercial":{
+    "kind":"reviewed",
+    "url":"https://x.com/kevin_t_ngo/status/2119972124211454139"
+  },
+  "pelican-bicycle":{
+    "kind":"reviewed",
+    "url":"https://x.com/techfren/status/2119924958134702276"
+  },
+  "portals":{
+    "kind":"reviewed",
+    "url":"https://portals-endless-worlds.netlify.app"
+  },
+  "what-the-water-keeps":{
+    "kind":"reviewed",
+    "url":"https://what-the-water-keeps.vercel.app/"
+  },
+  "connect-claude-code-to-blender":{
+    "kind":"reviewed",
+    "url":"https://thegrowthengine.net/connect-claude-code-to-blender"
+  },
+  "moss-keeper":{
+    "kind":"reviewed",
+    "url":"https://chetaslua.github.io/moss-keeper/"
+  },
+  "threejs-shorts":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=OtbLL6OBNE4"
+  },
+  "slop-newyork":{
+    "kind":"reviewed",
+    "url":"https://mrdoob.github.io/slop-newyork/"
+  },
+  "javascript-frames":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=rscb1DgJtNg"
+  },
+  "felix-studio-room":{
+    "kind":"reviewed",
+    "url":"https://felixpy.com"
+  },
+  "cloud-pass":{
+    "kind":"reviewed",
+    "url":"https://threeui.com/cloud-pass"
+  },
+  "saltmere":{
+    "kind":"reviewed",
+    "url":"https://threeui.com/saltmere"
+  },
+  "worlds-fair-reel":{
+    "kind":"limited"
+  },
+  "ai-vtuber-147":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=dNX6rNt5BYI"
+  },
+  "forest-walks":{
+    "kind":"reviewed",
+    "url":"https://forest-walks-at-dusk.openai.chatgpt.site/"
+  },
+  "nagi-reef":{
+    "kind":"reviewed",
+    "url":"https://nagi-reef-soundings.crystalosc.chatgpt.site/"
+  },
+  "nocturne-jukebox":{
+    "kind":"reviewed",
+    "url":"https://shadelurk.github.io/nocturne-jukebox/"
+  },
+  "peacock-svg":{
+    "kind":"limited"
+  },
+  "nuremberg-market":{
+    "kind":"limited"
+  },
+  "pixel-jet-game":{
+    "kind":"limited"
+  },
+  "city-disaster-sim":{
+    "kind":"limited"
+  },
+  "pink-sky-train":{
+    "kind":"reviewed",
+    "url":"https://x.com/soyukke_game/status/2119928049982640282",
+    "note":[
+      "原帖引用的是同提示词的旧作品；旧帖没有给出逐字文本。",
+      "The linked earlier example used the same prompt, but the earlier post does not show its text."
+    ]
+  },
+  "light-and-matter":{
+    "kind":"reviewed",
+    "url":"https://light-and-matter.openai.chatgpt.site/"
+  },
+  "space-elevator":{
+    "kind":"limited"
+  },
+  "escapement":{
+    "kind":"reviewed",
+    "url":"https://escapement.openai.chatgpt.site/"
+  },
+  "paris-atlas":{
+    "kind":"reviewed",
+    "url":"https://paris-atlas-street-explorer.openai.chatgpt.site/"
+  },
+  "notre-damn":{
+    "kind":"reviewed",
+    "url":"https://cathedral-walk.openai.chatgpt.site/"
+  },
+  "dot-rumble":{
+    "kind":"reviewed",
+    "url":"https://dot-rumble-arcade.openai.chatgpt.site/"
+  },
+  "terrarium":{
+    "kind":"reviewed",
+    "url":"https://terrarium-glasshouse-studio.openai.chatgpt.site/"
+  },
+  "gracia-f1":{
+    "kind":"reviewed",
+    "url":"https://www.linkedin.com/posts/georgiivysotskii_gracia-ai-pipeline-made-it-into-the-f1-broadcast-activity-7531039800741658625-JIuG"
+  },
+  "ink-studio":{
+    "kind":"reviewed",
+    "url":"https://x.com/JungleSilicon/status/2122245074608435600"
+  },
+  "splat-walk":{
+    "kind":"reviewed",
+    "url":"https://x.com/willeastcott/status/2118365587823001628"
+  },
+  "spark-radix":{
+    "kind":"reviewed",
+    "url":"https://x.com/sparkjsdev/status/2115852543708536881"
+  },
+  "insta360-house":{
+    "kind":"reviewed",
+    "url":"https://x.com/willeastcott/status/2102102073101947205"
+  },
+  "wascape":{
+    "kind":"reviewed",
+    "url":"https://www.wascape.com/"
+  },
+  "splat-reflections":{
+    "kind":"reviewed",
+    "url":"https://x.com/abstrakt314/status/2078122527226814490"
+  },
+  "voxel-collision":{
+    "kind":"reviewed",
+    "url":"https://x.com/willeastcott/status/2070110425648128245"
+  },
+  "supersplat-24m":{
+    "kind":"reviewed",
+    "url":"https://x.com/playcanvas/status/2062165374120894862"
+  },
+  "property-speedrun":{
+    "kind":"reviewed",
+    "url":"https://x.com/willeastcott/status/2052361551265321328"
+  },
+  "splat-fps":{
+    "kind":"reviewed",
+    "url":"https://blog.playcanvas.com/turning-a-gaussian-splat-into-a-videogame/"
+  },
+  "spark-2":{
+    "kind":"reviewed",
+    "url":"https://sparkjs.dev/"
+  },
+  "mrnerf-driving-sim":{
+    "kind":"limited"
+  },
+  "pico-alice-garden":{
+    "kind":"reviewed",
+    "url":"https://www.sina.cn/news/detail/5371792433879321.html",
+    "note":[
+      "可查成品发布与早期提案；未找到能对应成品的原始提示词。",
+      "Release and prototype materials are available, but no exact prompt for the finished work was verified."
+    ]
+  },
+  "pico-vibelab-workflow":{
+    "kind":"reviewed",
+    "url":"https://developer.picoxr.com/zh/distribute/"
+  },
+  "pico-shape-of-memory":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=qXra1lRQxr8"
+  },
+  "pico-yume":{
+    "kind":"reviewed",
+    "url":"https://www.youtube.com/watch?v=o1Gl3bLY7VE"
+  },
+  "pico-wall-town-wonders":{
+    "kind":"reviewed",
+    "url":"https://www.cyborn.be/game/wall-town-wonders"
+  },
+  "pico-infinite-inside":{
+    "kind":"reviewed",
+    "url":"https://www.infinite-inside.com/"
+  },
+  "pico-tripospatial":{
+    "kind":"limited"
+  },
+  "pico-story-pico":{
+    "kind":"reviewed",
+    "url":"https://www.story.app/zh/pico/"
+  },
+  "pico-earth-explorer":{
+    "kind":"reviewed",
+    "url":"https://github.com/nigelhartman/earth-explorer"
+  },
+  "pico-welcome-space":{
+    "kind":"reviewed",
+    "url":"https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-WelcomeSpace"
+  },
+  "pico-worldlabs-unity":{
+    "kind":"reviewed",
+    "url":"https://github.com/nigelhartman/worldlabs_unity#preview"
+  },
+  "pico-spatial-video":{
+    "kind":"reviewed",
+    "url":"https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialVideo"
+  },
+  "pico-spatial-audio":{
+    "kind":"reviewed",
+    "url":"https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialAudio"
+  },
+  "pico-spatial-mesh":{
+    "kind":"reviewed",
+    "url":"https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialMesh"
+  },
+  "seedance-nel":{
+    "kind":"reviewed",
+    "url":"https://www.labiennale.org/en/cinema/2026/venice-immersive/nel-blu"
+  },
+  "seedance-exploding":{
+    "kind":"reviewed",
+    "url":"https://competitionimmersive.festival-cannes.com/en/selection/the-exploding-girl-vr/"
+  },
+  "seedance-greatescape":{
+    "kind":"reviewed",
+    "url":"https://www.labiennale.org/en/cinema/2025/venice-immersive/great-escape"
+  },
+  "seedance-clouds":{
+    "kind":"reviewed",
+    "url":"https://www.labiennale.org/en/cinema/2025/venice-immersive/clouds-are-two-thousand-meters"
+  },
+  "seedance-goodbye":{
+    "kind":"reviewed",
+    "url":"https://www.labiennale.org/en/cinema/2025/venice-immersive/long-goodbye"
+  },
+  "seedance-bono":{
+    "kind":"reviewed",
+    "url":"https://www.apple.com/tv-pr/news/2025/02/apple-original-films-announces-groundbreaking-new-documentary-event-bono-stories-of-surrender-premiering-globally-on-may-30-on-apple-tv/"
+  },
+  "seedance-submerged":{
+    "kind":"reviewed",
+    "url":"https://www.apple.com/uk/newsroom/2024/10/apple-debuts-the-first-scripted-film-captured-in-apple-immersive-video/"
+  },
+  "seedance-goliath":{
+    "kind":"reviewed",
+    "url":"https://goliathvr.io/"
+  }
+};
+(() => {
+  'use strict';
+  const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
+  if(!cards.length)return;
+  const el=(tag,cls='',text='')=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;};
+  const dual=(tag,cls,zh,en)=>{const n=el(tag,cls);n.append(el('span','edition-zh',zh),el('span','edition-en',en));return n;};
+  const dialog=el('dialog','prompt-sheet');dialog.setAttribute('aria-labelledby','case-prompt-heading');
+  const bar=el('div','prompt-sheet-bar'), h=dual('h2','','原提示词','Original prompts');h.id='case-prompt-heading';
+  const close=dual('button','prompt-sheet-close','关闭','Close');close.type='button';
+  bar.append(h,close);const body=el('div','prompt-sheet-body');dialog.append(bar,body);document.body.append(dialog);
+  let previous;
+  close.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('close',()=>previous?.focus());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+  function HTTPS(value){try{const u=new URL(value);return u.protocol==='https:'?u.href:null;}catch{return null;}}
+  function open(card,button){
+    const r=data[card.dataset.id]; if(r?.kind!=='original')return;
+    previous=button;body.replaceChildren();
+    const title=card.querySelector('h2');
+    if(title){const label=el('p','prompt-case-name');for(const n of title.childNodes)label.append(n.cloneNode(true));body.append(label);}
+    if(r.note)body.append(dual('p','prompt-note',...r.note));
+    for(const item of r.items){
+      const url=HTTPS(item.url);if(!url)continue;
+      const block=el('section','prompt-source');
+      block.append(el('h3','',item.name));
+      if(item.quote){
+        block.append(dual('p','prompt-note','作者原文节录','Verbatim excerpt'),el('pre','prompt-excerpt',item.quote));
+      }
+      const a=dual('a','case-primary','打开作者发布的原文 ↗','Read original at source ↗');
+      a.href=url;a.target='_blank';a.rel='noopener noreferrer';block.append(a);body.append(block);
+    }
+    dialog.showModal();
+  }
+  for(const card of cards){
+    const footer=card.querySelector('.case-footer');
+    const r=data[card.dataset.id];if(!footer||!r)continue;
+    if(r.kind==='original'){
+      const b=dual('button','case-prompt-btn','原提示词','Original prompts');b.type='button';b.setAttribute('aria-haspopup','dialog');
+      b.addEventListener('click',()=>open(card,b));footer.insertBefore(b, footer.querySelector('.case-detail'));
+    }else{
+      const [zh,en]=r.kind==='reviewed'?['未核实原词','Exact prompt not verified']:['来源受限','Source access limited'];
+      const details=el('details','case-prompt-status');
+      details.append(dual('summary','',zh,en));
+      const note=r.note||(r.kind==='reviewed'?['在已能读取的公开资料中未找到可对应到这个作品的提示词原文。这不代表作者从未公开。','No exact prompt tied to this work was found in the public material reviewed.']:['原帖、回复或作者素材暂不能完整读取；尚不能判断有没有公开原词。','The original post, replies, or creator resources were not fully accessible.']);
+      details.append(dual('p','',...note));
+      const url=HTTPS(r.url);if(url){const a=dual('a','','查看已核对的来源 ↗','View reviewed source ↗');a.href=url;a.rel='noopener noreferrer';a.target='_blank';details.append(a);}
+      footer.insertBefore(details, footer.querySelector('.case-detail'));
+    }
+  }
+  const link=new URL(location.href), wanted=link.searchParams.get('prompt');
+  if(wanted){
+    const card=cards.find(c=>c.dataset.id===wanted&&!c.closest('[hidden]'));
+    const b=card?.querySelector('.case-prompt-btn');
+    if(b)requestAnimationFrame(()=>{card.scrollIntoView({block:'center'});open(card,b);});
+  }
+})();
