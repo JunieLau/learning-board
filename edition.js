@@ -119,13 +119,13 @@
     sectionData.push({panel,search,count,grid,info,note:panel.querySelector('.rank-note')});
     // Localized summaries are present before the first search interaction.
   }
-  let language='zh', sort='latest';
+  let language='zh', sort='latest', growthHint=false;
   function copy(zhText,enText){return language==='en'?enText:language==='bi'?zhText+' / '+enText:zhText;}
   const format=()=>new Intl.NumberFormat(language==='en'?'en':'zh-CN');
   function syncURL(){
     const u=new URL(location.href);
     if(language==='zh') u.searchParams.delete('lang'); else u.searchParams.set('lang',language);
-    if(sort==='latest') u.searchParams.delete('sort');else u.searchParams.set('sort','popular');
+    if(sort==='latest') u.searchParams.delete('sort');else u.searchParams.set('sort',sort);
     history.replaceState(null,'',u);
   }
   function apply(reorder) {
@@ -138,25 +138,37 @@
       search.setAttribute('aria-label',copy('搜索本栏案例','Search this section'));
       for(const b of panel.querySelectorAll('[data-order]')) {
         b.setAttribute('aria-pressed',String(b.dataset.order===sort));
-        b.textContent=b.dataset.order==='latest'?copy('最新','Latest'):copy('关注度','Popular');
+        const orderLabels={latest:['最新','Newest'],popular:['综合最佳','Best overall'],views:['最多观看','Most viewed'],growth:['增长最快','Fastest growth']};
+        b.textContent=copy(...orderLabels[b.dataset.order]);
+        if(b.dataset.order==='growth') b.title=copy('没有足够的同源可比采样，暂不排名','Not enough comparable snapshots from the same posts');
       }
       const items=panel.querySelector('[data-latest]');
       items.textContent=items.getAttribute('aria-pressed')==='true' ? copy('显示全部','Show all') : copy('本轮新增','New this round');
       if(reorder){
-        const list=[...info].sort((a,b)=>sort==='latest'?a.order-b.order
-        :(b.m?.group||0)-(a.m?.group||0)||(b.m?.points||0)-(a.m?.points||0)||(b.m?.views||0)-(a.m?.views||0)||a.order-b.order);
+        const list=[...info].sort((a,b)=>{
+          if(sort==='latest')return a.order-b.order;
+          if(sort==='views'){
+            const av=a.m?.n.views ?? -1, bv=b.m?.n.views ?? -1;
+            return bv-av || a.order-b.order;
+          }
+          return (b.m?.group||0)-(a.m?.group||0)||(b.m?.points||0)-(a.m?.points||0)||(b.m?.views||0)-(a.m?.views||0)||a.order-b.order;
+        });
         for(const entry of list) grid.append(entry.card);
       }
       const seen=info.filter(x=>!x.card.hidden).length;
       const q=seen===info.length?String(seen):seen+' / '+info.length;
       count.textContent=copy(q+' 个项目',q+' projects');
-      const known=info.filter(x=>x.m).length;
-      note.hidden=sort!=='popular';
-      note.textContent=known
-        ? copy('按已记录的公开互动数排序；只有播放量的排在后面。未核实的数据不参与排名。数据为来源快照，非实时。','Ranked by recorded public interactions. View-only records follow; unverified cases stay unranked. These are snapshots, not live counts.')
-        : copy('这一栏暂没有可核实的公开互动数据，保留最新排列。','No verified public engagement figures in this section; newest-first order is retained.');
+      const known=info.filter(x=>sort==='views'?x.m && x.m.n.views!==undefined:!!x.m).length;
+      note.hidden=sort==='latest'&&!growthHint;
+      note.textContent=growthHint
+        ? copy('增长最快暂未开放：需要同一原帖在可比时间窗内的两次公开记录。','Fastest growth is unavailable until comparable public snapshots exist for the same posts.')
+        : !known
+          ? copy('这一栏暂没有可核实的数据，保留最新排列。','No verified figures in this section; newest-first order is retained.')
+          : sort==='views'
+            ? copy('按公开观看或原帖浏览量排序。X 的数字是帖文浏览，不等于视频播放；未公开数据排在后面。','Sorted by public views or post impressions. X counts are post views, not video plays. Missing figures come last.')
+            : copy('按公开点赞、评论、转发等互动总数排序，仅有观看量的列在后面。无数据的不参与排名，数值为来源快照。','Sorted by public interactions. View-only records follow, and unverified cases are unranked. Figures are snapshots.');
       for(const entry of info){
-        entry.indicator.hidden=sort!=='popular';
+        entry.indicator.hidden=sort==='latest';
         entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
         const b=entry.card.querySelector('.study-button');
         if(b){
@@ -172,11 +184,14 @@
   function stateFromURL(){
     const q=new URLSearchParams(location.search);
     language=['en','bi'].includes(q.get('lang'))?q.get('lang'):'zh';
-    sort=q.get('sort')==='popular'?'popular':'latest';
+    sort=['popular','views'].includes(q.get('sort')) ? q.get('sort') : 'latest';
   }
   stateFromURL();apply(true);
   for(const b of document.querySelectorAll('[data-language]')) b.addEventListener('click',()=>{language=b.dataset.language;syncURL();apply(false);});
-  for(const b of document.querySelectorAll('[data-order]')) b.addEventListener('click',()=>{sort=b.dataset.order;syncURL();apply(true);});
+  for(const b of document.querySelectorAll('[data-order]')) b.addEventListener('click',()=>{
+    if(b.dataset.order==='growth'){growthHint=!growthHint;apply(false);return;}
+    growthHint=false;sort=b.dataset.order;syncURL();apply(true);
+  });
   for(const x of sectionData){
     x.search.addEventListener('input',()=>apply(false));
     x.panel.querySelector('[data-latest]').addEventListener('click',()=>apply(false));

@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Junie Lau 的 AI 影像学习网站：Claude、OpenAI、高斯泼溅、PICO Vibe Lab 与 Seedance Space 的作品和制作资料。">
   <title>AI 影像学习 · Junie Lau</title>
-  <link rel="stylesheet" href="catalog.css?v=2026-12-03-learning-editions">
-  <link rel="stylesheet" href="edition.css?v=2026-12-03-learning-editions">
-  <script src="catalog.js?v=2026-12-03-learning-editions" defer></script>
-  <script src="edition-data.js?v=2026-12-03-learning-editions" defer></script>
-  <script src="edition.js?v=2026-12-03-learning-editions" defer></script>
+  <link rel="stylesheet" href="catalog.css?v=2026-12-03-learning-editorial">
+  <link rel="stylesheet" href="edition.css?v=2026-12-03-learning-editorial">
+  <script src="catalog.js?v=2026-12-03-learning-editorial" defer></script>
+  <script src="edition-data.js?v=2026-12-03-learning-editorial" defer></script>
+  <script src="edition.js?v=2026-12-03-learning-editorial" defer></script>
+  <link rel="stylesheet" href="editorial.css?v=2026-12-03-learning-editorial">
+  <script src="case-models.js?v=2026-12-03-learning-editorial" defer></script>
+  <script src="editorial.js?v=2026-12-03-learning-editorial" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">跳到内容</a>
@@ -41,9 +44,12 @@
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
         <span class="catalog-count" data-count role="status">64 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
-          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">关注度</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
         </div>
         <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
@@ -1793,9 +1799,12 @@
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
         <span class="catalog-count" data-count role="status">21 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
-          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">关注度</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
         </div>
         <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
@@ -2450,9 +2459,12 @@
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
         <span class="catalog-count" data-count role="status">13 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
-          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">关注度</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
         </div>
         <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
@@ -2880,9 +2892,12 @@
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
         <span class="catalog-count" data-count role="status">14 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
-          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">关注度</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
         </div>
         <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
@@ -3037,9 +3052,12 @@
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
         <span class="catalog-count" data-count role="status">8 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
-          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">关注度</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
         </div>
         <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
