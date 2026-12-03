@@ -1,4 +1,8 @@
-# 学习板 / Learning Board
+# AI 影像学习 / Creative Learning
+
+自 2026-12-03 起，公开入口改为正常滚动的目录网页，保留 `#claude`、`#openai`、`#gsplat`、`#pico`、`#seedance` 以及旧式 `?board=` 链接。`index.html` 放各栏原始卡片，`catalog.css` 和 `catalog.js` 管理响应式网格、导航、排序及本机学习状态。不要重排卡片来源或替换封面；新增卡请保留 `data-id`、公开日期和原始出处。更新批次按钮由 `catalog.js` 中对应栏目的 cycle 和卡片的 `data-cycle` 关联，改版后按需同步更新。`board.js`、`styles.css` 和以下说明是旧版画布存档，不再由新页面加载。旧浏览器的已学与笔记会迁移，不迁移画布摆放。
+
+## 旧版画布维护记录
 
 2026-12-01 补充（`2026-12-01-opus56-front`）：Opus 5.6 / Next 社区案例置顶，同组内仍按首发日期排序；型号未获 Anthropic 确认。Claude 板 55 张，其中 14 张为型号存疑。OpenAI 和高斯泼溅板的内容没有变化。 新收 Opus Creates、The Last Star 与 bide。
 
