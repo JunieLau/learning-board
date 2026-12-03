@@ -2,7 +2,6 @@
   'use strict';
   const data=window.fundingSnapshot;
   if (!data?.funding || !data?.studio) return;
-  const sourceURL='https://junielau.com/ai-entertainment-funding/';
   const root=document.documentElement, q=id=>document.getElementById(id);
   const url=new URL(location.href);
   const buy=q('finance-order'), search=q('finance-search'), filter=q('finance-filter'), grid=q('finance-grid');
@@ -48,7 +47,7 @@
     }
     figure.append(credit);return figure;
   }
-  function buildCase(id,name,asset,key,date,amount,intro,more,sourceLinks,affiliated=[],images=[]){
+  function buildCase(id,name,asset,key,date,amount,intro,more,sourceLinks,affiliated=[],images=[],typeLabel){
     const card=el('article','card finance-card');card.id=id;
     card.append(artwork(name,asset));
     const meta=el('div','meta');
@@ -61,6 +60,7 @@
     if(selected)foot.append(link(selected.url,selected.label||copy('查看来源','View source'),'case-primary'));
     const detail=el('details','case-detail');detail.append(el('summary','',copy('资料详情','Full record')));
     const body=el('div','case-detail-body');lines(body,copy('资料说明','Original research note'),intro);
+    lines(body,copy('资料类型','Record type'),typeLabel);
     lines(body,copy('给创作者的启发','Takeaway for creators'),more);
     const list=links(sourceLinks);if(list.childElementCount){body.append(el('h3','',copy('原始资料与出处','Primary sources')),list);}
     if(images.length>1){
@@ -78,7 +78,7 @@
     }
     detail.append(body);foot.append(detail);meta.append(foot);card.append(meta);return card;
   }
-  function deal(item,covers) {return buildCase(item.id,item.name,covers[item.id],item.tag,item.date,item.amount,item.summary,item.insight,item.links);}
+  function deal(item,covers) {return buildCase(item.id,item.name,covers[item.id],item.tag,item.date,item.amount,item.summary,item.insight,item.links,[],[],item.typeLabel);}
   function auditCard(row,index){
     const images=keep(row.images);
     return buildCase('audit-record-'+index,row.name,images[0],[row.statusLabel,row.group].filter(Boolean).join(' · '),row.date||row.asOf,row.amount,row.summary,null,row.links,keep(row.cardIds),images);
@@ -102,7 +102,7 @@
     info.replaceChildren();
     if(info.hidden)return;
     const a=data.studio.audit;
-    info.append(el('p','',a.title),el('p','',a.intro));
+    info.append(el('p','',a.title),el('p','',a.intro),el('p','',a.preview));
     if(a.asOf)info.append(el('p','',copy('核查截至 ','Audit as of ')+a.asOf));
     const detail=el('details');detail.append(el('summary','',copy('核查范围与限制','Scope and limitations')),el('p','',a.scopeNote));
     info.append(detail,links(a.sources));
@@ -176,33 +176,11 @@
   });
   window.addEventListener('popstate',()=>{mode=location.hash==='#fbrc-audit'?'fbrc-audit':'deals';filter.value='all';search.value='';apply();});
   for(const e of [buy,filter])e.addEventListener('change',render);search.addEventListener('input',render);
-  apply();
-  async function source(path){
-    const controller=new AbortController();
-    const timeout=setTimeout(()=>controller.abort(),6500);
-    try{
-      const response=await fetch(sourceURL+path,{cache:'no-cache',signal:controller.signal});
-      if(!response.ok)return null;
-      const html=await response.text();
-      const take=id=>{
-        const nonce='<script id="'+id+'" type="application/json">';
-        const at=html.indexOf(nonce);
-        return at<0?null:JSON.parse(html.slice(at+nonce.length,html.indexOf('</script>',at)));
-      };
-      const items=take('funding-data'), covers=take('catalogue-covers');
-      if(!items?.length||!covers||items.some(x=>!x?.id||typeof x.name!=='string'))return null;
-      if(path) {
-        const audit=take('fbrc-audit-data');if(!audit?.rows?.length)return null;
-        return {items,covers,audit};
-      }
-      const dates=html.match(/const DATE_OVERRIDES=(\{[^\n]+\});/);
-      return {items,covers,overrides:dates?JSON.parse(dates[1]):data.funding.overrides};
-    } catch(_){return null;} finally {clearTimeout(timeout);}
+  try {
+    apply();
+    q('fbrc-audit').hidden=true;
+    document.querySelector('.finance-tools').hidden=false;
+  } catch (error) {
+    console.error('Could not enable funding filters; static records remain available.',error);
   }
-  Promise.all([source(''),source('studios/')]).then(([f,s])=>{
-    let changed=false;
-    if(f&&JSON.stringify(f)!==JSON.stringify(data.funding)){data.funding=f;changed=true;}
-    if(s&&JSON.stringify(s)!==JSON.stringify(data.studio)){data.studio=s;changed=true;}
-    if(changed)apply();
-  });
 })();
