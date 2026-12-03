@@ -94,7 +94,7 @@
       const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       let shown = 0;
       for (const card of cards) {
-        const match = (!latest || card.dataset.cycle === cycle) && words.every(term => haystack.get(card.dataset.id).includes(term));
+        const match = (!latest || card.dataset.cycle === cycle) && words.every(term => card.textContent.toLowerCase().includes(term));
         card.hidden = !match;
         if (match) shown++;
       }
@@ -131,6 +131,7 @@
     const heading = byId.get(id).querySelector('h1');
     document.title = heading.textContent + ' · AI 影像学习';
     if (scroll) window.scrollTo(0,0);
+    document.dispatchEvent(new CustomEvent('catalog:tab',{detail:id}));
   };
   const navigate = (event,id) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
