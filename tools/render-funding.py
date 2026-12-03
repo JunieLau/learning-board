@@ -76,17 +76,19 @@ def card(id, row, images):
 deals = {x['id']: x for x in funding['items']}
 deals_html = '\n'.join(card(x['id'], x, [funding['covers'].get(x['id'])]) for x in sorted(deals.values(), key=date, reverse=True))
 studio_html = '\n'.join(card(x['id'], x,[studio['covers'].get(x['id'])]) for x in studio['items']) + '\n'
-studio_html += '\n'.join(card(f'audit-record-{i}', x, x.get('images',[])) for i,x in enumerate(audit['rows']) if not x.get('contextOnly'))
-context_html = ''.join(f'<li>{e(x["name"])}：{e(x["summary"])}<p class="links">{links(x.get("links",[]))}</p></li>' for x in audit['rows'] if x.get('contextOnly'))
+studio_html += '\n'.join(card(x.get('key', f'audit-record-{i}'), x, x.get('images',[])) for i,x in enumerate(audit['rows']) if not x.get('contextOnly'))
+context_html = ''.join(f'<li>{e(x["name"])}（{e(x.get("group"))}）：{e(x["summary"])}<p class="links">{links(x.get("links",[]))}</p></li>' for x in audit['rows'] if x.get('contextOnly'))
 section = f'''<div class="finance-scope">
 <p>{e(audit['title'])}</p><p>{e(audit['intro'])}</p><p>{e(audit['preview'])}</p><p>核查截至 {e(audit['asOf'])}</p>
 <details><summary>核查范围与限制</summary><p>{e(audit['scopeNote'])}</p></details><p class="links">{links(audit['sources'])}</p>
 </div><div class="catalog-grid">{studio_html}</div>
-<details class="finance-context"><summary>报告背景与相关机构</summary><ul>{context_html}</ul></details>'''
+<details class="finance-context"><summary>原文具名提及 · 非独立访谈</summary><ul>{context_html}</ul></details>'''
+
+related_html = '\n'.join(card(x['key'], {**x, 'tag': x['origin']}, x.get('images',[])) for x in funding.get('related',[]))
 
 index = root / 'index.html'
 html = index.read_text()
-for key, body in [('DEALS', deals_html), ('AUDIT', section)]:
+for key, body in [('DEALS', deals_html), ('AUDIT', section), ('RELATED', related_html)]:
     start, end = f'<!-- {key}:START -->', f'<!-- {key}:END -->'
     assert html.count(start) == html.count(end) == 1
     a,b = html.index(start)+len(start),html.index(end)

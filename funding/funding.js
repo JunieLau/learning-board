@@ -79,9 +79,9 @@
     detail.append(body);foot.append(detail);meta.append(foot);card.append(meta);return card;
   }
   function deal(item,covers) {return buildCase(item.id,item.name,covers[item.id],item.tag,item.date,item.amount,item.summary,item.insight,item.links,[],[],item.typeLabel);}
-  function auditCard(row,index){
+  function auditCard(row,index,related=false){
     const images=keep(row.images);
-    return buildCase('audit-record-'+index,row.name,images[0],[row.statusLabel,row.group].filter(Boolean).join(' · '),row.date||row.asOf,row.amount,row.summary,null,row.links,keep(row.cardIds),images);
+    return buildCase((row.key||'audit-record-'+index),row.name,images[0],(related?[row.statusLabel,row.origin]:[row.statusLabel,row.group]).filter(Boolean).join(' · '),row.date||row.asOf,row.amount,row.summary,null,row.links,keep(row.cardIds),images);
   }
   function getDate(item) {
     const d=String(item.sortDate||data.funding.overrides?.[item.id]||item.date||'').match(/^((?:19|20)\d{2})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?(?![\d-])/u);
@@ -114,6 +114,8 @@
     q('finance-order-wrap').hidden=studio;
     q('finance-empty').textContent=copy('没有符合条件的资料。','No matching records.');
     const context=q('finance-context');context.hidden=true;
+    const related=q('finance-related');related.hidden=true;
+    const relatedGrid=q('finance-related-grid');
     let nodes=[],total=0;
     if(!studio) {
       const items=data.funding.items.filter(x=>(f==='all'||x.category===f)&&matches(x));
@@ -123,22 +125,29 @@
         return buy.value==='oldest'?m-n:n-m;
       });
       nodes=items.map(i=>deal(i,data.funding.covers));total=items.length;
+      const more=f==='all'?keep(data.funding.related).filter(matches):[];
+      related.hidden=!more.length;
+      related.querySelector('summary').textContent=copy('报告外补充｜官网地图与延伸核查','Outside the PDF | Map and supplemental research');
+      q('finance-related-note').textContent=copy('以下不计入 FBRC 原 PDF 的访谈名单。','These records are not part of the original report interviews.');
+      relatedGrid.replaceChildren(...more.map((r,index)=>auditCard(r,index,true)));
+      if(words.length&&more.length)related.open=true;
     } else {
       const rows=data.studio.audit.rows.map((r,index)=>({r,index})).filter(({r})=>(f==='all'||f===r.status)&&matches(r));
       const reports=data.studio.items.filter(x=>f==='all'&&matches(x));
       nodes=[...reports.map(i=>deal(i,data.studio.covers)),...rows.filter(x=>!x.r.contextOnly).map(({r,index})=>auditCard(r,index))];
       const bg=rows.filter(x=>x.r.contextOnly);context.hidden=!bg.length;
-      context.querySelector('summary').textContent=copy('报告背景与相关机构','Report context and related organizations');
+      context.querySelector('summary').textContent=copy('原文具名提及 · 非独立访谈','Named in the PDF · not separately interviewed');
       context.querySelector('ul').replaceChildren(...bg.map(({r})=>{
-        const li=el('li','',r.name+'：'+r.summary);li.append(links(r.links));return li;
-      }));total=rows.length+reports.length;
+        const li=el('li','',r.name+'（'+r.group+'）：'+r.summary);li.append(links(r.links));return li;
+      }));total=rows.filter(({r})=>!r.contextOnly).length+reports.length;
     }
     grid.replaceChildren(...nodes);
     q('finance-count').textContent=copy(total+' 条资料',total+' records');
-    q('finance-empty').hidden=total>0;
+    q('finance-empty').hidden=total>0||!related.hidden||!context.hidden;
     if (wanted && !rendered) {
       const card=q(wanted);
       if(card) {
+        if(related.contains(card))related.open=true;
         const detail=card.querySelector('details');if(detail)detail.open=true;
         requestAnimationFrame(()=>card.scrollIntoView({block:'start'}));
       }
