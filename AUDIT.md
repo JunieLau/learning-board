@@ -1,3 +1,50 @@
+# 本轮 · 2026-12-03（`2026-12-03-round`）
+
+官方型号核对：2026-12-03 22:51（亚洲/上海）。Anthropic 模型总览列 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next；OpenAI 模型页旗舰为 GPT-6.2 Astra（`gpt-6.2-astra`，推理强度 low…max；“max” 是推理强度，不是型号），另列 GPT-6.2 Sol、GPT-6 Luna、GPT-6.1 Terra、GPT-6 Cyber。
+
+检索范围：2026-11-24 至 2026-12-03 的 X 全量检索（重点近三天），并参考 awesome-fable-5.2、awesome-gpt-6.2 列表和 AI NEWS REPORTER 线索；互动数据均为 X API 公开指标，读取于 2026-12-03 23:01（亚洲/上海）。
+
+新收 8 张（Claude 7、OpenAI 1）：Claude 64→71（型号存疑 14→16），OpenAI 21→22（独立作品 13→14），高斯泼溅 13、PICO 14、Seedance 8 不变。
+
+- [Emberwick｜一天做出的像素银河城](https://x.com/xikhar/status/2127443467651747840) · Shikhar · @xikhar · 2026-12-01T00:43:43+08:00 · claude。Claude Fable 5.2 + fal MCP（作者原帖）。数据（12-03 23:01）：曝光 715221、赞 5763、转 368、引用 124、回复 333、收藏 5084、视频播放 331342。链接：[原帖](https://x.com/xikhar/status/2127443467651747840)；[试玩 Demo](https://xikhar.github.io/emberwick-demo/)；[作者制作拆解视频](https://x.com/xikhar/status/2127886539103609325)；[完整提示词（Gist）](https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525)。
+- [Blade Runner 雨夜街景｜用 Claude 导演一场 UE 5.8 镜头](https://x.com/echtzeittokyo/status/2127813220690010219) · echtzeittokyo · @echtzeittokyo · 2026-12-02T01:12:59+08:00 · claude。Claude Fable 5.2 / Opus 5.5 + Seedream + Tripo + UE 5.8 Python（作者视频字幕）。数据（12-03 23:01）：曝光 91872、赞 1951、转 164、引用 26、回复 74、收藏 1678、视频播放 41149。链接：[原帖（含完整拆解视频）](https://x.com/echtzeittokyo/status/2127813220690010219)。
+- [作画预算被砍的动画｜把「省成本」本身拍成笑点](https://x.com/nakazakifam/status/2127657602318270867) · 中崎工房 · @nakazakifam · 2026-12-01T14:54:37+08:00 · claude。Claude Opus 5.5 / Fable 5.2 + GPT-Image + ElevenLabs 等（作者原帖）。数据（12-03 23:01）：曝光 84868、赞 1025、转 106、引用 19、回复 22、收藏 1106、视频播放 40099。链接：[原帖](https://x.com/nakazakifam/status/2127657602318270867)；[相邻教程：同作者《桃太郎》前作与制作说明](https://x.com/nakazakifam/status/2126487354131275887)。
+- [Serpent's Sun｜大到作者自己也没逛完的青铜时代世界](https://x.com/Izkimar/status/2127835103841681724) · Izkimar · @Izkimar · 2026-12-02T02:39:56+08:00 · claude。Claude Fable 5.2 + Spawn 7（作者原帖与长文）。数据（12-03 23:01）：曝光 389325、赞 3233、转 203、引用 43、回复 260、收藏 2433、视频播放 166530。链接：[原帖](https://x.com/Izkimar/status/2127835103841681724)；[Spawn 作品页](https://www.spawn.co/@izkimar/serpent-s-sun)；[作者长文：像导演一样「种」世界](https://x.com/Izkimar/status/2128269208916025589)。
+- [PLATFORM 0｜会翻牌的午夜到站牌](https://x.com/yoshi_visuals/status/2127029072429830199) · Yoshi / よっしぃ · @yoshi_visuals · 2026-11-29T21:17:03+08:00 · claude。Claude Opus 5.5 + Three.js（作者原帖与技术回复）。数据（12-03 23:01）：曝光 101390、赞 613、转 36、引用 8、回复 8、收藏 801、视频播放 38650。链接：[原帖](https://x.com/yoshi_visuals/status/2127029072429830199)；[浏览器版 Demo](https://yoshi-visuals.github.io/platform-0/)；[作者技术备注](https://x.com/yoshi_visuals/status/2127029674597593209)。
+- [The Golden Line｜无尽的电影感火车旅程](https://x.com/prasenx/status/2127035541594296533) · Prasenjit · @prasenx · 2026-11-29T21:42:46+08:00 · claude。作者原帖写 "Sonnet Next"；仓库提交 Co-authored-by 为 Claude Sonnet 5.5 ×3、Claude Opus 5.5 ×2。**型号存疑**。数据（12-03 23:01）：曝光 239233、赞 2428、转 170、引用 44、回复 157、收藏 2117、视频播放 104582。链接：[原帖](https://x.com/prasenx/status/2127035541594296533)；[在线乘坐](https://starknightt.github.io/golden-line/)；[源码 StarKnightt/golden-line](https://github.com/StarKnightt/golden-line)；[原始提示词 PROMPT.md](https://github.com/StarKnightt/golden-line/blob/main/PROMPT.md)。
+- [石砌泳池小世界｜先在 Blender 搭，再交给 Claude 做水](https://x.com/SolutionB2u/status/2127910838048559254) · solutionb · @SolutionB2u · 2026-12-02T07:40:53+08:00 · claude。作者写 "made with sonnet 5.6 i guess"；三条自回复对分工说法不一致；Blender → Three.js。**型号存疑**。数据（12-03 23:01）：曝光 149435、赞 4086、转 294、引用 20、回复 111、收藏 1872、视频播放 60451。链接：[原帖](https://x.com/SolutionB2u/status/2127910838048559254)；[作者说明分工的回复](https://x.com/SolutionB2u/status/2127915647153631320)。
+- [Felix Studio｜把个人网站做成能摸的工作室](https://x.com/gofelixpy/status/2126133038300238290) · Felix Yang · @gofelixpy · 2026-11-27T09:56:32+08:00 · openai。GPT-6.2 Astra（作者原帖写出确切型号；"Ultra mode" 为运行模式）+ Blender + Three.js。数据（12-03 23:01）：曝光 193020、赞 1723、转 79、引用 5、回复 45、收藏 442、视频播放 9220。链接：[原帖](https://x.com/gofelixpy/status/2126133038300238290)；[在线体验 felixpy.com](https://felixpy.com)。
+
+未收与候选：
+
+- @liyue_ai · 织物实验室（GPT-6.2 Astra）：约 380 万曝光/4715 赞，但内容为撕扯女性下半身模型丝袜的性化演示，热度主要由该内容驱动，不收。
+- @synthwavedd · Horizon Drive 无限驾驶（作者称 Sonnet Next）：384041 曝光/3288 赞；未找到可确认的公开试玩或源码，回复以型号传闻为主；继续候选。
+- @AravSrinivas · 8848 / Aphelion：Perplexity CEO 推广自家产品，属官方宣传，不计入社区共识。
+- @rewind02, @lumenxbt · 工作流汇总帖：转述他人作品，非原创作品。
+- @EnvolDev, @pr0mptcat, @0xmurasame, @vib3coded, @noclipepe 等 · 模型对比剪辑：模型横评，不是作品。
+- @iamchuck504 · CRASHTERRA：45678 曝光但仅 76 赞，社区认可不足。
+- @AIQuanting · Warship Workshop：约 3.2 万曝光/775 赞，Opus 与 Neon 混用，未达线。
+- kevin（帐号见检索记录） · Tokyo 作品：33872/893，未达线。
+- @vib3coded · 飞船竞速：13249/225，未达线。
+- @chetaslua · Opus 5.5 Blender（12-03）：11454/200，过新且未达线，下轮复查。
+- @RezAIT00 · Sonnet 5.6 系列：数据偏低。
+- @SPAC89 · 作品：约 1.7 万/372，未达线。
+- @RainG999 · Astra 复刻 chetaslua 作品：9.5k/56，且为复刻。
+- @diegocabezas01, @Im_IrushiK · Astra Ultra 提示词：数据低，偏提示词。
+- @hajimetwi3 · Astra Max 水族箱：26299/277，未达线；"Max" 为推理强度不是型号。
+- @kloss_xyz · Route 66：约 4.6k，未达线。
+- @YFeng2022 · 作品：10k/84，未达线。
+- @valuetheater · 纸艺：10.9k/197，未达线。
+- @Rubzem · Getting There：51k/465，赞数低，候选。
+- @ofilipeflores · Rio：43.5k/856，接近线，候选。
+- @scottstts · Exponential：35k/807，接近线，候选。
+
+说明：
+- 2026-12-03 站点已改为响应式目录（非旧画布），本轮按现行目录排序：Claude 板按板上更新日期再按首发时间倒序；旧画布规格中的 8 列/平移缩放不再适用。
+- Golden Line 在 12-01 “Claude 5.6” 专项中因作者只写 Sonnet Next 而列候选；本轮按常规型号存疑规则收录，卡面写明作者原话与提交署名。
+- Emberwick 作者 Shikhar 在 fal 工作，卡面已披露利益关系。
+- 已知旧问题（main 上已存在，非本轮引入）：在 PICO 栏点「本轮新增」时 edition.js:182 报 null.textContent。
+
 # 补充 · 2026-12-01（`2026-12-01-opus56-front`）
 
 Opus 5.6 / Next 社区案例置顶，同组内仍按首发日期排序；型号未获 Anthropic 确认。Claude 板 55 张，其中 14 张为型号存疑。OpenAI 和高斯泼溅板的内容没有变化。

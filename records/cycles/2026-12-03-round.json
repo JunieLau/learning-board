@@ -1,0 +1,450 @@
+{
+  "cycle": "2026-12-03-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-03T23:01:00+08:00",
+  "request": "Routine: 每72小时更新 Learning Board（2026-12-03 22:49 触发）",
+  "search_window": "2026-11-24 起（上次成功 12-01 + 7 天回看），重点 11-30 至 12-03；X 全量检索 + awesome-fable-5.2 / awesome-gpt-6.2 列表 + AI NEWS REPORTER 线索",
+  "official_model_check": {
+    "checked_at": "2026-12-03T22:51:00+08:00",
+    "sources": [
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://www.anthropic.com/news",
+      "https://developers.openai.com/api/docs/models"
+    ],
+    "claude_current": [
+      "Claude Fable 5.2",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "Claude Mythos 5.2 (limited)"
+    ],
+    "opus_56": "not on official model table",
+    "sonnet_56": "not on official model table",
+    "sonnet_next": "not on official model table",
+    "openai_flagship": "GPT-6.2 Astra (gpt-6.2-astra; reasoning effort low…max)",
+    "openai_other": [
+      "GPT-6.2 Sol",
+      "GPT-6 Luna",
+      "GPT-6.1 Terra",
+      "GPT-6 Cyber"
+    ]
+  },
+  "live_counts_before": {
+    "claude": 64,
+    "openai": 21,
+    "gsplat": 13,
+    "pico": 14,
+    "seedance": 8,
+    "claude_model_unverified": 14
+  },
+  "live_counts_after": {
+    "claude": 71,
+    "openai": 22,
+    "gsplat": 13,
+    "pico": 14,
+    "seedance": 8,
+    "total": 128,
+    "claude_model_unverified": 16,
+    "openai_independent": 14
+  },
+  "added": [
+    {
+      "id": "emberwick",
+      "board": "claude",
+      "title": "Emberwick｜一天做出的像素银河城",
+      "author": "Shikhar · @xikhar",
+      "url": "https://x.com/xikhar/status/2127443467651747840",
+      "original_published_at": "2026-12-01T00:43:43+08:00",
+      "author_claim": "Claude Fable 5.2 + fal MCP（作者原帖）",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/xikhar/status/2127443467651747840"
+        },
+        {
+          "label": "试玩 Demo",
+          "url": "https://xikhar.github.io/emberwick-demo/"
+        },
+        {
+          "label": "作者制作拆解视频",
+          "url": "https://x.com/xikhar/status/2127886539103609325"
+        },
+        {
+          "label": "完整提示词（Gist）",
+          "url": "https://gist.github.com/xikhar/4ebdb9a8e5d01f2ada942dedaefcf525"
+        }
+      ],
+      "preview": "images/emberwick/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 715221,
+        "likes": 5763,
+        "reposts": 368,
+        "quotes": 124,
+        "replies": 333,
+        "bookmarks": 5084,
+        "video_views": 331342
+      }
+    },
+    {
+      "id": "blade-runner-ue-street",
+      "board": "claude",
+      "title": "Blade Runner 雨夜街景｜用 Claude 导演一场 UE 5.8 镜头",
+      "author": "echtzeittokyo · @echtzeittokyo",
+      "url": "https://x.com/echtzeittokyo/status/2127813220690010219",
+      "original_published_at": "2026-12-02T01:12:59+08:00",
+      "author_claim": "Claude Fable 5.2 / Opus 5.5 + Seedream + Tripo + UE 5.8 Python（作者视频字幕）",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖（含完整拆解视频）",
+          "url": "https://x.com/echtzeittokyo/status/2127813220690010219"
+        }
+      ],
+      "preview": "images/blade-runner-ue-street/preview.jpg",
+      "preview_source": "原帖视频静帧（最后一镜 FINAL SHOT，含原片字幕条）",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 91872,
+        "likes": 1951,
+        "reposts": 164,
+        "quotes": 26,
+        "replies": 74,
+        "bookmarks": 1678,
+        "video_views": 41149
+      }
+    },
+    {
+      "id": "anime-budget-cut",
+      "board": "claude",
+      "title": "作画预算被砍的动画｜把「省成本」本身拍成笑点",
+      "author": "中崎工房 · @nakazakifam",
+      "url": "https://x.com/nakazakifam/status/2127657602318270867",
+      "original_published_at": "2026-12-01T14:54:37+08:00",
+      "author_claim": "Claude Opus 5.5 / Fable 5.2 + GPT-Image + ElevenLabs 等（作者原帖）",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/nakazakifam/status/2127657602318270867"
+        },
+        {
+          "label": "相邻教程：同作者《桃太郎》前作与制作说明",
+          "url": "https://x.com/nakazakifam/status/2126487354131275887"
+        }
+      ],
+      "preview": "images/anime-budget-cut/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 84868,
+        "likes": 1025,
+        "reposts": 106,
+        "quotes": 19,
+        "replies": 22,
+        "bookmarks": 1106,
+        "video_views": 40099
+      }
+    },
+    {
+      "id": "serpents-sun",
+      "board": "claude",
+      "title": "Serpent's Sun｜大到作者自己也没逛完的青铜时代世界",
+      "author": "Izkimar · @Izkimar",
+      "url": "https://x.com/Izkimar/status/2127835103841681724",
+      "original_published_at": "2026-12-02T02:39:56+08:00",
+      "author_claim": "Claude Fable 5.2 + Spawn 7（作者原帖与长文）",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/Izkimar/status/2127835103841681724"
+        },
+        {
+          "label": "Spawn 作品页",
+          "url": "https://www.spawn.co/@izkimar/serpent-s-sun"
+        },
+        {
+          "label": "作者长文：像导演一样「种」世界",
+          "url": "https://x.com/Izkimar/status/2128269208916025589"
+        }
+      ],
+      "preview": "images/serpents-sun/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 389325,
+        "likes": 3233,
+        "reposts": 203,
+        "quotes": 43,
+        "replies": 260,
+        "bookmarks": 2433,
+        "video_views": 166530
+      }
+    },
+    {
+      "id": "platform-0",
+      "board": "claude",
+      "title": "PLATFORM 0｜会翻牌的午夜到站牌",
+      "author": "Yoshi / よっしぃ · @yoshi_visuals",
+      "url": "https://x.com/yoshi_visuals/status/2127029072429830199",
+      "original_published_at": "2026-11-29T21:17:03+08:00",
+      "author_claim": "Claude Opus 5.5 + Three.js（作者原帖与技术回复）",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/yoshi_visuals/status/2127029072429830199"
+        },
+        {
+          "label": "浏览器版 Demo",
+          "url": "https://yoshi-visuals.github.io/platform-0/"
+        },
+        {
+          "label": "作者技术备注",
+          "url": "https://x.com/yoshi_visuals/status/2127029674597593209"
+        }
+      ],
+      "preview": "images/platform-0/preview.jpg",
+      "preview_source": "原帖视频静帧",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 101390,
+        "likes": 613,
+        "reposts": 36,
+        "quotes": 8,
+        "replies": 8,
+        "bookmarks": 801,
+        "video_views": 38650
+      }
+    },
+    {
+      "id": "golden-line",
+      "board": "claude",
+      "title": "The Golden Line｜无尽的电影感火车旅程",
+      "author": "Prasenjit · @prasenx",
+      "url": "https://x.com/prasenx/status/2127035541594296533",
+      "original_published_at": "2026-11-29T21:42:46+08:00",
+      "author_claim": "作者原帖写 \"Sonnet Next\"；仓库提交 Co-authored-by 为 Claude Sonnet 5.5 ×3、Claude Opus 5.5 ×2",
+      "model_status": "型号存疑",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/prasenx/status/2127035541594296533"
+        },
+        {
+          "label": "在线乘坐",
+          "url": "https://starknightt.github.io/golden-line/"
+        },
+        {
+          "label": "源码 StarKnightt/golden-line",
+          "url": "https://github.com/StarKnightt/golden-line"
+        },
+        {
+          "label": "原始提示词 PROMPT.md",
+          "url": "https://github.com/StarKnightt/golden-line/blob/main/PROMPT.md"
+        }
+      ],
+      "preview": "images/golden-line/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 239233,
+        "likes": 2428,
+        "reposts": 170,
+        "quotes": 44,
+        "replies": 157,
+        "bookmarks": 2117,
+        "video_views": 104582
+      }
+    },
+    {
+      "id": "stone-pool-diorama",
+      "board": "claude",
+      "title": "石砌泳池小世界｜先在 Blender 搭，再交给 Claude 做水",
+      "author": "solutionb · @SolutionB2u",
+      "url": "https://x.com/SolutionB2u/status/2127910838048559254",
+      "original_published_at": "2026-12-02T07:40:53+08:00",
+      "author_claim": "作者写 \"made with sonnet 5.6 i guess\"；三条自回复对分工说法不一致；Blender → Three.js",
+      "model_status": "型号存疑",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/SolutionB2u/status/2127910838048559254"
+        },
+        {
+          "label": "作者说明分工的回复",
+          "url": "https://x.com/SolutionB2u/status/2127915647153631320"
+        }
+      ],
+      "preview": "images/stone-pool-diorama/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 149435,
+        "likes": 4086,
+        "reposts": 294,
+        "quotes": 20,
+        "replies": 111,
+        "bookmarks": 1872,
+        "video_views": 60451
+      }
+    },
+    {
+      "id": "felix-studio-room",
+      "board": "openai",
+      "title": "Felix Studio｜把个人网站做成能摸的工作室",
+      "author": "Felix Yang · @gofelixpy",
+      "url": "https://x.com/gofelixpy/status/2126133038300238290",
+      "original_published_at": "2026-11-27T09:56:32+08:00",
+      "author_claim": "GPT-6.2 Astra（作者原帖写出确切型号；\"Ultra mode\" 为运行模式）+ Blender + Three.js",
+      "model_status": "author-reported",
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/gofelixpy/status/2126133038300238290"
+        },
+        {
+          "label": "在线体验 felixpy.com",
+          "url": "https://felixpy.com"
+        }
+      ],
+      "preview": "images/felix-studio-room/preview.jpg",
+      "preview_source": "原帖视频官方封面",
+      "metrics_at": "2026-12-03T23:01:00+08:00",
+      "metrics_source": "X API v2 public_metrics + media.public_metrics",
+      "metrics": {
+        "impressions": 193020,
+        "likes": 1723,
+        "reposts": 79,
+        "quotes": 5,
+        "replies": 45,
+        "bookmarks": 442,
+        "video_views": 9220
+      }
+    }
+  ],
+  "old_card_link_additions": [],
+  "not_added": [
+    {
+      "who": "@liyue_ai",
+      "what": "织物实验室（GPT-6.2 Astra）",
+      "why": "约 380 万曝光/4715 赞，但内容为撕扯女性下半身模型丝袜的性化演示，热度主要由该内容驱动，不收"
+    },
+    {
+      "who": "@synthwavedd",
+      "what": "Horizon Drive 无限驾驶（作者称 Sonnet Next）",
+      "why": "384041 曝光/3288 赞；未找到可确认的公开试玩或源码，回复以型号传闻为主；继续候选"
+    },
+    {
+      "who": "@AravSrinivas",
+      "what": "8848 / Aphelion",
+      "why": "Perplexity CEO 推广自家产品，属官方宣传，不计入社区共识"
+    },
+    {
+      "who": "@rewind02, @lumenxbt",
+      "what": "工作流汇总帖",
+      "why": "转述他人作品，非原创作品"
+    },
+    {
+      "who": "@EnvolDev, @pr0mptcat, @0xmurasame, @vib3coded, @noclipepe 等",
+      "what": "模型对比剪辑",
+      "why": "模型横评，不是作品"
+    },
+    {
+      "who": "@iamchuck504",
+      "what": "CRASHTERRA",
+      "why": "45678 曝光但仅 76 赞，社区认可不足"
+    },
+    {
+      "who": "@AIQuanting",
+      "what": "Warship Workshop",
+      "why": "约 3.2 万曝光/775 赞，Opus 与 Neon 混用，未达线"
+    },
+    {
+      "who": "kevin（帐号见检索记录）",
+      "what": "Tokyo 作品",
+      "why": "33872/893，未达线"
+    },
+    {
+      "who": "@vib3coded",
+      "what": "飞船竞速",
+      "why": "13249/225，未达线"
+    },
+    {
+      "who": "@chetaslua",
+      "what": "Opus 5.5 Blender（12-03）",
+      "why": "11454/200，过新且未达线，下轮复查"
+    },
+    {
+      "who": "@RezAIT00",
+      "what": "Sonnet 5.6 系列",
+      "why": "数据偏低"
+    },
+    {
+      "who": "@SPAC89",
+      "what": "作品",
+      "why": "约 1.7 万/372，未达线"
+    },
+    {
+      "who": "@RainG999",
+      "what": "Astra 复刻 chetaslua 作品",
+      "why": "9.5k/56，且为复刻"
+    },
+    {
+      "who": "@diegocabezas01, @Im_IrushiK",
+      "what": "Astra Ultra 提示词",
+      "why": "数据低，偏提示词"
+    },
+    {
+      "who": "@hajimetwi3",
+      "what": "Astra Max 水族箱",
+      "why": "26299/277，未达线；\"Max\" 为推理强度不是型号"
+    },
+    {
+      "who": "@kloss_xyz",
+      "what": "Route 66",
+      "why": "约 4.6k，未达线"
+    },
+    {
+      "who": "@YFeng2022",
+      "what": "作品",
+      "why": "10k/84，未达线"
+    },
+    {
+      "who": "@valuetheater",
+      "what": "纸艺",
+      "why": "10.9k/197，未达线"
+    },
+    {
+      "who": "@Rubzem",
+      "what": "Getting There",
+      "why": "51k/465，赞数低，候选"
+    },
+    {
+      "who": "@ofilipeflores",
+      "what": "Rio",
+      "why": "43.5k/856，接近线，候选"
+    },
+    {
+      "who": "@scottstts",
+      "what": "Exponential",
+      "why": "35k/807，接近线，候选"
+    }
+  ],
+  "notes": [
+    "2026-12-03 站点已改为响应式目录（非旧画布），本轮按现行目录排序：Claude 板按板上更新日期再按首发时间倒序；旧画布规格中的 8 列/平移缩放不再适用。",
+    "Golden Line 在 12-01 “Claude 5.6” 专项中因作者只写 Sonnet Next 而列候选；本轮按常规型号存疑规则收录，卡面写明作者原话与提交署名。",
+    "Emberwick 作者 Shikhar 在 fal 工作，卡面已披露利益关系。",
+    "已知旧问题（main 上已存在，非本轮引入）：在 PICO 栏点「本轮新增」时 edition.js:182 报 null.textContent。"
+  ]
+}
