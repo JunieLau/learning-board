@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Junie Lau 的 AI 影像学习网站：Claude、OpenAI、高斯泼溅、PICO Vibe Lab 与 Seedance Space 的作品和制作资料。">
+  <meta name="description" content="Junie Lau 的 AI 影像学习网站：Claude、OpenAI、Gemini、高斯泼溅、PICO Vibe Lab 与 Seedance Space 的作品和制作资料。">
   <title>AI 影像学习 · Junie Lau</title>
   <link rel="stylesheet" href="catalog.css?v=2026-12-03-round">
   <link rel="stylesheet" href="edition.css?v=2026-12-03-round">
   <script src="catalog.js?v=2026-12-03-round" defer></script>
-  <script src="edition-data.js?v=2026-12-03-round" defer></script>
-  <script src="edition.js?v=2026-12-03-round" defer></script>
+  <script src="edition-data.js?v=2026-12-04-gemini" defer></script>
+  <script src="edition.js?v=2026-12-04-gemini" defer></script>
   <link rel="stylesheet" href="editorial.css?v=2026-12-03-prompts">
-  <script src="case-models.js?v=2026-12-03-round" defer></script>
+  <script src="case-models.js?v=2026-12-04-gemini" defer></script>
   <script src="editorial.js?v=2026-12-03-round" defer></script>
-  <script src="case-prompts.js?v=2026-12-03-prompts" defer></script>
+  <script src="case-prompts.js?v=2026-12-04-gemini" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">跳到内容</a>
@@ -23,6 +23,7 @@
       <div class="section-tabs">
         <a class="section-tab" href="#claude" data-tab="claude">Claude</a>
         <a class="section-tab" href="#openai" data-tab="openai">OpenAI</a>
+        <a class="section-tab" href="#gemini" data-tab="gemini">Gemini</a>
         <a class="section-tab" href="#gsplat" data-tab="gsplat">高斯泼溅</a>
         <a class="section-tab" href="#pico" data-tab="pico">PICO Vibe Lab</a>
         <a class="section-tab" href="#seedance" data-tab="seedance">Seedance Space</a>
@@ -38,7 +39,7 @@
   <main id="content" class="site-main">
     <section id="claude" class="topic" data-board="claude" aria-labelledby="heading-claude">
       <header class="topic-head">
-        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>01 / 05</span></div>
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>01 / 06</span></div>
         <h1 id="heading-claude">Claude 创作案例</h1>
         <p class="topic-en">Claude in Practice</p>
         <p class="topic-description">从短片制作到 3D 世界：看创作者怎么把 Claude 用进真实项目。</p>
@@ -1991,7 +1992,7 @@
     </section>
     <section id="openai" class="topic" data-board="openai" aria-labelledby="heading-openai">
       <header class="topic-head">
-        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>02 / 05</span></div>
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>02 / 06</span></div>
         <h1 id="heading-openai">OpenAI 创作案例</h1>
         <p class="topic-en">OpenAI in Practice</p>
         <p class="topic-description">独立创作者作品与 OpenAI 官方 Showcase，附原始演示和制作资料。</p>
@@ -2677,9 +2678,87 @@
       </div>
       <p class="empty-state" hidden>没有找到符合条件的项目。</p>
     </section>
+    <section id="gemini" class="topic" data-board="gemini" aria-labelledby="heading-gemini">
+      <header class="topic-head">
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>03 / 06</span></div>
+        <h1 id="heading-gemini">Gemini 创作案例</h1>
+        <p class="topic-en">Gemini in Practice</p>
+        <p class="topic-description">从可以走进去的世界，到能玩、能看的作品。独立创作者和 Google 官方示例放在一起，按日期从新到旧。</p>
+      </header>
+      <div class="catalog-tools js-controls" aria-label="浏览工具">
+        <span class="catalog-count" data-count role="status">9 个项目</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
+        <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
+          <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+          <button type="button" class="catalog-button" data-order="views" aria-pressed="false">最多观看</button>
+          <button type="button" class="catalog-button is-unavailable" data-order="growth" aria-disabled="true" aria-pressed="false" title="同一原帖的可比采样不足，暂不排名">增长最快</button>
+        </div>
+        <label class="searchbox"><span class="visually-hidden">搜索本栏案例</span><input type="search" data-search placeholder="搜作品、作者或工具" autocomplete="off"></label>
+        <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
+      </div>
+      <p class="rank-note" hidden></p>
+      <div class="catalog-grid">
+        <article class="card" data-id="gemini-island" data-published="2026-12-02">
+          <figure><a class="still" href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/AshutoshShrivastava_-_Google_just_launched_Gemini_4_Hydrogen_._I_had_ear_xfvdsey.mp4" target="_blank" rel="noopener noreferrer"><img src="images/gemini-island/preview.webp" alt="岛屿泻湖｜从清晨一路开船到夜里" width="960" height="540" loading="lazy"></a><figcaption>创作者演示封面 · Google 收录</figcaption></figure>
+          <div class="meta"><p class="badge">互动 3D 场景</p><h2>岛屿泻湖｜从清晨一路开船到夜里</h2><p class="by">Ashutosh Shrivastava · @ai_for_success</p><p class="when"><time datetime="2026-12-02">2026-12-02</time> · 官方案例发布</p>
+            <p>一座可以驾驶帆船穿行的岛屿。作者在 Antigravity 中用 Hydrogen 编写水面着色器和动态天气。公开的是演示录屏，未核实可直接进入的公开试玩页。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">推荐对照同一水道的日间和夜间画面：不换地图，只改气候和光线也能改变路线的情绪。日期为 Google 收录发布日，不冒充作者首发。</p><p class="edition-en" lang="en">Compare the same route by day and by night: light and weather can change the mood without changing the map. The date is Google’s showcase date.</p></details><p class="links"><a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/AshutoshShrivastava_-_Google_just_launched_Gemini_4_Hydrogen_._I_had_ear_xfvdsey.mp4" target="_blank" rel="noopener noreferrer">演示录屏</a> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/#:~:text=Pilot%20a%20sailboat" target="_blank" rel="noopener noreferrer">Google 案例来源</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-optics" data-published="2026-12-02">
+          <figure><a class="still" href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/TheBuggedDev_compressed_vqD91WL.mp4" target="_blank" rel="noopener noreferrer"><img src="images/gemini-optics/preview.webp" alt="巴黎光学实验室｜一张图变成 92 件可试的仪器" width="960" height="626" loading="lazy"></a><figcaption>创作者演示原片静帧 · Google 收录</figcaption></figure>
+          <div class="meta"><p class="badge">互动 3D 场景</p><h2>巴黎光学实验室｜一张图变成 92 件可试的仪器</h2><p class="by">@thebuggeddev</p><p class="when"><time datetime="2026-12-02">2026-12-02</time> · 官方案例发布</p>
+            <p>作者从单张参考图出发，用 Carbon 重建 19 世纪巴黎光学实验室。Google 展示了 92 件黄铜和玻璃仪器，可以调节和试验；公开链接为录屏。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">给每件道具一个能被观众试出的用途。比起读世界观说明，拿起一件「这个时代才会有」的工具更容易理解角色在做什么。日期为 Google 收录发布日。</p><p class="edition-en" lang="en">Give the audience a reason to use each prop. An object peculiar to the era can introduce a character’s work without exposition. Date is Google’s showcase date.</p></details><p class="links"><a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/TheBuggedDev_compressed_vqD91WL.mp4" target="_blank" rel="noopener noreferrer">演示录屏</a> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/#:~:text=Build%20a%2019th" target="_blank" rel="noopener noreferrer">Google 案例来源</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-ramen" data-published="2026-11-05">
+          <figure><a class="still" href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Ramen_Bar_Demo_jeWGtqx.mp4" target="_blank" rel="noopener noreferrer"><img src="images/gemini-ramen/preview.webp" alt="拉面馆｜一个连续推镜，从街上走进室内" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">影像 · 首尾帧对比</p><h2>拉面馆｜一个连续推镜，从街上走进室内</h2><p class="by">Google DeepMind</p><p class="when"><time datetime="2026-11-05">2026-11-05</time></p>
+            <p>Google 用同一组店外和店内参考帧对比两代视频模型。1.2 把两个空间接成一个连续的推进镜头，但屋顶的猫和店里的餐具等细节仍会变化。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">适合拿来研究门槛转场：先定机位和内外空间关系，再逐帧检查同一件道具有没有在进门过程中变形。它是视频生成，不是可走动的 3D 场景。</p><p class="edition-en" lang="en">A useful threshold exercise: lock the camera and spatial layout, then inspect prop continuity on the way in. This is generated video, not a navigable world.</p></details><p class="links"><a href="https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Ramen_Bar_Demo_jeWGtqx.mp4" target="_blank" rel="noopener noreferrer">官方演示</a> <a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" target="_blank" rel="noopener noreferrer">官方制作说明</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-desk-racer" data-published="2026-10-13">
+          <figure><a class="still" href="https://aistudio.google.com/apps/bundled/desk-racer?showAssistant=true&amp;showPreview=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer"><img src="images/gemini-desk-racer/preview.webp" alt="Desk Racer｜把真实桌面变成可玩的赛道" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">Vibe Coding 游戏 · 官方试玩入口</p><h2>Desk Racer｜把真实桌面变成可玩的赛道</h2><p class="by">Google · Antigravity 团队</p><p class="when"><time datetime="2026-10-13">2026-10-13</time></p>
+            <p>Google 把真实桌面照片做成微缩赛车关卡：Argon 统筹，Blender MCP 建模和检查碰撞，Nano Banana 做纹理，Three.js 负责网页运行。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">可学的是比例与镜位：再熟悉不过的桌面，只要把视角降到玩具车高度，就会变成一整个新世界。这是混合流程，不是无素材单 HTML。</p><p class="edition-en" lang="en">Lowering the camera to toy-car height turns a familiar space into a new world. This is a hybrid pipeline, not an asset-free single HTML file.</p></details><p class="links"><a href="https://aistudio.google.com/apps/bundled/desk-racer?showAssistant=true&amp;showPreview=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer">Google AI Studio 试玩入口</a> <a href="https://www.youtube.com/watch?v=zvoNbz_0q3k" target="_blank" rel="noopener noreferrer">官方制作演示</a> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">官方制作说明</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-wizard-chess" data-published="2026-10-13">
+          <figure><a class="still" href="https://aistudio.google.com/apps/bundled/wizard-chess-3d?showAssistant=true&amp;showPreview=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer"><img src="images/gemini-wizard-chess/preview.webp" alt="Wizard Chess｜把棋盘做成一场空间表演" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">Vibe Coding 游戏 · 官方试玩入口</p><h2>Wizard Chess｜把棋盘做成一场空间表演</h2><p class="by">Google · Antigravity 团队</p><p class="when"><time datetime="2026-10-13">2026-10-13</time></p>
+            <p>Argon 写 Python 脚本制作、绑定与动画化棋子，再接入 Three.js、GLSL 和破碎物理。棋子被吃掉时，规则反馈直接发生在场景里。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">把规则做成看得见的空间反应。观众不用先读一屏说明，就可以从物件的变化看懂刚才发生了什么。</p><p class="edition-en" lang="en">Make rules visible in the environment: players can read what happened in the behavior of the object rather than in a text overlay.</p></details><p class="links"><a href="https://aistudio.google.com/apps/bundled/wizard-chess-3d?showAssistant=true&amp;showPreview=true&amp;fullscreenApplet=true" target="_blank" rel="noopener noreferrer">Google AI Studio 试玩入口</a> <a href="https://www.youtube.com/watch?v=LJJ3zXx-ptU" target="_blank" rel="noopener noreferrer">官方制作演示</a> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">官方制作说明</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-sunlit-library" data-published="2026-10-13">
+          <figure><a class="still" href="https://github.com/google-gemini/gemini-4-demo-vanilla-3D#running-the-live-webgl2-room" target="_blank" rel="noopener noreferrer"><img src="images/gemini-sunlit-library/preview.webp" alt="阳光图书馆｜不用外部素材的 WebGL2 房间" width="960" height="720" loading="lazy"></a><figcaption>Google 开源仓库渲染原图</figcaption></figure>
+          <div class="meta"><p class="badge">可运行 3D 场景 · 开源</p><h2>阳光图书馆｜不用外部素材的 WebGL2 房间</h2><p class="by">Google DeepMind</p><p class="when"><time datetime="2026-10-13">2026-10-13</time></p>
+            <p>同一间混凝土与胡桃木图书馆，Google 公布了离线渲染和实时 WebGL2 两个版本。网页版本不依赖外部素材或库，缩放视窗时家具间距和光线会跟着变。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">这是这批里最接近《新人類伊甸園》纯 WebGL2 约束的技术参考。但它是可变形室内场景，不是能走动的游戏世界。</p><p class="edition-en" lang="en">The closest technical match to New Human Eden’s raw WebGL2 constraint. It is a responsive room, not a walkable game world.</p></details><p class="links"><a href="https://github.com/google-gemini/gemini-4-demo-vanilla-3D#running-the-live-webgl2-room" target="_blank" rel="noopener noreferrer">官方源码及本地运行说明</a> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/" target="_blank" rel="noopener noreferrer">官方原始演示</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-tpu" data-published="2026-06-01">
+          <figure><a class="still" href="https://www.youtube.com/watch?v=dhI4djOVEmI" target="_blank" rel="noopener noreferrer"><img src="images/gemini-tpu/preview.webp" alt="TPU Training Day｜先做偶动画，再用 Gemini 合成" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">影像 · 制作拆解</p><h2>TPU Training Day｜先做偶动画，再用 Gemini 合成</h2><p class="by">Google I/O 创意团队</p><p class="when"><time datetime="2026-06-01">2026-06-01</time> · 官方案例发布</p>
+            <p>Google I/O 短片先用偶戏和 3D 动画确定表演，再用 Nano Banana 做风格帧，最后用 Gemini Omni 和其他实验模型合成。日期为官方复盘发布日。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">想控制 AI 片里的角色节奏，可以先把表演定下来，再让生成模型改视觉。不把整条片误写成一次出图生视频。</p><p class="edition-en" lang="en">Lock performance and timing before asking the model to change the visuals. This was not a one-prompt film.</p></details><p class="links"><a href="https://www.youtube.com/watch?v=dhI4djOVEmI" target="_blank" rel="noopener noreferrer">看正片</a> <a href="https://www.youtube.com/watch?v=jHEEaQJxJyo" target="_blank" rel="noopener noreferrer">制作花絮</a> <a href="https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai/" target="_blank" rel="noopener noreferrer">官方制作说明</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-xr-volcano" data-published="2026-02-19">
+          <figure><a class="still" href="https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/dino_demo_snippet_blog.mp4" target="_blank" rel="noopener noreferrer"><img src="images/gemini-xr-volcano/preview.webp" alt="火山与恐龙｜用 Gemini Canvas 搭一个 WebXR 场景" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">3D 世界 · WebXR 原型</p><h2>火山与恐龙｜用 Gemini Canvas 搭一个 WebXR 场景</h2><p class="by">Benjamin Hersh &amp; Ruofei Du · Android XR</p><p class="when"><time datetime="2026-02-19">2026-02-19</time></p>
+            <p>Google 的 Android XR 团队用 Canvas 和 XR Blocks 搭起火山场景，再把恐龙放进去。教程给了起始指令和可下载的通用 XR 模板。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">把「生成一个世界」拆成「先改变空间，再让物件出现并回应」。官方展示用 Galaxy XR，不代表 PICO 实测兼容。</p><p class="edition-en" lang="en">Build the environment first, then add objects and behaviors. Google shows Galaxy XR; PICO compatibility has not been tested.</p></details><p class="links"><a href="https://storage.googleapis.com/gweb-developer-goog-blog-assets/original_videos/dino_demo_snippet_blog.mp4" target="_blank" rel="noopener noreferrer">官方演示</a> <a href="https://developers.googleblog.com/turn-creative-prompts-into-interactive-xr-experiences-with-gemini/" target="_blank" rel="noopener noreferrer">官方教程及提示词</a> <a href="https://xrblocks.github.io/prompts/" target="_blank" rel="noopener noreferrer">XR Blocks 项目页</a></p>
+          </div>
+        </article>
+        <article class="card" data-id="gemini-universe" data-published="2025-11">
+          <figure><a class="still" href="https://www.youtube.com/watch?v=K-p80fCfB4Q" target="_blank" rel="noopener noreferrer"><img src="images/gemini-universe/preview.webp" alt="宇宙尺度｜从质子一路拉远到可观测宇宙" width="960" height="540" loading="lazy"></a><figcaption>官方演示封面</figcaption></figure>
+          <div class="meta"><p class="badge">影像 · 3D 代码可视化</p><h2>宇宙尺度｜从质子一路拉远到可观测宇宙</h2><p class="by">Google DeepMind</p><p class="when"><time datetime="2025-11">2025-11</time></p>
+            <p>Google DeepMind 演示 Gemini 编写 3D 尺度可视化，把微观粒子、人体尺度物件和宇宙天体串成一条连续的观看路线。官方视频说明有原指令；未核实独立试玩入口。</p><details class="more"><summary>怎么借鉴</summary><p class="edition-zh">要让尺度有冲击力，可以先放一个人人熟悉的尺寸作为参照，再把镜头从身边推向不可见或不可达的空间。</p><p class="edition-en" lang="en">Anchor scale to a familiar object before moving the camera into spaces that are too small or too vast to see directly.</p></details><p class="links"><a href="https://www.youtube.com/watch?v=K-p80fCfB4Q" target="_blank" rel="noopener noreferrer">官方演示和原提示词</a></p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" hidden>没有找到符合条件的项目。</p>
+    </section>
     <section id="gsplat" class="topic" data-board="gsplat" aria-labelledby="heading-gsplat">
       <header class="topic-head">
-        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>03 / 05</span></div>
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>04 / 06</span></div>
         <h1 id="heading-gsplat">高斯泼溅</h1>
         <p class="topic-en">Gaussian Splatting</p>
         <p class="topic-description">记录真实空间、搭出虚拟世界，以及可以走进去的 3D 影像。</p>
@@ -3104,7 +3183,7 @@
     </section>
     <section id="pico" class="topic" data-board="pico" aria-labelledby="heading-pico">
       <header class="topic-head">
-        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>04 / 05</span></div>
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>05 / 06</span></div>
         <h1 id="heading-pico">PICO Space Pro · Vibe Lab</h1>
         <p class="topic-en">Spatial Apps & Experiences</p>
         <p class="topic-description">空间应用、互动叙事和制作方法。Vibe Lab 作品、PICO Store 与原型各自标记。</p>
@@ -3270,7 +3349,7 @@
     </section>
     <section id="seedance" class="topic" data-board="seedance" aria-labelledby="heading-seedance">
       <header class="topic-head">
-        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>05 / 05</span></div>
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>06 / 06</span></div>
         <h1 id="heading-seedance">Seedance Space · 沉浸式电影</h1>
         <p class="topic-en">Immersive Cinema</p>
         <p class="topic-description">只收已展映或发行的头显作品，平面预告不能替代沉浸版。</p>

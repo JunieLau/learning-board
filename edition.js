@@ -7,6 +7,7 @@
   if (!panels.length) return;
   const names={
     claude:['Claude Projects','How creators use Claude in short films, practical workflows and explorable 3D worlds.'],
+    gemini:['Gemini Projects','Explore worlds, play games, and watch films made with Gemini. Independent and Google projects appear together, newest first.'],
     openai:['OpenAI Projects','Independent projects and OpenAI showcases, with original demos and production resources.'],
     gsplat:['Gaussian Splatting','Scan real places, build virtual worlds, and explore 3D imagery from the inside.'],
     pico:['PICO Space Pro · Vibe Lab','Spatial apps and interactive storytelling. Vibe Lab releases, PICO Store projects and prototypes are labeled separately.'],

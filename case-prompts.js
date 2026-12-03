@@ -668,6 +668,68 @@ window.learningPrompts = {
     "url":"https://goliathvr.io/"
   }
 };
+Object.assign(window.learningPrompts, {
+  "gemini-island": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/#:~:text=Pilot%20a%20sailboat"
+  },
+  "gemini-optics": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/#:~:text=Build%20a%2019th"
+  },
+  "gemini-ramen": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+  },
+  "gemini-desk-racer": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+  },
+  "gemini-wizard-chess": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+  },
+  "gemini-sunlit-library": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
+  },
+  "gemini-tpu": {
+    "kind": "reviewed",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai/"
+  },
+  "gemini-xr-volcano": {
+    "kind": "original",
+    "note": [
+      "官方文章公开了火山场景的起始指令；XR Blocks 是通用模板，不是该演示的完整对话。",
+      "Google published the starter instruction. XR Blocks is a reusable template, not the full session."
+    ],
+    "items": [
+      {
+        "name": "Gemini Canvas · 火山场景起始指令",
+        "quote": "create a volcanic environment",
+        "url": "https://developers.googleblog.com/turn-creative-prompts-into-interactive-xr-experiences-with-gemini/#:~:text=create%20a%20volcanic%20environment"
+      },
+      {
+        "name": "XR Blocks · 通用 WebXR 模板 / Reusable template",
+        "url": "https://xrblocks.github.io/prompts/"
+      }
+    ]
+  },
+  "gemini-universe": {
+    "kind": "original",
+    "note": [
+      "Google DeepMind 在视频说明中公布了这条指令；点来源可看完整句子。",
+      "The video description gives the full instruction; use the source link."
+    ],
+    "items": [
+      {
+        "name": "Gemini 3 · 3D 尺度演示 / 3D scale demo",
+        "quote": "Create a beautiful 3D visualization of the difference in scale between a sub-atomic particle, an atom, a DNA strand",
+        "url": "https://www.youtube.com/watch?v=K-p80fCfB4Q"
+      }
+    ]
+  }
+});
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
