@@ -27,6 +27,14 @@
     if(/项目官网|项目页|作者发布|原帖|作品官网|Source/.test(t))return 2;
     return 3;
   }
+  const finance=document.querySelector('[data-funding-link]');
+  if(finance) {
+    const transfer=()=>{ const to=new URL(finance.href);const lang=new URL(location.href).searchParams.get('lang');if(lang)to.searchParams.set('lang',lang);else to.searchParams.delete('lang');finance.href=to; };
+    finance.addEventListener('pointerdown',transfer);
+    finance.addEventListener('focus',transfer);
+    for(const button of document.querySelectorAll('[data-language]'))button.addEventListener('click',transfer);
+    transfer();
+  }
   for(const card of document.querySelectorAll('.catalog-grid > .card')){
     const meta=card.querySelector('.meta'),title=meta?.querySelector('h2');if(!meta||!title)continue;
     const entry=models[card.dataset.id] || {status:'unspecified',label:''};
@@ -37,6 +45,7 @@
       const v=document.createElement('span');v.className='case-model-value';v.textContent=entry.label;model.append(v);
     }else model.append(dual('span','case-model-value','未公开具体型号','Not disclosed'));
     if(zh) model.append(dual('span','case-model-status',zh,en));
+    else if(entry.label) model.append(dual('span','case-model-status','具体版本未公开','Exact version not disclosed'));
 
     const credit=document.createElement('div');credit.className='case-credit';
     const date=meta.querySelector(':scope > .when'), by=meta.querySelector(':scope > .by');
