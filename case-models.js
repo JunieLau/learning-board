@@ -3,3 +3,5 @@ window.learningModels={"observer-ryan-allen":{"label":"Claude Opus","status":"un
 Object.assign(window.learningModels, {"gemini-island":{"label":"Gemini 4 Hydrogen","status":"official"},"gemini-optics":{"label":"Gemini 4 Carbon","status":"official"},"gemini-ramen":{"label":"Gemini Omni 1.2 Flash / 1.1 Flash","status":"official"},"gemini-desk-racer":{"label":"Gemini 4 Argon","status":"official"},"gemini-wizard-chess":{"label":"Gemini 4 Argon","status":"official"},"gemini-sunlit-library":{"label":"Gemini 4 Argon","status":"official"},"gemini-tpu":{"label":"Gemini Omni / Nano Banana / Google 实验模型","status":"official"},"gemini-xr-volcano":{"label":"Gemini 3 Pro","status":"official"},"gemini-universe":{"label":"Gemini 3","status":"official"}});
 
 window.learningModels["zah-t3-china-by-moonlight"]={"label":"Claude 5.6（作者称灰测；未独立核实）","status":"uncertain"};
+
+Object.assign(window.learningModels, {"gemini-neon-last-train":{"label":"Gemini 4 Neon + Claude Opus 5.5（视觉评审） · GPT-6.2 Astra（代码）","status":"creator"},"gemini-neon-turing-study":{"label":"Gemini 4 Neon","status":"official"},"gemini-neon-scramble":{"label":"Gemini 4 Neon","status":"official"}});
