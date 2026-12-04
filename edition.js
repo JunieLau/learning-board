@@ -6,7 +6,7 @@
   const panels=[...document.querySelectorAll('.topic')];
   if (!panels.length) return;
   const names={
-    'ai-safety':['AI Safety','Read original essays on frontier AI risk and influence, with personal judgments, scenarios and research evidence clearly distinguished.'],
+    'ai-safety':['AI Safety','Explore AI safety through documentaries, real incidents and original research. Distinguish first-hand disclosures, controlled experiments and personal views.'],
     claude:['Claude Projects','How creators use Claude in short films, practical workflows and explorable 3D worlds.'],
     gemini:['Gemini Projects','Explore worlds, play games, and watch films made with Gemini. Independent and Google projects appear together, newest first.'],
     openai:['OpenAI Projects','Independent projects and OpenAI showcases, with original demos and production resources.'],
@@ -83,7 +83,7 @@
     bilingual(panel.querySelector('.topic-description'),desc);
     dynamic(panel.querySelector('.topic-notes > summary'),'收录标准与更新记录','Selection notes and update history (Chinese)');
     dynamic(panel.querySelector('.empty-state'),'没有找到符合条件的项目。','No matching projects.');
-    if(panel.id==='ai-safety') dynamic(panel.querySelector('.empty-state'),'没有找到符合条件的文章。','No matching articles.');
+    if(panel.id==='ai-safety') dynamic(panel.querySelector('.empty-state'),'没有找到符合条件的资料。','No matching resources.');
     const search=panel.querySelector('[data-search]'), count=panel.querySelector('[data-count]'), grid=panel.querySelector('.catalog-grid');
     const cards=[...grid.querySelectorAll('.card')];
     const info=[];
@@ -91,12 +91,14 @@
       const t=translations[card.dataset.id],meta=card.querySelector('.meta'),study=studyEvidence(card);
       if(t && meta){
         bilingual(meta.querySelector('h2'),clean(t.title));
-        for(const p of [...meta.children].filter(n=>n.tagName==='P'&&!n.matches('.links,.by,.when'))) p.classList.add('edition-zh');
+        for(const p of [...meta.children].filter(n=>n.tagName==='P'&&!n.matches('.links,.by,.when') && !(t.badge && n.matches('.badge')))) p.classList.add('edition-zh');
+        if(t.badge) bilingual(meta.querySelector('.badge'),t.badge);
         const summary=document.createElement('p');
         summary.className='edition-en summary-en';summary.lang='en';summary.textContent=clean(t.summary);
         const anchor=[...meta.children].find(n=>n.matches('details,.links,.card-progress'));
         meta.insertBefore(summary,anchor||null);
         for(const link of card.querySelectorAll('.links a')) {
+          if(link.querySelector('.edition-en')) continue;
           const en=englishLink(link);
           if(en!==link.textContent.trim()) bilingual(link,en);
         }
@@ -109,7 +111,7 @@
           if(en) bilingual(date,en);
         }
         const caption=card.querySelector('figcaption');
-        if(caption && /[\u3400-\u9fff]/.test(caption.textContent)){
+        if(caption && !caption.querySelector('.edition-en') && /[\u3400-\u9fff]/.test(caption.textContent)){
           const en=/非实拍|概念/.test(caption.textContent)?'Concept illustration (not captured footage)'
           :/官方/.test(caption.textContent)?'Official artwork or footage (see source)'
           :/作者|原帖/.test(caption.textContent)?'Creator artwork or footage (see source)':'Image credit in Chinese';
@@ -173,8 +175,8 @@
       const seen=info.filter(x=>!x.card.hidden).length;
       const q=seen===info.length?String(seen):seen+' / '+info.length;
       const isSafety=panel.id==='ai-safety';
-      count.textContent=isSafety ? copy(q+' 篇文章',q+' articles') : copy(q+' 个项目',q+' projects');
-      if(isSafety) search.placeholder=copy('搜文章或作者','Search articles or authors');
+      count.textContent=isSafety ? copy(q+' 条资料',q+' resources') : copy(q+' 个项目',q+' projects');
+      if(isSafety) search.placeholder=copy('搜片名、文章或作者','Search films, articles or authors');
       const known=info.filter(x=>sort==='views'?x.m && x.m.n.views!==undefined:!!x.m).length;
       note.hidden=sort==='latest'&&!growthHint;
       note.textContent=growthHint
@@ -186,7 +188,7 @@
           : known
             ? copy('先按公开互动量，再列仅有观看量的项目。没有热度数据的按正片或试玩、教程或制作资料、原始出处排序，不冒充热度。','Public interactions first, then views-only results. Unranked cases follow by full work/playable access, production resources and original sources.')
             : copy('这栏暂无可核实热度，按学习资料排序：先看有正片或可试玩的，再看教程、幕后及原始出处。','No verified popularity figures in this section. Full works and playable demos first, then tutorials, production notes and original sources.');
-      if(isSafety && sort==='popular'&&!known) note.textContent=copy('暂无可比较的热度数据；均有作者原文，暂按发表时间排列。','No comparable popularity data. Both articles have original sources and are ordered by publication date.');
+      if(isSafety && sort==='popular'&&!known) note.textContent=copy('暂无可比较的热度数据，综合最佳暂不做热度排名。','There are no comparable popularity figures; no popularity ranking is shown.');
       for(const entry of info){
         entry.indicator.hidden=sort==='latest';
         entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
