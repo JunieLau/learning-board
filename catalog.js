@@ -6,7 +6,7 @@
   const tabs = [...document.querySelectorAll('[data-tab]')];
   let current = '';
   const prefKey = 'learning-web-study-v1';
-  const cycles = {claude:'2026-12-03-round',openai:'2026-12-03-round',pico:'2026-12-03-pico-creative',seedance:'2026-12-02-immersive-only'};
+  const cycles = {claude:'2026-12-03-round',openai:'2026-12-03-round',pico:'2026-12-03-pico-creative',seedance:'2026-12-04-sort-mayday'};
   const read = key => {
     try { return JSON.parse(localStorage.getItem(key)) || null; }
     catch (_) { return null; }
@@ -32,10 +32,18 @@
     catch (_) { return false; }
   };
   const idsFor = new Map();
-  function release(x) {
-    const {published, datePrecision} = x.dataset;
-    return published && datePrecision !== 'unknown' ? published : '';
+  function release(card) {
+    const {published, datePrecision} = card.dataset;
+    if(!published || datePrecision==='unknown' || !/^(?:19|20)\d{2}(?:-\d{2}(?:-\d{2})?)?(?:T.*)?$/.test(published)) return -Infinity;
+    const iso=published.length===4?published+'-01-01':published.length===7?published+'-01':published;
+    const stamp=Date.parse(iso.length===10?iso+'T00:00:00+08:00':iso);
+    return Number.isFinite(stamp)?stamp:-Infinity;
   }
+  const byRelease=(a,b)=> {
+    const x=release(a), y=release(b);
+    return x===y?0:y-x;
+  };
+  window.learningByRelease=byRelease;
   for (const section of sections) {
     const panelId = section.id;
     const grid = section.querySelector('.catalog-grid');
@@ -47,13 +55,7 @@
       learned:{...record(old.learned),...record(former.learned)},
       notes:{...record(old.notes),...record(former.notes)}
     }, ids);
-    cards.sort((a,b) => {
-      if (panelId === 'claude') {
-        const d = (b.dataset.updated || release(b).slice(0,10)).localeCompare(a.dataset.updated || release(a).slice(0,10));
-        if (d) return d;
-      }
-      return release(b).localeCompare(release(a)) || Number(a.dataset.tie || 0) - Number(b.dataset.tie || 0);
-    });
+    cards.sort((a,b) => byRelease(a,b) || Number(a.dataset.tie || 0) - Number(b.dataset.tie || 0));
     const search = section.querySelector('[data-search]');
     const onlyButton = section.querySelector('[data-latest]');
     const cycle = cycles[panelId];

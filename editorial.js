@@ -29,7 +29,7 @@
   }
   const finance=document.querySelector('[data-funding-link]');
   if(finance) {
-    const transfer=()=>{ const to=new URL(finance.href);const lang=new URL(location.href).searchParams.get('lang');if(lang)to.searchParams.set('lang',lang);else to.searchParams.delete('lang');finance.href=to; };
+    const transfer=()=>{ const to=new URL(finance.href);const current=new URL(location.href);for(const name of ['lang','sort']){const value=current.searchParams.get(name);if(value && (name!=='sort'||value==='popular'))to.searchParams.set(name,value);else to.searchParams.delete(name);}finance.href=to; };
     finance.addEventListener('pointerdown',transfer);
     finance.addEventListener('focus',transfer);
     for(const button of document.querySelectorAll('[data-language]'))button.addEventListener('click',transfer);

@@ -11,7 +11,7 @@
     openai:['OpenAI Projects','Independent projects and OpenAI showcases, with original demos and production resources.'],
     gsplat:['Gaussian Splatting','Scan real places, build virtual worlds, and explore 3D imagery from the inside.'],
     pico:['PICO Space Pro · Vibe Lab','Spatial apps and interactive storytelling. Vibe Lab releases, PICO Store projects and prototypes are labeled separately.'],
-    seedance:['Seedance Space · Immersive Cinema','Headset experiences that have screened or been released. Flat previews are not the immersive editions.']
+    seedance:['Seedance Space · Immersive Cinema','Headset films and performances that have screened or been released. Flat previews are not the immersive editions.']
   };
   const textItems=[];
   const texts={};
@@ -51,6 +51,15 @@
   }
   const labels={likes:['赞','likes'],comments:['评论','comments'],shares:['转发','shares'],upvotes:['赞同','upvotes'],stars:['星标','stars'],views:['播放','views']};
   const sectionData=[];
+  const byRelease=window.learningByRelease;
+  // Resource-backed editorial fallback, not a fabricated engagement score.
+  function studyEvidence(card) {
+    const names=[...card.querySelectorAll('.links a[href]')].map(a=>a.textContent.trim());
+    const complete=names.some(n=>/头显正片|完整体验|试玩|正片|成片|在线体验|体验成品|play the game|watch the film/i.test(n));
+    const reusable=names.some(n=>/教程|工作流|源码|仓库|开源|制作拆解|幕后|制作过程|制作说明|访谈|tutorial|workflow|making of|source code|interview/i.test(n));
+    const source=names.some(n=>/官方|原帖|原文|原始|官网|作者|项目页|作品页|official|creator/i.test(n));
+    return Number(complete)*4 + Number(reusable)*2 + Number(source);
+  }
   bilingual(document.querySelector('.brand > span'),'AI Creative Learning');
   bilingual(document.querySelector('[data-tab="gsplat"]'),'Gaussian Splatting');
   dynamic(document.querySelector('.skip-link'),'跳到内容','Skip to content');
@@ -75,7 +84,7 @@
     const cards=[...grid.querySelectorAll('.card')];
     const info=[];
     cards.forEach((card,order)=>{
-      const t=translations[card.dataset.id],meta=card.querySelector('.meta');
+      const t=translations[card.dataset.id],meta=card.querySelector('.meta'),study=studyEvidence(card);
       if(t && meta){
         bilingual(meta.querySelector('h2'),clean(t.title));
         for(const p of [...meta.children].filter(n=>n.tagName==='P'&&!n.matches('.links,.by,.when'))) p.classList.add('edition-zh');
@@ -115,7 +124,7 @@
         dynamic(source,m.date ? '来源 · '+m.date : '来源',m.date ? 'Source · '+m.date : 'Source');
       }
       (meta||card).append(indicator);
-      info.push({card,m,order,indicator,summary});
+      info.push({card,m,order,study,indicator,summary});
     });
     sectionData.push({panel,search,count,grid,info,note:panel.querySelector('.rank-note')});
     // Localized summaries are present before the first search interaction.
@@ -147,12 +156,13 @@
       items.textContent=items.getAttribute('aria-pressed')==='true' ? copy('显示全部','Show all') : copy('本轮新增','New this round');
       if(reorder){
         const list=[...info].sort((a,b)=>{
-          if(sort==='latest')return a.order-b.order;
+          const latest=byRelease(a.card,b.card)||a.order-b.order;
+          if(sort==='latest')return latest;
           if(sort==='views'){
             const av=a.m?.n.views ?? -1, bv=b.m?.n.views ?? -1;
-            return bv-av || a.order-b.order;
+            return bv-av || latest;
           }
-          return (b.m?.group||0)-(a.m?.group||0)||(b.m?.points||0)-(a.m?.points||0)||(b.m?.views||0)-(a.m?.views||0)||a.order-b.order;
+          return (b.m?.group||0)-(a.m?.group||0)||(b.m?.points||0)-(a.m?.points||0)||(b.m?.views||0)-(a.m?.views||0)||b.study-a.study||latest;
         });
         for(const entry of list) grid.append(entry.card);
       }
@@ -163,11 +173,13 @@
       note.hidden=sort==='latest'&&!growthHint;
       note.textContent=growthHint
         ? copy('增长最快暂未开放：需要同一原帖在可比时间窗内的两次公开记录。','Fastest growth is unavailable until comparable public snapshots exist for the same posts.')
-        : !known
-          ? copy('这一栏暂没有可核实的数据，保留最新排列。','No verified figures in this section; newest-first order is retained.')
-          : sort==='views'
-            ? copy('按公开观看或原帖浏览量排序。X 的数字是帖文浏览，不等于视频播放；未公开数据排在后面。','Sorted by public views or post impressions. X counts are post views, not video plays. Missing figures come last.')
-            : copy('按公开点赞、评论、转发等互动总数排序，仅有观看量的列在后面。无数据的不参与排名，数值为来源快照。','Sorted by public interactions. View-only records follow, and unverified cases are unranked. Figures are snapshots.');
+        : sort==='views'
+          ? known
+            ? copy('按公开观看或原帖浏览量排序。X 浏览不等于视频播放；没有数据的按日期排在后面。','Sorted by public views or post impressions. X counts are not video plays. Undocumented counts follow by date.')
+            : copy('这栏暂无可核实观看量，按日期排列。','No verified view counts in this section. Ordered by date.')
+          : known
+            ? copy('先按公开互动量，再列仅有观看量的项目。没有热度数据的按正片或试玩、教程或制作资料、原始出处排序，不冒充热度。','Public interactions first, then views-only results. Unranked cases follow by full work/playable access, production resources and original sources.')
+            : copy('这栏暂无可核实热度，按学习资料排序：先看有正片或可试玩的，再看教程、幕后及原始出处。','No verified popularity figures in this section. Full works and playable demos first, then tutorials, production notes and original sources.');
       for(const entry of info){
         entry.indicator.hidden=sort==='latest';
         entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
@@ -180,7 +192,7 @@
       }
     }
     const active=panels.find(x=>!x.hidden);
-    if(active) document.title=(language==='en'?names[active.id][0]:active.querySelector('h1 .edition-zh').textContent)+(language==='en'?' · AI Creative Learning':' · AI 影像学习');
+    if(active) document.title=(language==='en'?names[active.id][0]:(active.querySelector('h1 .edition-zh')||active.querySelector('h1')).textContent)+(language==='en'?' · AI Creative Learning':' · AI 影像学习');
   }
   function stateFromURL(){
     const q=new URLSearchParams(location.search);

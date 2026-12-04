@@ -6,6 +6,11 @@
   const url=new URL(location.href);
   const buy=q('finance-order'), search=q('finance-search'), filter=q('finance-filter'), grid=q('finance-grid');
   const english=['en','bi'].includes(url.searchParams.get('lang'))?url.searchParams.get('lang'):'zh';
+  const orderFromURL=()=> {
+    const choice=new URL(location.href).searchParams.get('sort');
+    return ['popular','oldest'].includes(choice)?choice:'newest';
+  };
+  buy.value=orderFromURL();
   let language=english, mode=url.hash==='#fbrc-audit'?'fbrc-audit':'deals', wanted=url.searchParams.get('card'), rendered=false;
   const kinds={all:['全部资料','All records'],deck:['融资演示','Pitch decks'],investment:['投资公告','Investment'],filing:['监管披露','Filings'],reference:['跨界参考','References'],china:['中国团队','China'],report:['行业报告','Industry report']};
   const statusLabels={all:['全部核查','All audit records'],funded:['公司融资','Corporate funding'],investors:['仅披露投资方','Investors disclosed'],deck:['公开 Deck','Public deck'],support:['资助、债务或公共支持','Grants, debt or public support'],excluded:['非目标范围','Out of scope'],project:['项目资金','Project financing'],public:['公共资助','Public funding'],debt:['债务与贷款','Debt and loans'],undisclosed:['未披露','Not disclosed'],unverified:['未核实','Unverified'],other:['其他','Other']};
@@ -87,6 +92,26 @@
     const d=String(item.sortDate||data.funding.overrides?.[item.id]||item.date||'').match(/^((?:19|20)\d{2})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?(?![\d-])/u);
     return d?(+d[1]*10000)+(+d[2]||0)*100+(+d[3]||0):0;
   }
+  // Ranking is about evidence, not deal size or invented popularity.
+  function quality(row) {
+    const refs=keep(row.links).filter(x=>external(x.url));
+    const official=refs.some(x=>{
+      const host=new URL(x.url).hostname;
+      const label=String(x.label||'');
+      return /(^|\.)(sec\.gov|hkexnews\.hk|sse\.com\.cn|szse\.cn|edinet-fsa\.go\.jp|cninfo\.com\.cn)$/.test(host)||
+        /原始融资 Deck|官方附件|投资笔记|投资公告|公司新闻稿|官方公告|创始人公开信|原始投资简报/.test(label);
+    });
+    return Number(official)*8 + Math.min(new Set(refs.map(x=>new URL(x.url).hostname)).size,3);
+  }
+  function compare(a,b){
+    if(buy.value==='popular'){
+      const q=quality(b)-quality(a);
+      if(q)return q;
+    }
+    const m=getDate(a),n=getDate(b);
+    if(!m||!n)return Number(!m)-Number(!n);
+    return buy.value==='oldest'?m-n:n-m;
+  }
   function options() {
     const old=filter.value;
     const defs=mode==='deals'?kinds:statusLabels;
@@ -111,7 +136,9 @@
     const words=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     const matches=x=>words.every(term=>JSON.stringify(x).toLowerCase().includes(term));
     const f=filter.value || 'all';const studio=mode==='fbrc-audit';
-    q('finance-order-wrap').hidden=studio;
+    const rank=q('finance-rank-note');
+    rank.hidden=buy.value!=='popular';
+    rank.textContent=copy('综合最佳按资料可核查性排序：监管披露、当事方发布或原始文件优先，再看出处完整度；不按融资金额排名。','Best overall prioritizes filings, first-party disclosures and original documents, then source coverage. Deal size does not affect rank.');
     q('finance-empty').textContent=copy('没有符合条件的资料。','No matching records.');
     const context=q('finance-context');context.hidden=true;
     const related=q('finance-related');related.hidden=true;
@@ -119,13 +146,9 @@
     let nodes=[],total=0;
     if(!studio) {
       const items=data.funding.items.filter(x=>(f==='all'||x.category===f)&&matches(x));
-      items.sort((a,b)=>{
-        const m=getDate(a),n=getDate(b);
-        if(!m||!n)return Number(!m)-Number(!n);
-        return buy.value==='oldest'?m-n:n-m;
-      });
+      items.sort(compare);
       nodes=items.map(i=>deal(i,data.funding.covers));total=items.length;
-      const more=f==='all'?keep(data.funding.related).filter(matches):[];
+      const more=f==='all'?keep(data.funding.related).filter(matches).sort(compare):[];
       related.hidden=!more.length;
       related.querySelector('summary').textContent=copy('报告外补充｜官网地图与延伸核查','Outside the PDF | Map and supplemental research');
       q('finance-related-note').textContent=copy('以下不计入 FBRC 原 PDF 的访谈名单。','These records are not part of the original report interviews.');
@@ -134,8 +157,9 @@
     } else {
       const rows=data.studio.audit.rows.map((r,index)=>({r,index})).filter(({r})=>(f==='all'||f===r.status)&&matches(r));
       const reports=data.studio.items.filter(x=>f==='all'&&matches(x));
-      nodes=[...reports.map(i=>deal(i,data.studio.covers)),...rows.filter(x=>!x.r.contextOnly).map(({r,index})=>auditCard(r,index))];
-      const bg=rows.filter(x=>x.r.contextOnly);context.hidden=!bg.length;
+      const entries=[...reports.map(r=>({r,report:true})),...rows.filter(x=>!x.r.contextOnly)];
+      nodes=entries.sort((a,b)=>compare(a.r,b.r)).map(({r,report,index})=>report?deal(r,data.studio.covers):auditCard(r,index));
+      const bg=rows.filter(x=>x.r.contextOnly).sort((a,b)=>compare(a.r,b.r));context.hidden=!bg.length;
       context.querySelector('summary').textContent=copy('原文具名提及 · 非独立访谈','Named in the PDF · not separately interviewed');
       context.querySelector('ul').replaceChildren(...bg.map(({r})=>{
         const li=el('li','',r.name+'（'+r.group+'）：'+r.summary);li.append(links(r.links));return li;
@@ -163,12 +187,13 @@
     for(const nav of document.querySelectorAll('.nav-shell > .brand,.section-tabs > a:not([aria-current])')){
       const n=new URL(nav.href);
       if(language==='zh')n.searchParams.delete('lang');else n.searchParams.set('lang',language);
+      if(buy.value==='popular')n.searchParams.set('sort','popular');else n.searchParams.delete('sort');
       nav.href=n.href;
     }
     const b=document.querySelector('.brand > span');
     if(b)b.textContent=language==='en'?'AI Creative Learning':'AI 影像学习';
     search.placeholder=copy('搜公司、投资人或关键词','Search companies, investors or keywords');
-    buy.options[0].textContent=copy('最新','Newest');buy.options[1].textContent=copy('最早','Oldest');
+    buy.options[0].textContent=copy('最新','Newest');buy.options[1].textContent=copy('综合最佳','Best overall');buy.options[2].textContent=copy('最早','Oldest');
     options();scope();render();
   }
   for(const button of document.querySelectorAll('[data-language]'))button.addEventListener('click',()=>{
@@ -183,8 +208,13 @@
     event.preventDefault();mode=a.dataset.finView;filter.value='all';search.value='';
     const u=new URL(location.href);u.hash=mode;u.searchParams.delete('card');history.pushState(null,'',u);apply();
   });
-  window.addEventListener('popstate',()=>{mode=location.hash==='#fbrc-audit'?'fbrc-audit':'deals';filter.value='all';search.value='';apply();});
-  for(const e of [buy,filter])e.addEventListener('change',render);search.addEventListener('input',render);
+  window.addEventListener('popstate',()=>{mode=location.hash==='#fbrc-audit'?'fbrc-audit':'deals';buy.value=orderFromURL();filter.value='all';search.value='';apply();});
+  buy.addEventListener('change',()=>{
+    const u=new URL(location.href);
+    if(buy.value==='newest')u.searchParams.delete('sort');else u.searchParams.set('sort',buy.value);
+    history.replaceState(null,'',u);apply();
+  });
+  filter.addEventListener('change',render);search.addEventListener('input',render);
   try {
     apply();
     q('fbrc-audit').hidden=true;
