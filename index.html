@@ -8,12 +8,13 @@
   <link rel="stylesheet" href="catalog.css?v=2026-12-03-round">
   <link rel="stylesheet" href="edition.css?v=2026-12-03-round">
   <script src="catalog.js?v=2026-12-04-sort-mayday" defer></script>
-  <script src="edition-data.js?v=2026-12-04-sort-mayday" defer></script>
-  <script src="edition.js?v=2026-12-04-sort-mayday" defer></script>
+  <script src="edition-data.js?v=2026-12-04-ai-safety" defer></script>
+  <script src="edition.js?v=2026-12-04-ai-safety" defer></script>
   <link rel="stylesheet" href="editorial.css?v=2026-12-03-prompts">
   <script src="case-models.js?v=2026-12-04-sort-mayday" defer></script>
-  <script src="editorial.js?v=2026-12-04-sort-mayday" defer></script>
+  <script src="editorial.js?v=2026-12-04-ai-safety" defer></script>
   <script src="case-prompts.js?v=2026-12-04-gemini" defer></script>
+  <link rel="stylesheet" href="ai-safety.css?v=2026-12-04">
 </head>
 <body>
   <a class="skip-link" href="#content">跳到内容</a>
@@ -28,6 +29,7 @@
         <a class="section-tab" href="#pico" data-tab="pico">PICO Vibe Lab</a>
         <a class="section-tab" href="#seedance" data-tab="seedance">Seedance Space</a>
         <a class="section-tab finance-tab" href="./funding/?v=2026-12-03-fbrc-scope" data-funding-link><span class="edition-zh">AI 娱乐融资</span><span class="edition-en" lang="en">AI Funding</span></a>
+        <a class="section-tab" href="#ai-safety" data-tab="ai-safety">AI 安全</a>
       </div>
       <div class="language-switch js-controls" aria-label="网页语言 · Site language" role="group">
         <button type="button" data-language="zh" lang="zh-Hans" aria-pressed="true">中文</button>
@@ -3451,6 +3453,51 @@
     </article>
       </div>
       <p class="empty-state" hidden>没有找到符合条件的项目。</p>
+    </section>
+    <section id="ai-safety" class="topic safety-topic" data-board="ai-safety" aria-labelledby="heading-ai-safety">
+      <header class="topic-head">
+        <div class="section-kicker"><span>CREATIVE LEARNING</span><span>AI SAFETY</span></div>
+        <h1 id="heading-ai-safety">AI 安全</h1>
+        <p class="topic-en">AI Safety</p>
+        <p class="topic-description">从作者原文出发，理解前沿 AI 的风险与影响力。区分个人判断、情景推演与研究证据。</p>
+      </header>
+      <aside class="safety-author" aria-labelledby="nikola-jurkovic">
+        <a href="https://nikolajurkovic.com/" target="_blank" rel="noopener" aria-label="Nikola Jurković"><img src="images/ai-safety/nikola-jurkovic.webp" width="320" height="320" alt="Nikola Jurković"></a>
+        <div><h2 id="nikola-jurkovic">Nikola Jurković</h2>
+        <p class="edition-zh" lang="zh-Hans">Nightingale 技术团队成员，研究如何评估先进 AI 的危险能力、降低相关风险。</p>
+        <p class="edition-en" lang="en">A member of technical staff at Nightingale who researches evaluations for dangerous AI capabilities and ways to reduce risks from advanced AI.</p>
+        <p class="links"><a href="https://nikolajurkovic.com/" target="_blank" rel="noopener"><span class="edition-zh">个人官网 · 肖像出处</span><span class="edition-en" lang="en">Personal site · Portrait source</span></a></p></div>
+      </aside>
+      <div class="catalog-tools js-controls" aria-label="浏览工具">
+        <span class="catalog-count" data-count role="status">2 篇文章</span>
+        <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
+        <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
+          <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
+          <button type="button" class="catalog-button" data-order="popular" aria-pressed="false">综合最佳</button>
+        </div>
+        <label class="searchbox"><span class="visually-hidden">搜索本栏文章</span><input type="search" data-search placeholder="搜文章或作者" autocomplete="off"></label>
+        <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
+      </div>
+      <p class="rank-note" hidden></p>
+      <div class="catalog-grid">
+    <article class="card" data-id="nikola-ai-warning" data-published="2026-11-27" data-date-precision="day" data-updated="2026-12-04">
+      <figure><a class="still" href="https://nikolajurkovic.substack.com/p/a-warning-about-ai-to-my-loved-ones" target="_blank" rel="noopener"><img src="images/ai-safety/nikola-ai-warning.svg" alt="A Warning About AI to My Loved Ones" width="960" height="540"></a><figcaption><span class="edition-zh">本站制作的标题卡 · 非作者原封面</span><span class="edition-en" lang="en">Editorial title card, not an original cover</span></figcaption></figure>
+      <div class="meta">
+        <p class="badge">公开信 · 观点</p><h2>给亲友的 AI 警告</h2><p class="by">Nikola Jurković · Substack</p><p class="when"><time datetime="2026-11-27">2026-11-27</time></p>
+        <p>Jurković 以写给亲友的公开信讨论前沿 AI 的失控风险、快速自动化可能带来的社会变化，以及为什么他主张通过国际监管放慢开发竞赛。文中的时间表和概率是作者个人判断，不是研究共识。</p>
+        <p class="links"><a href="https://nikolajurkovic.substack.com/p/a-warning-about-ai-to-my-loved-ones" target="_blank" rel="noopener">作者原文</a></p>
+      </div>
+    </article>
+    <article class="card" data-id="nikola-ai-persuasion" data-published="2025-11-17" data-date-precision="day" data-updated="2026-12-04">
+      <figure><a class="still" href="https://nikolajurkovic.substack.com/p/on-ai-persuasion" target="_blank" rel="noopener"><img src="images/ai-safety/nikola-ai-persuasion.svg" alt="On AI persuasion" width="960" height="540"></a><figcaption><span class="edition-zh">本站制作的标题卡 · 非作者原封面</span><span class="edition-en" lang="en">Editorial title card, not an original cover</span></figcaption></figure>
+      <div class="meta">
+        <p class="badge">分析文章 · 观点</p><h2>AI 如何说服人</h2><p class="by">Nikola Jurković · Substack</p><p class="when"><time datetime="2025-11-17">2025-11-17</time></p>
+        <p>Jurković 认为，AI 的说服力不只取决于单次对话能否胜过人类，还来自同时与大量人进行一对一交流的能力。他关注的问题是：谁能决定这些系统在说什么、在影响谁？文章提出的是情景推演，不是对未来的实证结论。</p>
+        <p class="links"><a href="https://nikolajurkovic.substack.com/p/on-ai-persuasion" target="_blank" rel="noopener">作者原文</a></p>
+      </div>
+    </article>
+      </div>
+      <p class="empty-state" hidden>没有找到符合条件的文章。</p>
     </section>
   </main>
   <footer class="colophon">

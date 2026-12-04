@@ -36,6 +36,7 @@
     transfer();
   }
   for(const card of document.querySelectorAll('.catalog-grid > .card')){
+    if(card.closest('.safety-topic'))continue;
     const meta=card.querySelector('.meta'),title=meta?.querySelector('h2');if(!meta||!title)continue;
     const entry=models[card.dataset.id] || {status:'unspecified',label:''};
     const [zh,en]=names[entry.status]||names.unspecified;
