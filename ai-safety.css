@@ -1,6 +1,4 @@
-.safety-topic .catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:1100px; }
 .safety-topic .meta > p:not(.badge) { font-size:.94rem; }
 .safety-topic figcaption .edition-en:not(:first-child) { margin-inline-start:4px; }
 .safety-topic .safety-cover-note { display:block; color:var(--muted); margin:.6em 0; }
 .safety-topic .still { background:radial-gradient(ellipse at 50% 30%,#26212e,#14111a 75%); }
-@media (max-width:620px){ .safety-topic .catalog-grid { grid-template-columns:minmax(0,1fr); } }
