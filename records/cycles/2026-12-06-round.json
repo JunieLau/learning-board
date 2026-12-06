@@ -1,0 +1,303 @@
+{
+  "cycle": "2026-12-06-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-06T23:04:00+08:00",
+  "request": "Routine: 每72小时更新 Learning Board（2026-12-06 22:53 触发）",
+  "search_window": "上次成功 2026-12-03 之后并回看 7 天，重点近 3 天；必要时补 30 天遗漏。X 全量检索 + 已知创作者跟进 + 仓库核对 + 只读 AI NEWS REPORTER 已发布材料（未发消息）",
+  "official_model_check": {
+    "checked_at": "2026-12-06T22:56:00+08:00",
+    "sources": [
+      "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "https://www.anthropic.com/news",
+      "https://developers.openai.com/api/docs/models",
+      "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    ],
+    "claude_current": [
+      "Claude Fable 5.2 (claude-fable-5-2)",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "Claude Mythos 5.2 (limited)"
+    ],
+    "opus_56": "not on official model table",
+    "sonnet_56": "not on official model table",
+    "sonnet_next": "not on official model table",
+    "openai_flagship": "GPT-6.2 Astra (gpt-6.2-astra; reasoning effort low…max)",
+    "openai_other": [
+      "GPT-6.2 Sol",
+      "GPT-6 Luna",
+      "GPT-6.1 Terra",
+      "GPT-6 Cyber"
+    ],
+    "gpt_63_astra": "not on official model table"
+  },
+  "live_counts_before": {
+    "claude": 72,
+    "openai": 28,
+    "gsplat": 13,
+    "pico": 14,
+    "seedance": 9,
+    "gemini": 12,
+    "ai-safety": 7,
+    "claude_model_unverified": 17,
+    "note": "OpenAI 28 includes PR35's 6 GPT-6.3 watch cards already live earlier the same evening; not counted as this cycle's adds."
+  },
+  "live_counts_after": {
+    "claude": 76,
+    "openai": 28,
+    "gsplat": 13,
+    "pico": 14,
+    "seedance": 9,
+    "gemini": 12,
+    "ai-safety": 7,
+    "total": 146,
+    "claude_model_unverified": 17
+  },
+  "added": [
+    {
+      "id": "paper-odyssey",
+      "board": "claude",
+      "title": "Paper Odyssey｜用弹出式纸模型拍一段城市场景",
+      "author": "Shikhar · @xikhar",
+      "url": "https://x.com/xikhar/status/2129317488941048166",
+      "original_published_at": "2026-12-06T04:50:24+08:00",
+      "author_claim": "Opus 5.5 + three.js + papercraft + fal",
+      "model_status": "author-reported",
+      "conflict_of_interest": "author works at fal; fal listed as a tool",
+      "metrics": {
+        "checked_at": "2026-12-06T23:04:00+08:00",
+        "source": "X API v2 public_metrics + media.public_metrics",
+        "impressions": 83988,
+        "likes": 1982,
+        "reposts": 145,
+        "quotes": 19,
+        "replies": 76,
+        "bookmarks": 1916,
+        "video_views": 36725
+      },
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/xikhar/status/2129317488941048166"
+        },
+        {
+          "label": "papercraft 技能源码",
+          "url": "https://github.com/xikhar/papercraft"
+        },
+        {
+          "label": "相邻作品：可走的 Papertrails",
+          "url": "https://xikhar.github.io/papertrails/"
+        }
+      ],
+      "preview": "images/paper-odyssey/preview.jpg",
+      "preview_caption": "原帖视频官方封面"
+    },
+    {
+      "id": "fable-shader-anime",
+      "board": "claude",
+      "title": "Fable 5.2 纯代码同人动画｜先画几张静帧，再把同一套代码写成片子",
+      "author": "Chetas Lua · @chetaslua",
+      "url": "https://x.com/chetaslua/status/2129155502840099315",
+      "original_published_at": "2026-12-05T18:06:44+08:00",
+      "author_claim": "Fable 5.2 made this anime with pure code: shaders and GLSL math; used @gokayfem's technique",
+      "model_status": "author-reported",
+      "untitled": true,
+      "fan_work_note": "visuals resemble Jujutsu Kaisen; no official title given",
+      "metrics": {
+        "checked_at": "2026-12-06T23:04:00+08:00",
+        "source": "X API v2 public_metrics + media.public_metrics",
+        "impressions": 46704,
+        "likes": 724,
+        "reposts": 25,
+        "quotes": 4,
+        "replies": 53,
+        "bookmarks": 549,
+        "video_views": 20672
+      },
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/chetaslua/status/2129155502840099315"
+        },
+        {
+          "label": "相邻教程：gokayfem/shader-skills",
+          "url": "https://github.com/gokayfem/shader-skills"
+        },
+        {
+          "label": "相邻作品：《呪い / 祝い》",
+          "url": "https://x.com/chetaslua/status/2125331978891461023"
+        }
+      ],
+      "preview": "images/fable-shader-anime/preview.jpg",
+      "preview_caption": "原帖视频静帧（约 00:50；官方封面近黑，故另取可见画面）"
+    },
+    {
+      "id": "pixelcore",
+      "board": "claude",
+      "title": "pixelcore｜把像素游戏的光和层写成可安装的技能",
+      "author": "Shikhar · @xikhar",
+      "url": "https://x.com/xikhar/status/2128659387103445054",
+      "original_published_at": "2026-12-04T09:15:21+08:00",
+      "author_claim": "launch post does not name the model; community use of Fable 5.2 documented separately",
+      "model_status": "launch-post-model-undisclosed; independent Fable 5.2 usage documented",
+      "conflict_of_interest": "author works at fal",
+      "metrics": {
+        "checked_at": "2026-12-06T23:04:00+08:00",
+        "source": "X API v2 public_metrics + media.public_metrics",
+        "impressions": 150542,
+        "likes": 1921,
+        "reposts": 137,
+        "quotes": 20,
+        "replies": 94,
+        "bookmarks": 2190,
+        "video_views": 58596
+      },
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/xikhar/status/2128659387103445054"
+        },
+        {
+          "label": "技能源码",
+          "url": "https://github.com/xikhar/pixelcore"
+        },
+        {
+          "label": "同技能演示：平静场景",
+          "url": "https://x.com/xikhar/status/2129450532016435412"
+        },
+        {
+          "label": "独立作者用 Fable 5.2 调用的例子",
+          "url": "https://x.com/kevin_t_ngo/status/2128693276610097267"
+        }
+      ],
+      "preview": "images/pixelcore/preview.jpg",
+      "preview_caption": "原帖视频官方封面"
+    },
+    {
+      "id": "last-lantern",
+      "board": "claude",
+      "title": "The Last Lantern｜先写导演简报，再搭一条出资产的生产线",
+      "author": "Kevin Ngo · @kevin_t_ngo",
+      "url": "https://x.com/kevin_t_ngo/status/2128480691809890782",
+      "original_published_at": "2026-12-03T21:25:16+08:00",
+      "author_claim": "fal and Fable 5.2; repository Co-Authored-By Claude Opus 5.5",
+      "model_status": "author-reported Fable 5.2; commits credit Opus 5.5; both retained",
+      "conflict_of_interest": "author is a fal creative engineer; fal used for assets",
+      "pipeline": "mixed: three.js game + fal GPT Image 2.6 / SAM 3 / ElevenLabs; not a pure-code film",
+      "metrics": {
+        "checked_at": "2026-12-06T23:04:00+08:00",
+        "source": "X API v2 public_metrics + media.public_metrics",
+        "launch": {
+          "impressions": 35758,
+          "likes": 637,
+          "reposts": 39,
+          "quotes": 7,
+          "replies": 54,
+          "bookmarks": 369,
+          "video_views": 14973
+        },
+        "breakdown": {
+          "url": "https://x.com/kevin_t_ngo/status/2128626764901646456",
+          "impressions": 44766,
+          "likes": 632,
+          "reposts": 47,
+          "quotes": 5,
+          "replies": 24,
+          "bookmarks": 728,
+          "video_views": 22816
+        }
+      },
+      "links": [
+        {
+          "label": "原帖",
+          "url": "https://x.com/kevin_t_ngo/status/2128480691809890782"
+        },
+        {
+          "label": "浏览器试玩",
+          "url": "https://kevintngo.github.io/last-lantern/"
+        },
+        {
+          "label": "源码",
+          "url": "https://github.com/kevintngo/last-lantern"
+        },
+        {
+          "label": "原始简报 PROMPT.md",
+          "url": "https://github.com/kevintngo/last-lantern/blob/main/PROMPT.md"
+        },
+        {
+          "label": "作者制作拆解视频",
+          "url": "https://x.com/kevin_t_ngo/status/2128626764901646456"
+        }
+      ],
+      "preview": "images/last-lantern/preview.jpg",
+      "preview_caption": "原帖视频官方封面",
+      "note": "Public late on 2026-12-03 after the previous routine window; added by original date, not as padding."
+    }
+  ],
+  "not_added_or_pending": [
+    {
+      "id": "synthwavedd-horizon-drive",
+      "status": "pending",
+      "reason": "still no confirmed public playable or source"
+    },
+    {
+      "id": "ofilipeflores-rio",
+      "status": "pending",
+      "reason": "metrics not clearly over last-round pending bar"
+    },
+    {
+      "id": "scottstts-exponential",
+      "status": "pending",
+      "reason": "metrics not clearly over last-round pending bar"
+    },
+    {
+      "id": "rubzem-getting-there",
+      "status": "pending",
+      "reason": "about 54300 impressions / 479 likes / 428 bookmarks, likes still low"
+    },
+    {
+      "id": "kaladinog-oneill",
+      "status": "not-added",
+      "reason": "about 55992 impressions / 240 likes, recognition insufficient"
+    },
+    {
+      "id": "houser-age-of-dragon",
+      "status": "not-added",
+      "reason": "older November work; no public playable as of late November; contested claims; not used as filler"
+    },
+    {
+      "id": "small-magic-boss-update",
+      "status": "update-not-new-card",
+      "reason": "update to an existing card; no old-card link patch this cycle"
+    },
+    {
+      "id": "serpents-sun-swimming",
+      "status": "update-not-new-card",
+      "reason": "update to an existing card"
+    },
+    {
+      "id": "221b-baker-street",
+      "status": "out-of-scope",
+      "reason": "Gemini 4 Neon"
+    },
+    {
+      "id": "aa-3d-explorer",
+      "status": "not-added",
+      "reason": "official Artificial Analysis benchmark, not independent creative work"
+    },
+    {
+      "id": "astra63-watch",
+      "status": "already-live",
+      "reason": "PR35 same evening; not recounted"
+    }
+  ],
+  "old_card_link_fixes": [],
+  "shortfall": {
+    "target": 5,
+    "added": 4,
+    "reason": "No additional independent GPT-6.2 Astra work cleared source + reach + learning-value together; pending candidates were not admitted by lowering the bar."
+  },
+  "news_source": "read AI NEWS REPORTER published materials only; no message sent",
+  "page_structure": "responsive catalog, 4 cards per desktop row, boards sorted by original date newest first",
+  "revision": "2026-12-06-round"
+}
