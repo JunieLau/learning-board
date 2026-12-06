@@ -11,3 +11,5 @@ Object.assign(window.learningModels, {"apple-mayday-front-row":{"label":"Apple I
 Object.assign(window.learningModels, {"astra63-jelly":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-xhigh":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-cooper":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-harukaze":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-shipwreck":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-pelican":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"}});
 
 Object.assign(window.learningModels, {"astra63-navigator":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-ring":{"label":"MiniMax M4 / GPT‑6.2 Astra / claimed GPT‑6.3 Astra / Google Neon","status":"uncertain"}});
+
+Object.assign(window.learningModels,{"rez-sonnet-world":{"label":"Claude Sonnet 5.5 routed (creator calls it Sonnet 5.6 Next)","status":"uncertain"}});
