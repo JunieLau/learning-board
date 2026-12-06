@@ -788,3 +788,5 @@ Object.assign(window.learningPrompts, {"astra63-jelly":{"kind":"reviewed","url":
     if(b)requestAnimationFrame(()=>{card.scrollIntoView({block:'center'});open(card,b);});
   }
 })();
+
+Object.assign(window.learningPrompts, {"astra63-navigator":{"kind":"reviewed","url":"https://x.com/FiniYang/status/2129454274044133750"},"astra63-ring":{"kind":"original","items":[{"name":"作者回复 ·《星环的诞生》完整输入","url":"https://x.com/VeknQAQ/status/2129399301856260467","text":"四个模型共用同一份创作简报。作者要求用代码完成约 45 秒科幻动画，独立处理剧本、建模、音乐和音效。叙事从冰质卫星表面的一块冰出发，最后拉远揭示星环。点下方原帖阅读作者完整提示词。"}]}});

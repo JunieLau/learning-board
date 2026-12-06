@@ -9,3 +9,5 @@ Object.assign(window.learningModels, {"gemini-neon-last-train":{"label":"Gemini 
 Object.assign(window.learningModels, {"apple-mayday-front-row":{"label":"Apple Immersive Video 实拍 / immersive capture · 非 Seedance","status":"official"}});
 
 Object.assign(window.learningModels, {"astra63-jelly":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-xhigh":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-cooper":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-harukaze":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-shipwreck":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-pelican":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"}});
+
+Object.assign(window.learningModels, {"astra63-navigator":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-ring":{"label":"MiniMax M4 / GPT‑6.2 Astra / claimed GPT‑6.3 Astra / Google Neon","status":"uncertain"}});
