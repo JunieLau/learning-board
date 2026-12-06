@@ -733,6 +733,8 @@ Object.assign(window.learningPrompts, {
 Object.assign(window.learningPrompts, {"astra63-jelly":{"kind":"reviewed","url":"https://x.com/vib3coded/status/2129359644329910463"},"astra63-xhigh":{"kind":"reviewed","url":"https://x.com/N1njaCodex/status/2129293602824327325"},"astra63-cooper":{"kind":"reviewed","url":"https://x.com/FiniYang/status/2129293127714324836"},"astra63-harukaze":{"kind":"original","items":[{"name":"作者回复 · 春風駅完整输入","url":"https://x.com/vib3coded/status/2129255818457403512","quote":"an interactive low-poly 3D diorama of a rural Japanese railway station in spring"}],"note":["以下为原文节录。完整提示词请打开作者原帖或原始录屏档案。","Verbatim excerpt. Follow the source for the complete prompt."]},"astra63-shipwreck":{"kind":"reviewed","url":"https://x.com/VeknQAQ/status/2129237918854303820"},"astra63-pelican":{"kind":"original","items":[{"name":"原始录屏 · SVG 鹈鹕骑行","url":"https://pelicanmap.aveniqa.com/en/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/","quote":"请使用纯 SVG 和 JavaScript，制作一段鹈鹕骑自行车的动画。"}],"note":["以下为原文节录。完整提示词请打开作者原帖或原始录屏档案。","Verbatim excerpt. Follow the source for the complete prompt."]}});
 
 Object.assign(window.learningPrompts, {"astra63-navigator":{"kind":"reviewed","url":"https://x.com/FiniYang/status/2129454274044133750"},"astra63-ring":{"kind":"original","items":[{"name":"作者回复 ·《星环的诞生》完整输入","url":"https://x.com/VeknQAQ/status/2129399301856260467","quote":"我们一直跟着它表面的一块冰，直到镜头拉远，才发现这颗卫星已经变成了环绕行星的一整圈光。"}]}});
+Object.assign(window.learningPrompts,{"rez-sonnet-world":{"kind":"reviewed","url":"https://x.com/RezAIT00/status/2129582921811918914"}});
+
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
