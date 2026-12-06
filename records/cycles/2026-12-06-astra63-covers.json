@@ -1,0 +1,25 @@
+{
+  "cycle": "2026-12-06-astra63",
+  "update": "Promoted two previously linked posts to cards. Existing cards retained.",
+  "total_cards_this_cycle": 8,
+  "cases": [
+    {
+      "id": "astra63-navigator",
+      "post": "https://x.com/FiniYang/status/2129454274044133750",
+      "published": "2026-12-06T13:53:56+08:00",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129453604494860288/img/hGUE_l8M3HFlnjqT.jpg",
+      "asset": "images/astra63-navigator/preview.jpg",
+      "model_status": "creator-reported",
+      "prompt_source": null
+    },
+    {
+      "id": "astra63-ring",
+      "post": "https://x.com/VeknQAQ/status/2129398917817381027",
+      "published": "2026-12-06T10:13:58+08:00",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2129398410088488960/img/FiOGt44rcOiRdIux.jpg",
+      "asset": "images/astra63-ring/preview.jpg",
+      "model_status": "creator-reported",
+      "prompt_source": "https://x.com/VeknQAQ/status/2129399301856260467"
+    }
+  ]
+}
