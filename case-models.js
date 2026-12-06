@@ -7,3 +7,5 @@ window.learningModels["zah-t3-china-by-moonlight"]={"label":"Claude 5.6（作者
 Object.assign(window.learningModels, {"gemini-neon-last-train":{"label":"Gemini 4 Neon + Claude Opus 5.5（视觉评审） · GPT-6.2 Astra（代码）","status":"creator"},"gemini-neon-turing-study":{"label":"Gemini 4 Neon","status":"official"},"gemini-neon-scramble":{"label":"Gemini 4 Neon","status":"official"}});
 
 Object.assign(window.learningModels, {"apple-mayday-front-row":{"label":"Apple Immersive Video 实拍 / immersive capture · 非 Seedance","status":"official"}});
+
+Object.assign(window.learningModels, {"astra63-jelly":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-xhigh":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-cooper":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-harukaze":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-shipwreck":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-pelican":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"}});
