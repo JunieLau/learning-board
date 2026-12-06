@@ -1,3 +1,34 @@
+# 本轮 · 2026-12-06（`2026-12-06-round`）
+
+官方型号核对：2026-12-06 22:56–23:00（亚洲/上海）。Anthropic 模型总览仍列 Claude Fable 5.2（`claude-fable-5-2`）、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next；OpenAI 模型页旗舰仍为 GPT-6.2 Astra（`gpt-6.2-astra`，推理强度 low…max；“max / XHigh / Ultra” 是推理强度，不是型号），另列 GPT-6.2 Sol、GPT-6 Luna、GPT-6.1 Terra、GPT-6 Cyber。本轮未在官方表中确认 GPT-6.3 Astra。
+
+检索范围：上次成功 2026-12-03 之后，并回看 7 天、重点近 3 天；必要时补 30 天遗漏。X 全量检索 + 已知创作者跟进 + 仓库核对 + 阅读 AI NEWS REPORTER 已发布材料（只读，未向该代理或其他人发消息）。互动数据均为 X API v2 公开指标（public_metrics + media.public_metrics），读取于 2026-12-06 23:04（亚洲/上海）。
+
+新收 4 张，全部在 Claude 板：Claude 72→76（型号存疑仍为 17；本轮 4 张均未标「型号存疑」）。OpenAI 板本轮例行更新没有达到同样门槛的、已核 GPT-6.2 Astra 新独立作品，不另凑数。同日稍早已合并的 PR35 把 6 张 GPT-6.3 社区待核观察卡加入 OpenAI 板（22→28，见 `records/cycles/2026-12-06-astra63.json`），本轮不重复计算、不删除。高斯泼溅 13、PICO 14、Seedance 9、Gemini 12、AI Safety 7 不变。本轮交付 4 项，未达到「至少 5 个不重复独立项目」的目标，原因见下方未收与候选，未为凑数降低门槛。
+
+- [Paper Odyssey｜用弹出式纸模型拍一段城市场景](https://x.com/xikhar/status/2129317488941048166) · Shikhar · @xikhar · 2026-12-06T04:50:24+08:00 · claude。Claude Opus 5.5 + Three.js + papercraft 技能 + fal（作者原帖）。数据（12-06 23:04）：曝光 83988、赞 1982、转 145、引用 19、回复 76、收藏 1916、视频播放 36725。作者在 fal 任职，已披露。链接：[原帖](https://x.com/xikhar/status/2129317488941048166)；[papercraft 技能源码](https://github.com/xikhar/papercraft)；[相邻作品：可走的 Papertrails](https://xikhar.github.io/papertrails/)。不把 Papertrails 或更早的「paper rails」另计为新项目。
+- [Fable 5.2 纯代码同人动画｜先画几张静帧，再把同一套代码写成片子](https://x.com/chetaslua/status/2129155502840099315) · Chetas Lua · @chetaslua · 2026-12-05T18:06:44+08:00 · claude。Claude Fable 5.2，纯代码着色器 / GLSL，技法来自 @gokayfem（作者原帖）。作者未起正式片名；画面为《咒术回战》风格同人。数据（12-06 23:04）：曝光 46704、赞 724、转 25、引用 4、回复 53、收藏 549、视频播放 20672。口碑有明显分歧（含 slop、六指、不如视频模型等批评），卡上写明。官方封面近黑，预览取原视频约 00:50 静帧。链接：[原帖](https://x.com/chetaslua/status/2129155502840099315)；[相邻教程：gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)；[相邻作品：《呪い / 祝い》](https://x.com/chetaslua/status/2125331978891461023)。本片暂未找到作者单独公开的源码。
+- [pixelcore｜把像素游戏的光和层写成可安装的技能](https://x.com/xikhar/status/2128659387103445054) · Shikhar · @xikhar · 2026-12-04T09:15:21+08:00 · claude。发布帖未写明编写技能所用型号；回复中有人按 Fable 5.2 询问，作者未否认；@kevin_t_ngo 另帖公开用 Fable 5.2 调用该技能。不把发布帖改写成「已核 Fable 5.2 写成」。数据（12-06 23:04）：曝光 150542、赞 1921、转 137、引用 20、回复 94、收藏 2190、视频播放 58596。作者在 fal 任职，已披露。链接：[原帖](https://x.com/xikhar/status/2128659387103445054)；[技能源码](https://github.com/xikhar/pixelcore)；[同技能演示：平静场景](https://x.com/xikhar/status/2129450532016435412)；[独立作者用 Fable 5.2 调用的例子](https://x.com/kevin_t_ngo/status/2128693276610097267)。12-06 的平静场景是同一技能，不另建卡。
+- [The Last Lantern｜先写导演简报，再搭一条出资产的生产线](https://x.com/kevin_t_ngo/status/2128480691809890782) · Kevin Ngo · @kevin_t_ngo · 2026-12-03T21:25:16+08:00 · claude。作者原帖写 “fal and Fable 5.2”；仓库提交 Co-Authored-By 为 Claude Opus 5.5。混合流程（three.js 游戏 + fal 上的 GPT Image 2.6 / SAM 3 / ElevenLabs），不是纯代码成片。与已收录的 Cinderwatch 是同一作者的另一款塔防。数据（12-06 23:04）：首发帖曝光 35758、赞 637、转 39、引用 7、回复 54、收藏 369、视频播放 14973；拆解帖曝光 44766、赞 632、转 47、引用 5、回复 24、收藏 728、视频播放 22816。作者在 fal 任职，已披露。链接：[原帖](https://x.com/kevin_t_ngo/status/2128480691809890782)；[浏览器试玩](https://kevintngo.github.io/last-lantern/)；[源码](https://github.com/kevintngo/last-lantern)；[原始简报 PROMPT.md](https://github.com/kevintngo/last-lantern/blob/main/PROMPT.md)；[作者制作拆解视频](https://x.com/kevin_t_ngo/status/2128626764901646456)。12-03 晚间已公开，上轮检索可能偏早而漏收，按原作日期补入，不算降低门槛。
+
+未收与候选：
+
+- @synthwavedd · Horizon Drive：上轮已列候选。本轮仍未找到可确认的公开试玩或源码；作者近帖多为型号评测，继续候选。
+- @ofilipeflores · Rio、@scottstts · Exponential、@Rubzem · Getting There：数据较上轮候选没有明显越过同一判断线（Getting There 约 54300 曝光 / 479 赞 / 428 收藏，仍偏低），继续候选，不为凑满五条放宽。
+- @KaladinOG · 奥尼尔圆柱：约 55992 曝光 / 240 赞，认可不足，不收。
+- @M__Houser · Age of Dragon：传播很大，但为 11 月旧作，且至 11 月末未见公开可玩版本、说法有争议，不用旧作凑本轮数量。
+- Small Magic 首领战更新、Serpent’s Sun 游泳更新：已有卡片的后续更新，可日后补链，不另计新项目。本轮未改旧卡。
+- 221B Baker Street：Gemini 4 Neon，不属于本轮 Claude / GPT-6.2 Astra 收录范围。
+- AA-3D Explorer：Artificial Analysis 官方基准演示，不是独立创作者作品。
+- PR35 的 6 张 GPT-6.3 观察卡：已在线上，型号未获官方确认，本轮不重复计算。
+- 本轮未找到同时通过来源、传播口碑与学习价值核验、且精确写明 GPT-6.2 Astra 的新独立作品。
+
+说明：
+- 页面结构仍按 2026-12-03 确认的响应式目录：桌面每行 4 张、上下滚动；各板按真实发布日期新到旧；「本轮新增」在 Claude 板指向 `2026-12-06-round`，OpenAI 板仍指向 `2026-12-06-astra63`（该板本轮例行更新无新增）。
+- Paper Odyssey、pixelcore 与 The Last Lantern 的作者或为 fal 员工，或使用 fal 出资产，卡面均披露利益关系。
+- 预览：三张使用原帖视频官方封面；纯代码同人动画官方封面近黑，改用原视频静帧并标明。
+- 旧卡不删除。没有为凑满五条降低门槛。
+
 # 本轮 · 2026-12-03（`2026-12-03-round`）
 
 官方型号核对：2026-12-03 22:51（亚洲/上海）。Anthropic 模型总览列 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next；OpenAI 模型页旗舰为 GPT-6.2 Astra（`gpt-6.2-astra`，推理强度 low…max；“max” 是推理强度，不是型号），另列 GPT-6.2 Sol、GPT-6 Luna、GPT-6.1 Terra、GPT-6 Cyber。
