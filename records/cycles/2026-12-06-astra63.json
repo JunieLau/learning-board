@@ -1,0 +1,67 @@
+{
+  "checked_on": "2026-12-06",
+  "edition": "openai",
+  "official_sources": [
+    "https://developers.openai.com/api/docs/models",
+    "https://developers.openai.com/api/docs/changelog",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  ],
+  "status": "No public confirmation found; community work and model provenance checked separately.",
+  "cases": [
+    {
+      "id": "astra63-jelly",
+      "original": "https://x.com/vib3coded/status/2129359644329910463",
+      "author": "Vib3Coded",
+      "published": "2026-12-06T07:37:55+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129358793242787840/img/vz7BJFNKjlW6KcL6.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": null
+    },
+    {
+      "id": "astra63-xhigh",
+      "original": "https://x.com/N1njaCodex/status/2129293602824327325",
+      "author": "NinjaCodex",
+      "published": "2026-12-06T03:15:29+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129293313840680960/img/9cUxF7BsTsebtmB-.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": null
+    },
+    {
+      "id": "astra63-cooper",
+      "original": "https://x.com/FiniYang/status/2129293127714324836",
+      "author": "Fini.Yang",
+      "published": "2026-12-06T03:13:36+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129292702558699521/img/Il57qVeiU0esjeng.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": null
+    },
+    {
+      "id": "astra63-harukaze",
+      "original": "https://x.com/vib3coded/status/2129255652820181200",
+      "author": "Vib3Coded",
+      "published": "2026-12-06T00:44:41+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129255525976014849/img/Tj3qrAGsCudWy5Q_.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": "https://x.com/vib3coded/status/2129255818457403512"
+    },
+    {
+      "id": "astra63-shipwreck",
+      "original": "https://x.com/VeknQAQ/status/2129237918854303820",
+      "author": "VkDream",
+      "published": "2026-12-05T23:34:13+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129237750255902720/img/YZn84f-kHuJBaSRp.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": null
+    },
+    {
+      "id": "astra63-pelican",
+      "original": "https://x.com/VeknQAQ/status/2129227731921666155",
+      "author": "VkDream",
+      "published": "2026-12-05T22:53:45+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2129227347039784961/img/lhUXtmcitoeqmzar.jpg",
+      "model_status": "creator-reported / not verified",
+      "prompt_source": "https://pelicanmap.aveniqa.com/en/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/"
+    }
+  ]
+}
