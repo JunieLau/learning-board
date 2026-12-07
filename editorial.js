@@ -57,7 +57,7 @@
     const z=recap(extract(originals),false), e=recap(extract(english),true);
     if(z){const p=document.createElement('p');p.className='edition-zh';p.textContent=z;intro.append(p);}
     if(e){const p=document.createElement('p');p.className='edition-en summary-en';p.lang='en';p.textContent=e;intro.append(p);}
-    const blocks=[...meta.children].filter(n=>!n.matches('h2,.attention,.card-progress'));
+    const blocks=[...meta.children].filter(n=>!n.matches('h2,.attention,.card-progress,.credits'));
     const resources=[...meta.querySelectorAll(':scope > p.links a')];
     const main=resources.map((a,i)=>[a,sourcePriority(a),i]).sort((a,b)=>a[1]-b[1]||a[2]-b[2])[0]?.[0];
     const footer=document.createElement('div');footer.className='case-footer';

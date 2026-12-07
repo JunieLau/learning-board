@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Junie Lau 的 AI 影像学习网站：Claude、OpenAI、Gemini、高斯泼溅、PICO Vibe Lab 与 Seedance Space 的作品和制作资料。">
   <title>AI 影像学习 · Junie Lau</title>
-  <link rel="stylesheet" href="catalog.css?v=2026-12-03-round">
+  <link rel="stylesheet" href="catalog.css?v=2026-12-07-memory-orb">
   <link rel="stylesheet" href="edition.css?v=2026-12-03-round">
-  <script src="catalog.js?v=2026-12-06-round" defer></script>
-  <script src="edition-data.js?v=2026-12-06-rez" defer></script>
+  <script src="catalog.js?v=2026-12-07-memory-orb" defer></script>
+  <script src="edition-data.js?v=2026-12-07-memory-orb" defer></script>
   <script src="edition.js?v=2026-12-04-watch-read" defer></script>
   <link rel="stylesheet" href="editorial.css?v=2026-12-03-prompts">
   <script src="case-models.js?v=2026-12-06-rez" defer></script>
-  <script src="editorial.js?v=2026-12-04-ai-safety" defer></script>
+  <script src="editorial.js?v=2026-12-07-memory-orb" defer></script>
   <script src="case-prompts.js?v=2026-12-06-rez" defer></script>
   <link rel="stylesheet" href="ai-safety.css?v=2026-12-05-four-up">
 </head>
@@ -3017,10 +3017,10 @@
         <h1 id="heading-gsplat">高斯泼溅</h1>
         <p class="topic-en">Gaussian Splatting</p>
         <p class="topic-description">记录真实空间、搭出虚拟世界，以及可以走进去的 3D 影像。</p>
-        <details class="topic-notes"><summary>收录标准与更新记录</summary><div class="notes-copy"><p>13 张。这块板收的是以高斯泼溅（3D Gaussian Splatting）为主要手艺的作品和开源工具，不是某一家模型厂商的专板。如果一件作品主要是在演示 Claude 或 OpenAI 的模型，即使也用了泼溅，仍放在对应的厂商板。按原发布日期从新到旧，说明卡不占内容位。这一版点名收录 Gracia AI 在 F1 拉斯维加斯大奖赛苹果电视转播中的 4D 进站回放；它未过 X/YouTube 工作门槛，按点名案例收录并标明限度。此前已有的 Ink Studio、splat-walk 与另外 10 张都保留。传播门槛和「依据与限度」写法与另外两块板相同。</p></div></details>
+        <details class="topic-notes"><summary>收录标准与更新记录</summary><div class="notes-copy"><p>14 张，含「记忆光球」的七项来源。这块板收的是以高斯泼溅（3D Gaussian Splatting）为主要手艺的作品和开源工具，不是某一家模型厂商的专板。如果一件作品主要是在演示 Claude 或 OpenAI 的模型，即使也用了泼溅，仍放在对应的厂商板。按原发布日期从新到旧，说明卡不占内容位。这一版点名收录 Gracia AI 在 F1 拉斯维加斯大奖赛苹果电视转播中的 4D 进站回放；它未过 X/YouTube 工作门槛，按点名案例收录并标明限度。此前已有的 Ink Studio、splat-walk 与另外 10 张都保留。传播门槛和「依据与限度」写法与另外两块板相同。</p></div></details>
       </header>
       <div class="catalog-tools js-controls" aria-label="浏览工具">
-        <span class="catalog-count" data-count role="status">13 个项目</span>
+        <span class="catalog-count" data-count role="status">14 个项目</span>
         <span class="sort-label"><span class="edition-zh">排序</span><span class="edition-en" lang="en">Sort</span></span>
         <div class="sort-options" role="group" aria-label="排列方式 · Sort order">
           <button type="button" class="catalog-button" data-order="latest" aria-pressed="true">最新</button>
@@ -3033,6 +3033,45 @@
       </div>
       <p class="rank-note" hidden></p>
       <div class="catalog-grid">
+        <article id="memory-orb" class="card" data-id="memory-orb" data-date-precision="unknown" data-verification="user-provided">
+          <figure>
+            <a class="still" href="https://github.com/xibihe/walk-into-memory" target="_blank" rel="noopener noreferrer" aria-label="查看 xibihe 的原始渲染项目">
+              <img src="images/memory-orb/workflow.svg" alt="流程示意：单张照片转为 3D 高斯，再进入头显沉浸场景" width="960" height="540" loading="lazy">
+            </a>
+            <figcaption><span class="edition-zh">制作流程示意 · 非项目实拍</span><span class="edition-en" lang="en">Workflow diagram · not project footage</span></figcaption>
+          </figure>
+          <div class="meta">
+            <p class="badge">单图转 3D · 头显交互</p>
+            <h2>记忆光球｜灵感来源与技术致谢</h2>
+            <p class="by">xibihe / @xbh_artist · Apple ML-SHARP · Sean Cier · World Labs</p>
+            <p class="when">首发日期未确认</p>
+            <p>捏出、抛出一段记忆，再让它展开成能走进去的 3D 场景。值得学的是把单张照片的重建、进入空间的手势、场景浮现的动效分开设计。</p>
+            <p class="links"><a href="https://github.com/xibihe/PinchDrop" target="_blank" rel="noopener noreferrer">作者交互参考</a> <a href="https://github.com/xibihe/walk-into-memory" target="_blank" rel="noopener noreferrer">原始渲染仓库</a></p>
+            <details class="credits"><summary><span class="edition-zh">查看 7 项来源与许可</span><span class="edition-en" lang="en">View 7 credits and licences</span></summary>
+              <ol class="edition-zh">
+                <li><a href="https://github.com/xibihe/walk-into-memory" target="_blank" rel="noopener noreferrer">xibihe · Walk Into Memory</a>（<a href="https://x.com/xbh_artist" target="_blank" rel="noopener noreferrer">@xbh_artist</a>，MIT）：头显端渲染底座直接改自这个项目，包括立体渲染循环、浮现动画、沉浸柔边、伸手消散、风吹效果、地面扶正和精简流程。捏出、抛出的交互创意也来自他的演示。</li>
+                <li><a href="https://github.com/apple-aiml-research/ml-sharp" target="_blank" rel="noopener noreferrer">Apple 机器学习研究团队 · ML-SHARP</a>：从一张照片生成 3D 高斯，是整个项目的重建基础。</li>
+                <li><a href="https://huggingface.co/pearsonkyle/Sharp-coreml" target="_blank" rel="noopener noreferrer">pearsonkyle · Sharp-coreml</a>：SHARP 的社区 Core ML 版本。</li>
+                <li><a href="https://github.com/scier/MetalSplatter" target="_blank" rel="noopener noreferrer">Sean Cier · MetalSplatter</a>（MIT）：Metal 高斯渲染器；本项目在这个底座上加了「记忆光球」着色器。Sean Cier 也将 SPZ 移植到了 Swift：<a href="https://github.com/scier/spz-swift" target="_blank" rel="noopener noreferrer">spz-swift</a>。</li>
+                <li><a href="https://github.com/sparkjsdev/spark" target="_blank" rel="noopener noreferrer">World Labs · Spark</a>（MIT）：散布、魔法、展开和旋风四种浮现动效改编自 Spark 的 splat reveal effects。</li>
+                <li><a href="https://github.com/nianticlabs/spz" target="_blank" rel="noopener noreferrer">Niantic Labs · SPZ</a>（MIT）：用于压缩和存储高斯场景的开源格式。</li>
+                <li><a href="https://github.com/weichsel/ZIPFoundation" target="_blank" rel="noopener noreferrer">Thomas Zoechling · ZIPFoundation</a>（MIT）：用于读取 <code>.sog</code> 文件的 ZIP 依赖。</li>
+              </ol>
+              <p class="edition-zh">改编关系按项目提供的说明整理。Apple 的<a href="https://github.com/apple-aiml-research/ml-sharp/blob/main/LICENSE_MODEL" target="_blank" rel="noopener noreferrer">预训练权重许可</a>另计，仅限非商业科研用途，不是 MIT。</p>
+
+              <ol class="edition-en" lang="en">
+                <li><a href="https://github.com/xibihe/walk-into-memory">xibihe · Walk Into Memory</a> (<a href="https://x.com/xbh_artist">@xbh_artist</a>, MIT): The headset renderer was adapted directly from this project, including the stereo render loop, reveal animation, soft immersion edges, reach-to-dissolve and wind effects, floor levelling and splat pruning. The pinch-and-throw gesture was inspired by the creator’s demo.</li>
+                <li><a href="https://github.com/apple-aiml-research/ml-sharp">Apple Machine Learning Research · ML-SHARP</a>: Generates 3D Gaussians from a single photo, forming the basis of the reconstruction.</li>
+                <li><a href="https://huggingface.co/pearsonkyle/Sharp-coreml">pearsonkyle · Sharp-coreml</a>: A community Core ML version of SHARP.</li>
+                <li><a href="https://github.com/scier/MetalSplatter">Sean Cier · MetalSplatter</a> (MIT): The Metal Gaussian renderer on which this project adds its Memory Orb shader. Cier also ported SPZ to Swift as <a href="https://github.com/scier/spz-swift">spz-swift</a>.</li>
+                <li><a href="https://github.com/sparkjsdev/spark">World Labs · Spark</a> (MIT): The scatter, magic, unfolding and whirlwind transitions adapt Spark’s splat reveal effects.</li>
+                <li><a href="https://github.com/nianticlabs/spz">Niantic Labs · SPZ</a> (MIT): An open format for compressing and storing Gaussian scenes.</li>
+                <li><a href="https://github.com/weichsel/ZIPFoundation">Thomas Zoechling · ZIPFoundation</a> (MIT): A ZIP dependency used to read <code>.sog</code> files.</li>
+              </ol>
+              <p class="edition-en" lang="en">Adaptation credits are based on the project notes. Apple’s <a href="https://github.com/apple-aiml-research/ml-sharp/blob/main/LICENSE_MODEL">pretrained weights</a> have a separate, noncommercial research licence, not MIT.</p>
+            </details>
+          </div>
+        </article>
         <article class="card" data-id="gracia-f1" data-published="2026-11-25T01:03:28+08:00" data-cycle="2026-11-28-gracia-f1" data-verification="author-reported" data-audit="borderline" data-audited="2026-11-28">
       <figure>
         <a class="still" href="https://www.linkedin.com/posts/georgiivysotskii_gracia-ai-pipeline-made-it-into-the-f1-broadcast-activity-7531039800741658625-JIuG" target="_blank" rel="noopener" aria-label="打开 Georgii Vysotskii 关于 Gracia AI 进入 F1 转播的 LinkedIn 原帖">
