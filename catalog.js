@@ -39,9 +39,13 @@
     const stamp=Date.parse(iso.length===10?iso+'T00:00:00+08:00':iso);
     return Number.isFinite(stamp)?stamp:-Infinity;
   }
-  const byRelease=(a,b)=> {
+  const byRelease=(a,b,oldest=false)=> {
     const x=release(a), y=release(b);
-    return x===y?0:y-x;
+    if(x===y) return 0;
+    // Unverified dates come last in both chronological directions.
+    if(!Number.isFinite(x)) return 1;
+    if(!Number.isFinite(y)) return -1;
+    return oldest ? x-y : y-x;
   };
   window.learningByRelease=byRelease;
   for (const section of sections) {

@@ -77,7 +77,7 @@
       if(!data.funding.items.some(i=>i.id===cid))continue;
       const a=el('a','',data.studio.audit.cardTitles?.[cid]||copy('打开融资卡','Funding record'));
       const to=new URL(location.pathname,location.origin);
-      to.searchParams.set('card',cid);if(language!=='zh')to.searchParams.set('lang',language);to.hash='deals';
+      to.searchParams.set('card',cid);if(language!=='zh')to.searchParams.set('lang',language);if(buy.value!=='newest')to.searchParams.set('sort',buy.value);to.hash='deals';
       a.href=to.href;
       const div=el('p','links');div.append(a);body.append(div);
     }
@@ -137,8 +137,10 @@
     const matches=x=>words.every(term=>JSON.stringify(x).toLowerCase().includes(term));
     const f=filter.value || 'all';const studio=mode==='fbrc-audit';
     const rank=q('finance-rank-note');
-    rank.hidden=buy.value!=='popular';
-    rank.textContent=copy('综合最佳按资料可核查性排序：监管披露、当事方发布或原始文件优先，再看出处完整度；不按融资金额排名。','Best overall prioritizes filings, first-party disclosures and original documents, then source coverage. Deal size does not affect rank.');
+    rank.hidden=false;
+    rank.textContent=buy.value==='popular'
+      ? copy('综合最佳按资料可核查性排序：监管披露、当事方发布或原始文件优先，再看出处完整度；不按融资金额排名。','Best overall prioritizes filings, first-party disclosures and original documents, then source coverage. Deal size does not affect rank.')
+      : copy('按公开日期'+(buy.value==='oldest'?'从早到晚':'从新到旧')+'排；未核实日期放最后。','Sorted by public date, '+(buy.value==='oldest'?'oldest':'newest')+' first. Unverified dates come last.');
     q('finance-empty').textContent=copy('没有符合条件的资料。','No matching records.');
     const context=q('finance-context');context.hidden=true;
     const related=q('finance-related');related.hidden=true;
@@ -187,7 +189,7 @@
     for(const nav of document.querySelectorAll('.nav-shell > .brand,.section-tabs > a:not([aria-current])')){
       const n=new URL(nav.href);
       if(language==='zh')n.searchParams.delete('lang');else n.searchParams.set('lang',language);
-      if(buy.value==='popular')n.searchParams.set('sort','popular');else n.searchParams.delete('sort');
+      if(buy.value==='popular'||buy.value==='oldest')n.searchParams.set('sort',buy.value);else n.searchParams.delete('sort');
       nav.href=n.href;
     }
     const b=document.querySelector('.brand > span');
