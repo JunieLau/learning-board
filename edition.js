@@ -89,6 +89,10 @@
     const info=[];
     cards.forEach((card,order)=>{
       const t=translations[card.dataset.id],meta=card.querySelector('.meta'),study=studyEvidence(card);
+      if(meta && !meta.querySelector('.when') && card.dataset.datePrecision==='unknown'){
+        const date=document.createElement('p');date.className='when';date.textContent='发布日期待核实';
+        meta.querySelector('.by, h2')?.after(date);
+      }
       if(t && meta){
         bilingual(meta.querySelector('h2'),clean(t.title));
         for(const p of [...meta.children].filter(n=>n.tagName==='P'&&!n.matches('.links,.by,.when') && !(t.badge && n.matches('.badge')))) p.classList.add('edition-zh');
@@ -135,7 +139,7 @@
     sectionData.push({panel,search,count,grid,info,note:panel.querySelector('.rank-note')});
     // Localized summaries are present before the first search interaction.
   }
-  let language='zh', sort='latest', growthHint=false;
+  let language='zh', sort='latest';
   function copy(zhText,enText){return language==='en'?enText:language==='bi'?zhText+' / '+enText:zhText;}
   const format=()=>new Intl.NumberFormat(language==='en'?'en':'zh-CN');
   function syncURL(){
@@ -148,15 +152,21 @@
     root.dataset.edition=language;root.lang=language==='en'?'en':zh;
     for(const {node,zhText,enText} of textItems) node.textContent=language==='en'?enText:zhText;
     for(const b of document.querySelectorAll('[data-language]')) b.setAttribute('aria-pressed',String(b.dataset.language===language));
+    const fundingLink=document.querySelector('[data-funding-link]');
+    if(fundingLink){
+      const dest=new URL(fundingLink.href);
+      if(language==='zh')dest.searchParams.delete('lang');else dest.searchParams.set('lang',language);
+      if(sort==='oldest'||sort==='popular')dest.searchParams.set('sort',sort);else dest.searchParams.delete('sort');
+      fundingLink.href=dest.href;
+    }
     const f=format();
     for(const {panel,search,count,grid,info,note} of sectionData) {
       search.placeholder=copy('搜作品、作者或工具','Search projects, creators or tools');
       search.setAttribute('aria-label',copy('搜索本栏案例','Search this section'));
       for(const b of panel.querySelectorAll('[data-order]')) {
         b.setAttribute('aria-pressed',String(b.dataset.order===sort));
-        const orderLabels={latest:['最新','Newest'],popular:['综合最佳','Best overall'],views:['最多观看','Most viewed'],growth:['增长最快','Fastest growth']};
+        const orderLabels={latest:['最新','Newest'],oldest:['最早','Oldest'],popular:['综合最佳','Best overall'],views:['最多观看','Most viewed']};
         b.textContent=copy(...orderLabels[b.dataset.order]);
-        if(b.dataset.order==='growth') b.title=copy('没有足够的同源可比采样，暂不排名','Not enough comparable snapshots from the same posts');
       }
       const items=panel.querySelector('[data-latest]');
       items.textContent=items.getAttribute('aria-pressed')==='true' ? copy('显示全部','Show all') : copy('本轮新增','New this round');
@@ -164,6 +174,7 @@
         const list=[...info].sort((a,b)=>{
           const latest=byRelease(a.card,b.card)||a.order-b.order;
           if(sort==='latest')return latest;
+          if(sort==='oldest')return byRelease(a.card,b.card,true)||a.order-b.order;
           if(sort==='views'){
             const av=a.m?.n.views ?? -1, bv=b.m?.n.views ?? -1;
             return bv-av || latest;
@@ -178,9 +189,10 @@
       count.textContent=isSafety ? copy(q+' 条资料',q+' resources') : copy(q+' 个项目',q+' projects');
       if(isSafety) search.placeholder=copy('搜片名、文章或作者','Search films, articles or authors');
       const known=info.filter(x=>sort==='views'?x.m && x.m.n.views!==undefined:!!x.m).length;
-      note.hidden=sort==='latest'&&!growthHint;
-      note.textContent=growthHint
-        ? copy('增长最快暂未开放：需要同一原帖在可比时间窗内的两次公开记录。','Fastest growth is unavailable until comparable public snapshots exist for the same posts.')
+      const chronological=sort==='latest'||sort==='oldest';
+      note.hidden=false;
+      note.textContent=chronological
+        ? copy('按原始发布日期'+(sort==='oldest'?'从早到晚':'从新到旧')+'排；日期未核实的资料放最后。','Sorted by original publication date, '+(sort==='oldest'?'oldest':'newest')+' first. Unverified dates come last.')
         : sort==='views'
           ? known
             ? copy('按公开观看或原帖浏览量排序。X 浏览不等于视频播放；没有数据的按日期排在后面。','Sorted by public views or post impressions. X counts are not video plays. Undocumented counts follow by date.')
@@ -188,9 +200,8 @@
           : known
             ? copy('先按公开互动量，再列仅有观看量的项目。没有热度数据的按正片或试玩、教程或制作资料、原始出处排序，不冒充热度。','Public interactions first, then views-only results. Unranked cases follow by full work/playable access, production resources and original sources.')
             : copy('这栏暂无可核实热度，按学习资料排序：先看有正片或可试玩的，再看教程、幕后及原始出处。','No verified popularity figures in this section. Full works and playable demos first, then tutorials, production notes and original sources.');
-      if(isSafety && sort==='popular'&&!known) note.textContent=copy('暂无可比较的热度数据，综合最佳暂不做热度排名。','There are no comparable popularity figures; no popularity ranking is shown.');
       for(const entry of info){
-        entry.indicator.hidden=sort==='latest';
+        entry.indicator.hidden=chronological;
         entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
         const b=entry.card.querySelector('.study-button');
         if(b){
@@ -206,13 +217,12 @@
   function stateFromURL(){
     const q=new URLSearchParams(location.search);
     language=['en','bi'].includes(q.get('lang'))?q.get('lang'):'zh';
-    sort=['popular','views'].includes(q.get('sort')) ? q.get('sort') : 'latest';
+    sort=['oldest','popular','views'].includes(q.get('sort')) ? q.get('sort') : 'latest';
   }
   stateFromURL();apply(true);
   for(const b of document.querySelectorAll('[data-language]')) b.addEventListener('click',()=>{language=b.dataset.language;syncURL();apply(false);});
   for(const b of document.querySelectorAll('[data-order]')) b.addEventListener('click',()=>{
-    if(b.dataset.order==='growth'){growthHint=!growthHint;apply(false);return;}
-    growthHint=false;sort=b.dataset.order;syncURL();apply(true);
+    sort=b.dataset.order;syncURL();apply(true);
   });
   for(const x of sectionData){
     x.search.addEventListener('input',()=>apply(false));
