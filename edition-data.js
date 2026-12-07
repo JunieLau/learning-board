@@ -22,3 +22,5 @@ Object.assign(window.learningTranslations, {"astra63-navigator":{"title":"The Wa
 Object.assign(window.learningMetrics, {"astra63-navigator":{"source":"https://x.com/FiniYang/status/2129454274044133750","date":"2026-12-06","likes":147,"comments":52},"astra63-ring":{"source":"https://x.com/VeknQAQ/status/2129398917817381027","date":"2026-12-06","likes":53,"comments":34}});
 
 Object.assign(window.learningTranslations,{"rez-sonnet-world":{"title":"A round 3D world made of eight landscapes","summary":"A 100-second creator demo moves from a circular world divided into eight sectors to ground-level rice paddies, pyramids and a red canyon. Rez reports a single prompt and acknowledges bugs.","badge":"Independent · creator-reported Sonnet routing · unverified"}});
+
+Object.assign(window.learningTranslations, {"memory-orb":{"title":"Memory Orb: Inspiration and Technical Credits","badge":"Single-image 3D · Headset interaction","summary":"Pinch and throw a memory, then watch it unfold into a 3D scene you can enter. This case separates single-photo reconstruction, the gesture that opens the scene, and the way the scene reveals itself."}});

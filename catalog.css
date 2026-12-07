@@ -95,3 +95,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
   .card .meta h2 { font-size: 19px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* Expand project credits in place without creating a separate page. */
+#memory-orb { scroll-margin-top: 125px; }
+#memory-orb .credits { margin: 9px 0; border-top: 1px solid #474050; padding-top: 8px; }
+#memory-orb .credits summary { width: fit-content; color: var(--gold); cursor: pointer; }
+#memory-orb .credits ol { padding-inline-start: 20px; }
+#memory-orb .credits li { margin: 8px 0; line-height: 1.6; overflow-wrap: anywhere; }
+#memory-orb .credits a { text-decoration: underline; text-underline-offset: 2px; }

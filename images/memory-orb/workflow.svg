@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="title">
+ <title id="title">Photo to Gaussian splats to an immersive headset scene</title>
+ <defs>
+  <radialGradient id="bg"><stop stop-color="#243238"/><stop offset="1" stop-color="#101519"/></radialGradient>
+  <radialGradient id="orb"><stop stop-color="#fff1bb"/><stop offset=".4" stop-color="#faad5d"/><stop offset="1" stop-color="#e97e52" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".17"/></pattern>
+ </defs>
+ <rect width="960" height="540" fill="url(#bg)"/><rect width="960" height="540" fill="url(#dots)"/>
+ <g font-family="system-ui,sans-serif" fill="#f5e3cb">
+  <text x="72" y="92" letter-spacing="7" font-size="23">SPATIAL STUDIES</text>
+  <text x="70" y="159" font-size="53" font-weight="700">MEMORY ORB</text>
+  <g font-size="21" letter-spacing="2" text-anchor="middle">
+   <text x="175" y="443">01 · PHOTO</text><text x="480" y="443">02 · 3D SPLATS</text><text x="785" y="443">03 · IMMERSION</text>
+  </g>
+ </g>
+ <g fill="none" stroke="#b3c1bb" stroke-width="2">
+  <rect x="98" y="231" width="154" height="122" rx="10"/><path d="m100 335 43-54 26 29 27-40 54 65"/><circle cx="131" cy="263" r="8"/>
+  <path d="M291 292h70m-14-10 14 10-14 10m248-10h70m-14-10 14 10-14 10" opacity=".7"/>
+  <path d="M707 349l18-99 61-29 64 31 16 97-80 18-79-18zm79 18V221m-61 29 61 33 64-31m-111 63 47-32 51 30" />
+ </g>
+ <circle cx="480" cy="291" r="109" fill="url(#orb)"/>
+ <g fill="#ffe5aa"><circle cx="416" cy="280" r="3"/><circle cx="458" cy="247" r="5"/><circle cx="504" cy="235" r="2"/><circle cx="539" cy="261" r="4"/><circle cx="548" cy="303" r="3"/><circle cx="521" cy="339" r="4"/><circle cx="457" cy="350" r="2"/><circle cx="420" cy="333" r="4"/><circle cx="478" cy="300" r="5"/><circle cx="506" cy="276" r="3"/><circle cx="438" cy="309" r="2"/></g>
+</svg>

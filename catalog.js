@@ -153,6 +153,16 @@
   window.addEventListener('popstate',() => reveal(fromURL(),true));
   document.documentElement.classList.add('js');
   reveal(fromURL(),byId.has(hashId()));
+  if (hashId() === 'memory-orb' && fromURL() === 'gsplat') {
+    const feature = document.getElementById('memory-orb');
+    // Run after the edition script has applied the initial sort.
+    window.addEventListener('load', () => {
+      if (hashId() !== 'memory-orb') return;
+      feature?.querySelector('details.credits')?.setAttribute('open', '');
+      feature?.scrollIntoView({block:'start'});
+    }, {once:true});
+  }
+
 
   const status = document.querySelector('#backup-status');
   document.querySelector('#export-study').addEventListener('click', () => {
