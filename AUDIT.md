@@ -1,3 +1,32 @@
+# 本轮 · 2026-12-09（`2026-12-09-round`）
+
+官方型号核对：2026-12-09（亚洲/上海）。Anthropic 模型总览仍列 Claude Fable 5.2（`claude-fable-5-2`）、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next。OpenAI 模型索引列 gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna、gpt-6-cyber、gpt-6-astra 等，没有 GPT-6.3 Astra。
+
+检索范围：上次成功 2026-12-06 晚间之后，并回看 7 天、重点近 3 天。X 全量检索 + 已知创作者跟进 + 仓库核对 + 阅读 AI NEWS REPORTER 已发布材料（最新到 2026-12-07 上午，未向该代理或其他人发消息）。互动数据均为 X API v2 公开指标（public_metrics + media.public_metrics），读取于 2026-12-09 22:58（亚洲/上海）。
+
+新收 5 张，全部在 Claude 板：Claude 77→82。其中 2 张标「型号存疑」（Magepunk City Walk、Music Box City）。OpenAI 板本轮没有同时通过来源、传播口碑与学习价值核验的新独立 GPT-6.2 Astra 作品。Gemini 12、高斯泼溅 14、PICO 14、Seedance 9、AI 安全 7 不变。
+
+- [Meng To｜27 分钟教程：用 three.js 和 Opus 5.5 做一个 3D Mac 应用](https://x.com/MengTo/status/2130548559766593564) · Meng To · @MengTo · 2026-12-09T14:22:14+08:00 · claude · 教程。Claude Opus 5.5（作者原帖）。数据：曝光 26826、赞 550、转 46、引用 5、回复 34、收藏 889、视频播放 9243。作者简介为 DesignCode 创始人，资源里的 Mobbin 链接指向作者自家渠道。没有看完 27 分钟教程。
+- [Magepunk City Walk｜一句提示词，用代码在 Blender 里走出一条蒸汽魔法城](https://x.com/tuskedfriend/status/2130236664102502465) · Tusked · @tuskedfriend · 2026-12-08T17:42:53+08:00 · claude · 型号存疑。作者称 “Claude Opus 5.6/Next”；仓库 HOW_IT_WAS_MADE 只写 Claude。数据：曝光 155961、赞 1643、转 81、引用 38、回复 85、收藏 828、视频播放 67144。回复里有人质疑 5.6 访问权限。仓库 GitHub 账号 awesomeguy2323 与板上 Keep Warm 卡片所记作者 @chetaslua 的关系未独立证实。
+- [LOCKDOWN｜作者当导演，两个 Claude 型号分工做一款浏览器 FPS](https://x.com/leozzz515/status/2129836457984737406) · Leo · @leozzz515 · 2026-12-07T15:12:36+08:00 · claude。Claude Opus 5.5 + Fable 5.2（作者原帖），Blender + Python、Meshy AI、Unity URP，手臂动画来自 Asset Store。混合流程。数据：曝光 39408、赞 421、转 34、引用 7、回复 32、收藏 297、视频播放 17635。作者说明地图布局借鉴经典 FPS 地图，非商业实验。游戏托管在 meshy.land。暂未找到公开源码。
+- [Music Box City｜建在音乐盒滚筒上的城市，每座塔拨一根钢齿](https://x.com/RezAIT00/status/2129648692613234759) · Rez · @RezAIT00 · 2026-12-07T02:46:29+08:00 · claude · 型号存疑。作者称 “the same routed Sonnet 5.5 (Sonnet 5.6 next)”；generation.json 的 model_reported 为 claude-sonnet-5-5；提示词提交 Co-Authored-By: Claude Opus 5.5。数据：曝光 173385、赞 1989、转 119、引用 40、回复 111、收藏 883、视频播放 80612。有 “slop” 和 “How can we assume this is son5.6?” 的批评。与已有 rez-sonnet-world 是同一作者的另一件作品。
+- [Hollowcore｜九十年代动漫科幻风的俯视弹幕地牢，九层程序生成](https://x.com/kevin_t_ngo/status/2129620714445844975) · Kevin Ngo · @kevin_t_ngo · 2026-12-07T00:55:19+08:00 · claude。作者原帖写 “fal and Fable 5.2”；初始提交及多次后续提交署名 Claude Opus 5.5，12-07 的关卡重做和配音提交署名 Claude Fable 5.2。数据：曝光 95193、赞 1099、转 90、引用 17、回复 71、收藏 782、视频播放 45182。作者在 fal 任职。
+
+未收与候选：
+
+- @chetanankola · Dune Oasis 3D kit 游戏（GPT-6.2 Astra）：34716 曝光 / 951 赞 / 617 收藏。作品基于付费套件，有回复指出网站约 0.2 FPS，推广性质明显，继续候选。
+- Murmuration of Stone：传播最大的帖是转述账号 @notjazii（101454 曝光 / 911 赞），其回复把提示词和源码归于 @tuskedfriend。原作者首发未确认，不作新项目收录。
+- @kevin_t_ngo · 森林打斗：13020 曝光 / 250 赞，传播偏低，候选。
+- synthwavedd Horizon Drive、ofilipeflores Rio、scottstts Exponential、rubzem Getting There：延续上轮候选。
+- 近期多条自称 GPT-6.3 Astra 的作品：官方模型索引没有 GPT-6.3 Astra，且传播低，不收。
+
+说明：
+
+- 页面结构仍为响应式目录：桌面每行 4 张、上下滚动；各板按真实发布日期新到旧。Claude 板「本轮新增」指向 `2026-12-09-round`；OpenAI 板本轮无新增，周期也改为 `2026-12-09-round`，没有匹配卡片时按钮不显示。
+- 资源版本：catalog.css、catalog.js、edition-data.js、edition.js、editorial.js 与 revision.json 改为 `2026-12-09-round`。
+- 预览：五张都用原帖视频官方封面，已下载到本地并看过画面。Hollowcore 封面为方形。
+- 旧卡不删除，没有补旧卡链接。
+
 # 本轮 · 2026-12-06（`2026-12-06-round`）
 
 官方型号核对：2026-12-06 22:56–23:00（亚洲/上海）。Anthropic 模型总览仍列 Claude Fable 5.2（`claude-fable-5-2`）、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next；OpenAI 模型页旗舰仍为 GPT-6.2 Astra（`gpt-6.2-astra`，推理强度 low…max；“max / XHigh / Ultra” 是推理强度，不是型号），另列 GPT-6.2 Sol、GPT-6 Luna、GPT-6.1 Terra、GPT-6 Cyber。本轮未在官方表中确认 GPT-6.3 Astra。

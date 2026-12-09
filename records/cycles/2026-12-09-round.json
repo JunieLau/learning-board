@@ -1,0 +1,144 @@
+{
+  "cycle": "2026-12-09-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-09T22:58:00+08:00",
+  "request": "Routine: 每72小时更新 Learning Board（2026-12-09 22:48 触发）",
+  "search_window": "上次成功 2026-12-06 晚间之后，并回看 7 天、重点近 3 天。X 全量检索 + 已知创作者跟进 + 仓库核对 + 只读 AI NEWS REPORTER 已发布材料（最新到 2026-12-07 上午，未见 12-08/09 期；未发消息）",
+  "official_model_check": {
+    "checked_at": "2026-12-09 Asia/Shanghai",
+    "sources": [
+      "https://docs.anthropic.com/en/docs/about-claude/models/overview.md",
+      "https://developers.openai.com/api/docs/models/all.md",
+      "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    ],
+    "claude_current": [
+      "Claude Fable 5.2 (claude-fable-5-2)",
+      "Claude Opus 5.5",
+      "Claude Sonnet 5.5",
+      "Claude Haiku 5.5",
+      "Claude Mythos 5.2 (limited)"
+    ],
+    "opus_56": "not on official model table",
+    "sonnet_56": "not on official model table",
+    "openai_flagship": "GPT-6.2 Astra (gpt-6.2-astra)",
+    "gpt_63_astra": "not on official model index"
+  },
+  "added": [
+    {
+      "id": "mengto-3d-mac",
+      "board": "claude",
+      "title": "Meng To 27 分钟教程：three.js 3D Mac 应用",
+      "author": "Meng To @MengTo",
+      "published": "2026-12-09T14:22:14+08:00",
+      "source": "https://x.com/MengTo/status/2130548559766593564",
+      "model": "Claude Opus 5.5（作者原帖）",
+      "type": "教程",
+      "metrics": {
+        "impressions": 26826,
+        "likes": 550,
+        "reposts": 46,
+        "quotes": 5,
+        "replies": 34,
+        "bookmarks": 889,
+        "video_views": 9243
+      }
+    },
+    {
+      "id": "magepunk-city-walk",
+      "board": "claude",
+      "title": "Magepunk City Walk",
+      "author": "Tusked @tuskedfriend",
+      "published": "2026-12-08T17:42:53+08:00",
+      "source": "https://x.com/tuskedfriend/status/2130236664102502465",
+      "repo": "https://github.com/awesomeguy2323/magepunk-city-walk",
+      "model": "型号存疑：作者称 Claude Opus 5.6/Next；仓库只写 Claude",
+      "metrics": {
+        "impressions": 155961,
+        "likes": 1643,
+        "reposts": 81,
+        "quotes": 38,
+        "replies": 85,
+        "bookmarks": 828,
+        "video_views": 67144
+      }
+    },
+    {
+      "id": "lockdown-fps",
+      "board": "claude",
+      "title": "LOCKDOWN FPS",
+      "author": "Leo @leozzz515",
+      "published": "2026-12-07T15:12:36+08:00",
+      "source": "https://x.com/leozzz515/status/2129836457984737406",
+      "play": "https://meshy.land/s/uY4dg5",
+      "model": "Claude Opus 5.5 + Fable 5.2（作者原帖）",
+      "metrics": {
+        "impressions": 39408,
+        "likes": 421,
+        "reposts": 34,
+        "quotes": 7,
+        "replies": 32,
+        "bookmarks": 297,
+        "video_views": 17635
+      }
+    },
+    {
+      "id": "music-box-city",
+      "board": "claude",
+      "title": "Music Box City",
+      "author": "Rez @RezAIT00",
+      "published": "2026-12-07T02:46:29+08:00",
+      "source": "https://x.com/RezAIT00/status/2129648692613234759",
+      "repo": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/music-box-city",
+      "model": "型号存疑：作者称 routed Sonnet 5.5 (Sonnet 5.6 next)；generation.json model_reported claude-sonnet-5-5；提交 Co-Authored-By Claude Opus 5.5",
+      "metrics": {
+        "impressions": 173385,
+        "likes": 1989,
+        "reposts": 119,
+        "quotes": 40,
+        "replies": 111,
+        "bookmarks": 883,
+        "video_views": 80612
+      }
+    },
+    {
+      "id": "hollowcore",
+      "board": "claude",
+      "title": "Hollowcore",
+      "author": "Kevin Ngo @kevin_t_ngo",
+      "published": "2026-12-07T00:55:19+08:00",
+      "source": "https://x.com/kevin_t_ngo/status/2129620714445844975",
+      "play": "https://kevintngo.github.io/hollowcore/",
+      "model": "作者称 fal 与 Fable 5.2；提交混有 Opus 5.5 与 Fable 5.2",
+      "metrics": {
+        "impressions": 95193,
+        "likes": 1099,
+        "reposts": 90,
+        "quotes": 17,
+        "replies": 71,
+        "bookmarks": 782,
+        "video_views": 45182
+      }
+    }
+  ],
+  "metrics_source": "X API v2 public_metrics + media.public_metrics，读取于 2026-12-09 22:58（亚洲/上海）",
+  "board_counts_after": {
+    "claude": 82,
+    "openai": 30,
+    "gemini": 12,
+    "gsplat": 14,
+    "pico": 14,
+    "seedance": 9,
+    "ai-safety": 7
+  },
+  "pending": [
+    "@chetanankola Dune Oasis 3D kit 游戏（GPT-6.2 Astra）：34716 曝光 / 951 赞 / 617 收藏，但基于付费 $19.99 套件，有人指出约 0.2 FPS，推广性质，继续候选",
+    "Murmuration of Stone：高传播帖来自转述账号 @notjazii（101454 曝光 / 911 赞），回复把提示词和源码归于 @tuskedfriend，原作者首发未确认",
+    "@kevin_t_ngo 森林打斗：13020 曝光 / 250 赞，先用视频模型出片再让 Fable 5.2 用代码重做，传播偏低",
+    "synthwavedd Horizon Drive、ofilipeflores Rio、scottstts Exponential、rubzem Getting There：延续上轮候选"
+  ],
+  "openai_new": 0,
+  "target": {
+    "goal": 5,
+    "admitted": 5
+  }
+}
