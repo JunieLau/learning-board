@@ -737,6 +737,8 @@ Object.assign(window.learningPrompts,{"rez-sonnet-world":{"kind":"reviewed","url
 
 Object.assign(window.learningPrompts,{"astra63-qingming":{"kind":"original","note":["作者复盘包含初始输入与部分后续提示，非完整会话。","The creator shares the initial input and some follow-up prompts, not the complete session."],"items":[{"name":"数字生命卡兹克 · 制作复盘 / Creator’s prompt and making-of","url":"https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&chksm=f13ef11ee58fff69457d8d2ac264fbdda452104edf7cb1b0ede0b807ac81581e6d248e824158&idx=1&mid=2647689410&sn=59dd19bdb85f520410b996269d6f8504"}]}});
 
+Object.assign(window.learningPrompts,{"astra63-nayu-mv":{"kind":"original","note":["原文为日语，提示词全文在作者原帖。","The full Japanese prompt is in the creator’s original post."],"items":[{"name":"なゆ · 生成歌曲与 MV / Song and music video","url":"https://x.com/nayuengin/status/2131495293971832968"}]}});
+
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];

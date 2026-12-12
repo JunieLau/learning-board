@@ -1,0 +1,77 @@
+{
+  "date_checked": "2026-12-12",
+  "section": "openai",
+  "cases": [
+    {
+      "id": "astra63-ben-previz",
+      "source": "https://x.com/davis7/status/2131482130106773628",
+      "date_published": "2026-12-12T04:11:55+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M.jpg",
+      "metrics": {
+        "views": 886953,
+        "likes": 4413,
+        "comments": 208,
+        "shares": 298
+      },
+      "metrics_origin": "Public X counters via FxTwitter; views = post impressions",
+      "attribution": "creator"
+    },
+    {
+      "id": "astra63-assembly-motion",
+      "source": "https://x.com/0x00B1/status/2131492760255369600",
+      "date_published": "2026-12-12T04:54:09+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg",
+      "metrics": {
+        "views": 165310,
+        "likes": 4324,
+        "comments": 139,
+        "shares": 213
+      },
+      "metrics_origin": "Public X counters via FxTwitter; views = post impressions",
+      "attribution": "creator"
+    },
+    {
+      "id": "astra63-nayu-mv",
+      "source": "https://x.com/nayuengin/status/2131495293971832968",
+      "date_published": "2026-12-12T05:04:14+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131495228163162112/img/hCihff3y3LXsPsYk.jpg",
+      "metrics": {
+        "views": 70935,
+        "likes": 676,
+        "comments": 40,
+        "shares": 89
+      },
+      "metrics_origin": "Public X counters via FxTwitter; views = post impressions",
+      "attribution": "creator",
+      "prompt_source": "https://x.com/nayuengin/status/2131495293971832968"
+    },
+    {
+      "id": "astra63-night-castle",
+      "source": "https://x.com/nemumusitocha/status/2131504258235445485",
+      "date_published": "2026-12-12T05:39:51+08:00",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131503839434149888/img/gWtdOVHh7WC15-x_.jpg",
+      "metrics": {
+        "views": 52421,
+        "likes": 585,
+        "comments": 24,
+        "shares": 78
+      },
+      "metrics_origin": "Public X counters via FxTwitter; views = post impressions",
+      "attribution": "creator"
+    },
+    {
+      "id": "astra63-official-launch-film",
+      "source": "https://x.com/OpenAI/status/2131466959531442389",
+      "date_published": "2026-12-12T03:11:38+08:00",
+      "cover_source": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "metrics": {
+        "views": 10946433,
+        "likes": 71078,
+        "comments": 2742,
+        "shares": 7010
+      },
+      "metrics_origin": "Public X counters via FxTwitter; views = post impressions",
+      "attribution": "official"
+    }
+  ]
+}
