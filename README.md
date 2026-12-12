@@ -4,6 +4,12 @@
 
 2026-12-12（`2026-12-12-astra63`）：OpenAI 栏新增十个 GPT-6.3 Astra 案例（9 条 X 与 1 条 B 站），附原帖、封面、公开热度快照和导演学习点。模型正式发布后的作者自述与发布前的未核归因分开标注。详见 `records/cycles/2026-12-12-astra63.json`。
 
+### OpenAI 创作用途：更新检查表
+
+每次补案例先扫这七类，而不是只看热门三维场景：视频剪辑（优先同素材对照或实际成片）、游戏交互（优先试玩或实机）、三维建模（交代生成和资产来源）、三维动画（给动作、镜头或节奏学习点）、交互动画（注明输入及看得见的结果）、音视频理解、情绪识别交互（必须有具体输入和可观察回应；不将表情、语气等同真实情绪）。正片、操作录像和实测可玩链接分清；热点有平台数据再填，不以点赞门槛排除方法独特的补充案例。每张卡可以有多个词，使用 `data-track`：`edit game model animation interactive av emotion`。不调用模型让它声称看过没验证的内容，不用普通动效占用情绪交互类。
+
+2026-12-12 补充：新增 5 个实测案例以及可组合排序、搜索和本轮按钮的用途筛选。本轮未找到可验证的情绪交互案例；空类保留，方便下轮定向核对。资料：`records/cycles/2026-12-12-astra-uses.json`。
+
 ## 旧版画布维护记录
 
 2026-12-03（`2026-12-03-round`）：例行 72 小时更新。Claude 板新收 7 张——Emberwick（@xikhar，可玩像素银河城）、Blade Runner 雨夜街景（@echtzeittokyo，UE 5.8）、作画预算动画（@nakazakifam）、Serpent's Sun（@Izkimar）、Platform 0（@yoshi_visuals）、The Golden Line（@prasenx，型号存疑）、石砌泳池小世界（@SolutionB2u，型号存疑）；OpenAI 板新收 Felix Studio（@gofelixpy，GPT-6.2 Astra）。之后 Claude 71（16 张型号存疑）、OpenAI 22、高斯泼溅 13、PICO 14、Seedance 8。详见 `AUDIT.md` 与 `records/cycles/2026-12-03-round.json`。

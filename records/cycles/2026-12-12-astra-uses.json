@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "section": "openai",
+  "scope": [
+    "edit",
+    "game",
+    "model",
+    "animation",
+    "interactive",
+    "av",
+    "emotion"
+  ],
+  "gap": "No verified emotion-responsive example; generic tone analysis and video processing do not qualify.",
+  "cases": [
+    {
+      "id": "astra63-islet",
+      "source": "https://x.com/op7418/status/2131590027503436112",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131589842006069249/img/xM56XcOwRUxSO_u-.jpg",
+      "tracks": [
+        "model",
+        "interactive"
+      ],
+      "published": "2026-12-12T11:20:40+08:00",
+      "evidence": "Public X post snapshot via FxTwitter; post views, not video plays",
+      "metrics": {
+        "views": 26190,
+        "likes": 340,
+        "comments": 58,
+        "shares": 21
+      },
+      "reference": "https://guizang-isle.op7418.chatgpt.site/"
+    },
+    {
+      "id": "astra63-floating-palace",
+      "source": "https://x.com/lepadphone/status/2131520908150067623",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131520802348818432/img/aY25_prZpmwQNimD.jpg",
+      "tracks": [
+        "model",
+        "interactive",
+        "animation"
+      ],
+      "published": "2026-12-12T06:46:00+08:00",
+      "evidence": "Public X post snapshot via FxTwitter; post views, not video plays",
+      "metrics": {
+        "views": 583,
+        "likes": 9,
+        "comments": 2,
+        "shares": 1
+      }
+    },
+    {
+      "id": "astra63-cat-glass",
+      "source": "https://x.com/gabrielchua/status/2131479019971555620",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg",
+      "tracks": [
+        "animation"
+      ],
+      "published": "2026-12-12T03:59:33+08:00",
+      "evidence": "Public X post snapshot via FxTwitter; post views, not video plays",
+      "metrics": {
+        "views": 96157,
+        "likes": 1227,
+        "comments": 59,
+        "shares": 47
+      }
+    },
+    {
+      "id": "astra63-music-transcription",
+      "source": "https://x.com/aug5thmusic/status/2131479218890694760",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131478835086622720/img/qxCYzk__-Aedjc3s.jpg",
+      "tracks": [
+        "av"
+      ],
+      "published": "2026-12-12T04:00:21+08:00",
+      "evidence": "Public X post snapshot via FxTwitter; post views, not video plays",
+      "metrics": {
+        "views": 20066,
+        "likes": 426,
+        "comments": 25,
+        "shares": 37
+      }
+    },
+    {
+      "id": "astra63-native-av",
+      "source": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "cover_source": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+      "tracks": [
+        "av"
+      ],
+      "published": "2026-12-11",
+      "evidence": "OpenAI YouTube demo and YouTube snapshot; evidence in launch announcement",
+      "metrics": {
+        "views": 4443,
+        "likes": 365
+      },
+      "reference": "https://openai.com/index/introducing-gpt-6-3-astra/#visual-and-audio-intelligence"
+    }
+  ]
+}
