@@ -735,6 +735,8 @@ Object.assign(window.learningPrompts, {"astra63-jelly":{"kind":"reviewed","url":
 Object.assign(window.learningPrompts, {"astra63-navigator":{"kind":"reviewed","url":"https://x.com/FiniYang/status/2129454274044133750"},"astra63-ring":{"kind":"original","items":[{"name":"作者回复 ·《星环的诞生》完整输入","url":"https://x.com/VeknQAQ/status/2129399301856260467","quote":"我们一直跟着它表面的一块冰，直到镜头拉远，才发现这颗卫星已经变成了环绕行星的一整圈光。"}]}});
 Object.assign(window.learningPrompts,{"rez-sonnet-world":{"kind":"reviewed","url":"https://x.com/RezAIT00/status/2129582921811918914"}});
 
+Object.assign(window.learningPrompts,{"astra63-qingming":{"kind":"original","note":["作者复盘包含初始输入与部分后续提示，非完整会话。","The creator shares the initial input and some follow-up prompts, not the complete session."],"items":[{"name":"数字生命卡兹克 · 制作复盘 / Creator’s prompt and making-of","url":"https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&chksm=f13ef11ee58fff69457d8d2ac264fbdda452104edf7cb1b0ede0b807ac81581e6d248e824158&idx=1&mid=2647689410&sn=59dd19bdb85f520410b996269d6f8504"}]}});
+
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];

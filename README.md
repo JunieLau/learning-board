@@ -2,6 +2,8 @@
 
 自 2026-12-03 起，公开入口改为正常滚动的目录网页，保留 `#claude`、`#openai`、`#gsplat`、`#pico`、`#seedance` 以及旧式 `?board=` 链接。`index.html` 放各栏原始卡片，`catalog.css` 和 `catalog.js` 管理响应式网格、导航、排序及本机学习状态。不要重排卡片来源或替换封面；新增卡请保留 `data-id`、公开日期和原始出处。更新批次按钮由 `catalog.js` 中对应栏目的 cycle 和卡片的 `data-cycle` 关联，改版后按需同步更新。`board.js`、`styles.css` 和以下说明是旧版画布存档，不再由新页面加载。旧浏览器的已学与笔记会迁移，不迁移画布摆放。
 
+2026-12-12（`2026-12-12-astra63`）：OpenAI 栏新增十个 GPT-6.3 Astra 案例（9 条 X 与 1 条 B 站），附原帖、封面、公开热度快照和导演学习点。模型正式发布后的作者自述与发布前的未核归因分开标注。详见 `records/cycles/2026-12-12-astra63.json`。
+
 ## 旧版画布维护记录
 
 2026-12-03（`2026-12-03-round`）：例行 72 小时更新。Claude 板新收 7 张——Emberwick（@xikhar，可玩像素银河城）、Blade Runner 雨夜街景（@echtzeittokyo，UE 5.8）、作画预算动画（@nakazakifam）、Serpent's Sun（@Izkimar）、Platform 0（@yoshi_visuals）、The Golden Line（@prasenx，型号存疑）、石砌泳池小世界（@SolutionB2u，型号存疑）；OpenAI 板新收 Felix Studio（@gofelixpy，GPT-6.2 Astra）。之后 Claude 71（16 张型号存疑）、OpenAI 22、高斯泼溅 13、PICO 14、Seedance 8。详见 `AUDIT.md` 与 `records/cycles/2026-12-03-round.json`。
