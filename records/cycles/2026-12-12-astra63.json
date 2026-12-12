@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-12",
+  "edition": "openai",
+  "official_model_release": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "discovery_source": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+  "cases": [
+    {
+      "id": "astra63-dark-rpg",
+      "original": "https://x.com/TokenGremlin/status/2131539183445446770",
+      "published": "2026-12-12T07:58:38+08:00",
+      "author": "Token Gremlin",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 185123,
+        "likes": 2587,
+        "comments": 126,
+        "shares": 131
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-qingming",
+      "original": "https://x.com/Khazix0918/status/2131535183144996911",
+      "published": "2026-12-12T07:42:44+08:00",
+      "author": "数字生命卡兹克 · Khazix",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 286488,
+        "likes": 2204,
+        "comments": 294,
+        "shares": 142
+      },
+      "model_status": "creator",
+      "prompt_source": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&chksm=f13ef11ee58fff69457d8d2ac264fbdda452104edf7cb1b0ede0b807ac81581e6d248e824158&idx=1&mid=2647689410&sn=59dd19bdb85f520410b996269d6f8504"
+    },
+    {
+      "id": "astra63-driver",
+      "original": "https://x.com/kimmonismus/status/2131522912675156443",
+      "published": "2026-12-12T06:53:58+08:00",
+      "author": "Chubby",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131521688105791488/img/d6II_enIrrAVhevs.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 96590,
+        "likes": 1551,
+        "comments": 75,
+        "shares": 55
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-ocean",
+      "original": "https://x.com/pter/status/2131511624758669562",
+      "published": "2026-12-12T06:09:07+08:00",
+      "author": "pter",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131508721465663488/img/hm9Z33VnQKuHIhrU.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 53132,
+        "likes": 1195,
+        "comments": 88,
+        "shares": 95
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-xiaoyao",
+      "original": "https://x.com/lanshu/status/2131498828822085869",
+      "published": "2026-12-12T05:18:16+08:00",
+      "author": "蓝书 · lanshu",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131497478210084864/img/bh4PEpSVqQeDKq3o.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 60872,
+        "likes": 481,
+        "comments": 74,
+        "shares": 30
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-motion",
+      "original": "https://x.com/motion_so/status/2131491238235025830",
+      "published": "2026-12-12T04:48:07+08:00",
+      "author": "Motion",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131491206672842752/img/YMDZxofVKY9ipvUr.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 89257,
+        "likes": 912,
+        "comments": 47,
+        "shares": 34
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-aftershock",
+      "original": "https://x.com/mattshumer_/status/2131474253505573013",
+      "published": "2026-12-12T03:40:37+08:00",
+      "author": "Matt Shumer",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 1510923,
+        "likes": 9593,
+        "comments": 488,
+        "shares": 638
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-slopwater",
+      "original": "https://x.com/theo/status/2131472985521607127",
+      "published": "2026-12-12T03:35:35+08:00",
+      "author": "Theo Browne",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 424109,
+        "likes": 6235,
+        "comments": 226,
+        "shares": 165
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-crystal",
+      "original": "https://x.com/Dimillian/status/2131468152685121921",
+      "published": "2026-12-12T03:16:23+08:00",
+      "author": "Thomas Ricouard",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg",
+      "metrics_source": "Public X post snapshot via FxTwitter; views are post impressions",
+      "metrics": {
+        "views": 475180,
+        "likes": 5163,
+        "comments": 179,
+        "shares": 353
+      },
+      "model_status": "creator"
+    },
+    {
+      "id": "astra63-bili-pencil",
+      "original": "https://www.bilibili.com/video/BV1QdC3z1EN6/",
+      "published": "2026-12-07T03:32:07+08:00",
+      "author": "4_c_er",
+      "cover_source": "https://i2.hdslb.com/bfs/archive/8a3cd6cfe3e020664ab03baf1acee52e2fab29c8.jpg",
+      "metrics_source": "Bilibili public video metadata",
+      "metrics": {
+        "views": 55793,
+        "likes": 906,
+        "comments": 211,
+        "shares": 325
+      },
+      "model_status": "uncertain"
+    }
+  ]
+}
