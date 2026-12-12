@@ -1,0 +1,192 @@
+{
+  "cycle": "2026-12-12-round",
+  "timezone": "Asia/Shanghai",
+  "routine": "每72小时更新 Learning Board（2026-12-12 22:56 触发）",
+  "base": {
+    "branch_from": "origin/main",
+    "sha": "8c7ade9",
+    "note": "当天其他工作合并的 #42、#43、#44 已在板上，保留不动，不计为本轮例行新增"
+  },
+  "previous_routine": {
+    "cycle": "2026-12-09-round",
+    "pr": 41,
+    "at": "2026-12-09T23:10:00+08:00"
+  },
+  "search_window": "自 2026-12-09 23:10 起，回看 7 天，重点近 3 天；本轮新增全部发布于 2026-12-11 至 12-12",
+  "official_model_check": {
+    "checked_at": "2026-12-12 约 23:00 亚洲/上海",
+    "anthropic": "模型总览列 Claude Fable 5.2（claude-fable-5-2）、Opus 5.5、Sonnet 5.5、Haiku 5.5、限量 Mythos 5.2；没有 Opus 5.6 / Sonnet 5.6",
+    "openai": "模型索引已把 GPT-6.3 Astra 列为旗舰；模型页确认 API id gpt-6.3-astra；官方公告 introducing-gpt-6-3-astra 可访问。另列 GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna",
+    "note": "推理强度 max 是参数，不是型号"
+  },
+  "today_other_additions": {
+    "pr42": {
+      "cycle": "2026-12-12-astra63",
+      "board": "openai",
+      "count": 10
+    },
+    "pr43": {
+      "cycle": "2026-12-12-astra-uses",
+      "board": "openai",
+      "count": 5
+    },
+    "pr44": {
+      "cycle": "2026-12-12-astra-reach",
+      "board": "openai",
+      "count": 5
+    }
+  },
+  "board_counts_before_round": {
+    "claude": 82,
+    "openai": 50,
+    "gemini": 12,
+    "gsplat": 14,
+    "pico": 14,
+    "seedance": 9,
+    "ai-safety": 7
+  },
+  "board_counts_after_round": {
+    "claude": 84,
+    "openai": 54,
+    "gemini": 12,
+    "gsplat": 14,
+    "pico": 14,
+    "seedance": 9,
+    "ai-safety": 7
+  },
+  "metrics_source": "X API v2 public_metrics 与 media.public_metrics，核验于 2026-12-12 23:10 亚洲/上海",
+  "added": [
+    {
+      "id": "bodycam-fumikiri",
+      "board": "claude",
+      "title": "踏切ボディカメラ",
+      "author": "MizuGame @mizugame_22",
+      "published": "2026-12-11T20:30:00+08:00",
+      "source": "https://x.com/mizugame_22/status/2131365884534886462",
+      "source_code": "https://fumikiri-bodycam.pages.dev/",
+      "model": "Claude Fable 5.2（代码）+ Claude Opus 5.5（脚本与复核），作者自述",
+      "metrics": {
+        "impressions": 23215,
+        "likes": 459,
+        "reposts": 49,
+        "quotes": 6,
+        "replies": 7,
+        "bookmarks": 374,
+        "video_views": 10210
+      }
+    },
+    {
+      "id": "stefan-metahuman-photo",
+      "board": "claude",
+      "title": "一张照片到绑定 MetaHuman",
+      "author": "Stefan 3D AI @Stefan_3D_AI",
+      "published": "2026-12-11T16:15:27+08:00",
+      "source": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
+      "model": "Claude Fable 5.2 Max + Nano Banana 3 + Meshy 7.5 + Blender MCP + UE 5.8.4，作者自述",
+      "metrics": {
+        "impressions": 41136,
+        "likes": 945,
+        "reposts": 78,
+        "quotes": 11,
+        "replies": 64,
+        "bookmarks": 1109,
+        "video_views": 17766
+      }
+    },
+    {
+      "id": "astra63-xikhar-unreal-preview",
+      "board": "openai",
+      "title": "Something ends. Something begins.（Unreal 城市场景早期预览）",
+      "author": "Shikhar @xikhar",
+      "published": "2026-12-12T19:18:05+08:00",
+      "source": "https://x.com/xikhar/status/2131710174582960467",
+      "model": "GPT 6.3 Astra，作者自述；Unreal × fal × Blender，角色 Tripo",
+      "source_nature": "独立创作者（在 fal 工作）",
+      "metrics": {
+        "impressions": 1055015,
+        "likes": 12910,
+        "reposts": 674,
+        "quotes": 335,
+        "replies": 538,
+        "bookmarks": 4939,
+        "video_views": 428784
+      }
+    },
+    {
+      "id": "astra63-blacktide-pirates",
+      "board": "openai",
+      "title": "Blacktide 海盗船海战",
+      "author": "あかくま屋 @akakuma0219",
+      "published": "2026-12-12T09:29:03+08:00",
+      "source": "https://x.com/akakuma0219/status/2131561938668945746",
+      "play": "https://blacktide.ododo1981.chatgpt.site",
+      "model": "GPT 6.3 Astra，作者自述；Three.js",
+      "source_nature": "独立创作者",
+      "metrics": {
+        "impressions": 678170,
+        "likes": 2257,
+        "reposts": 258,
+        "quotes": 57,
+        "replies": 45,
+        "bookmarks": 1341,
+        "video_views": 231174
+      }
+    },
+    {
+      "id": "astra63-skirano-film-camera",
+      "board": "openai",
+      "title": "模拟胶片相机街景",
+      "author": "Pietro Schirano @skirano",
+      "published": "2026-12-12T07:14:13+08:00",
+      "source": "https://x.com/skirano/status/2131528006225084892",
+      "model": "Astra 6.3，作者自述；Blender 无界面模式",
+      "source_nature": "独立创作者",
+      "metrics": {
+        "impressions": 37564,
+        "likes": 750,
+        "reposts": 34,
+        "quotes": 9,
+        "replies": 50,
+        "bookmarks": 410,
+        "video_views": 14834
+      }
+    },
+    {
+      "id": "astra63-twelve-steps-sea",
+      "board": "openai",
+      "title": "Twelve Steps from the Sea",
+      "author": "Peter Gostev @petergostev",
+      "published": "2026-12-12T07:08:26+08:00",
+      "source": "https://x.com/petergostev/status/2131526550495588660",
+      "repo": "https://github.com/petergpt/cpp-3d-styles/tree/main/films/twelve-steps-from-the-sea",
+      "model": "GPT-6.3-Astra，作者自述；C++ 代码渲染",
+      "source_nature": "独立创作者（AI Capability @arena，非 OpenAI 员工）",
+      "metrics": {
+        "impressions": 109164,
+        "likes": 1578,
+        "reposts": 100,
+        "quotes": 30,
+        "replies": 56,
+        "bookmarks": 792,
+        "video_views": 45430
+      }
+    }
+  ],
+  "pending": [
+    "cagy @cagyjan1 温馨农场 MMO（GPT-6.3 Astra，Blender Python + Three.js）：46221 曝光 / 909 赞 / 694 收藏；作者是 Ronin 增长负责人，回复里引导关注 @AxieInfinity 并预注册，推广性质明显，继续候选",
+    "Dark Factor @DarkFactorr 一图生成 Blender 街区（Nano Banana 3 + Claude，未写型号）：180382 曝光 / 852 赞；制作过程未公开，回复要求公开过程与文件，Claude 具体型号未说明，继续候选",
+    "Chase AI《Forget Blender. ThreeJS + Claude Is The NEW AI Video Meta》（YouTube，2026-12-10）：127351 播放；简介写明 Higgsfield 赞助并附折扣码，评论有人称是 Higgsfield 广告，型号未写明，继续候选",
+    "theo Bellmore 铃铛游戏（Astra）：88586 曝光 / 1535 赞；回复多为玩笑，学习价值偏弱，候选",
+    "MizuGame 以外的日文线索：tapehead_Lab MV ポーレンバスケット 20125 曝光 / 215 赞；@sawablo 的街区帖是对 Dark Factor 的转述",
+    "@chetanankola Dune Oasis 3D kit、Murmuration of Stone（仍主要是 @notjazii 转述帖）、@kevin_t_ngo 森林打斗、synthwavedd Horizon Drive、ofilipeflores Rio、scottstts Exponential、rubzem Getting There：本轮未见足以过线的新证据，继续候选",
+    "@0xDeliriumm 太阳朋克城市、@defimeron 流星锤、@teddyaisi/@rewind02：原作者或原创性存疑，不收",
+    "Dimillian 的 Afterlight 与像素 RPG：作者简介为 OpenAI Codex 开发者体验，属官方员工展示，不算独立创作者"
+  ],
+  "old_card_links_added": [],
+  "layout": "响应式目录，桌面每行 4 张；各板静态源码按原发布日期新到旧重排，日期未核实的放最后（gsplat 的 memory-orb 从首位移到末位）；Claude 与 OpenAI 板「本轮新增」指向 2026-12-12-round；资源版本与 revision.json 改为 2026-12-12-round",
+  "previews": "六张均用原帖视频官方封面，下载到本地并看过画面",
+  "target": {
+    "goal": 5,
+    "added": 6
+  }
+}

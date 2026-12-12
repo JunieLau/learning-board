@@ -1,3 +1,37 @@
+# 本轮 · 2026-12-12 晚（`2026-12-12-round`，72 小时例行更新）
+
+基线：从当天 origin/main（8c7ade9，#44 合并）新建分支。当天其他工作合并的 #42（10 张）、#43（5 张）、#44（5 张）共 20 张 GPT-6.3 Astra 案例都在 OpenAI 板，保留不动，不算本轮例行新增。
+
+官方型号核对：2026-12-12 约 23:00（亚洲/上海）。Anthropic 模型总览仍列 Claude Fable 5.2（`claude-fable-5-2`）、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6。OpenAI 模型索引已把 GPT-6.3 Astra 列为旗舰，模型页 API id 为 `gpt-6.3-astra`（12-09 时索引里还没有它）。推理强度 max 是参数，不是单独型号。
+
+检索范围：上次成功 2026-12-09 23:10 之后，回看 7 天、重点近 3 天。阅读 AI NEWS REPORTER 已发布的 12-09 至 12-12 各期（只读，未向该代理或其他人发消息），再检索 X（英、日、中）、YouTube、GitHub。互动数据为 X API v2 公开指标，核验于 2026-12-12 23:10（亚洲/上海）。
+
+新收 6 张：Claude 板 82→84，OpenAI 板 50→54。Gemini 12、高斯泼溅 14、PICO 14、Seedance 9、AI 安全 7 不变。
+
+- [踏切ボディカメラ](https://x.com/mizugame_22/status/2131365884534886462) · MizuGame · @mizugame_22 · 2026-12-11T20:30:00+08:00 · claude。Claude Fable 5.2 写代码，Opus 5.5 写脚本并复核（作者自述）；单个 HTML，three.js，无素材文件。曝光 23215、赞 459、转 49、引用 6、回复 7、收藏 374、视频播放 10210。回复样本小但具体正面。早期可走版本公开在页面内。
+- [一张照片到绑定 MetaHuman](https://x.com/Stefan_3D_AI/status/2131301826431705456) · Stefan 3D AI · @Stefan_3D_AI · 2026-12-11T16:15:27+08:00 · claude · 教程。Claude Fable 5.2 Max + Nano Banana 3 + Meshy 7.5 + Blender MCP + UE 5.8.4。曝光 41136、赞 945、收藏 1109。回复有人称成品更像另一位真人、眼睑偏亮。
+- [Shikhar Unreal 城市场景早期预览](https://x.com/xikhar/status/2131710174582960467) · Shikhar · @xikhar · 2026-12-12T19:18:05+08:00 · openai。GPT 6.3 Astra；Unreal × fal × Blender，角色 Tripo。曝光 1055015、赞 12910、转 674、引用 335、回复 538、收藏 4939。质疑流程透明度、认为是模仿的批评已记录；作者在 fal 工作，fal 在工具链中。
+- [Blacktide 海盗船海战](https://x.com/akakuma0219/status/2131561938668945746) · あかくま屋 · @akakuma0219 · 2026-12-12T09:29:03+08:00 · openai。GPT 6.3 Astra，Three.js 代码。曝光 678170、赞 2257、转 258、引用 57、回复 45、收藏 1341、视频播放 231174。作者公开提示词并说明自己积累的技能有影响。可玩页面从本机访问返回 403，未实际试玩。
+- [模拟胶片相机街景](https://x.com/skirano/status/2131528006225084892) · Pietro Schirano · @skirano · 2026-12-12T07:14:13+08:00 · openai。Astra 6.3，代码生成，Blender 无界面模式。曝光 37564、赞 750、转 34、引用 9、回复 50、收藏 410。有人说像 GTA 6 拍照模式。
+- [Twelve Steps from the Sea](https://x.com/petergostev/status/2131526550495588660) · Peter Gostev · @petergostev · 2026-12-12T07:08:26+08:00 · openai。GPT-6.3-Astra，C++ 代码渲染。曝光 109164、赞 1578、转 100、引用 30、回复 56、收藏 792。影片源码 2026-12-12 20:00 公开于 petergpt/cpp-3d-styles。
+
+未收与候选：
+
+- cagy 温馨农场 MMO：46221 曝光 / 909 赞，作者为 Ronin 增长负责人并引导 Axie 预注册，推广性质明显，候选。
+- Dark Factor 一图生成 Blender 街区：180382 曝光 / 852 赞，过程未公开，Claude 型号未说明，候选。
+- Chase AI ThreeJS + Claude 教程（YouTube，12-10）：127351 播放，Higgsfield 赞助，评论有质疑，候选。
+- theo Bellmore：88586 曝光 / 1535 赞，回复多为玩笑，学习价值偏弱，候选。
+- 上轮候选（Dune Oasis、Murmuration of Stone、森林打斗、Horizon Drive、Rio、Exponential、Getting There）：未见足以过线的新证据，继续候选。
+- Dimillian 的作品属 OpenAI 员工展示，不算独立创作者。
+
+说明：
+
+- 各板静态源码按原发布日期新到旧重排；gsplat 板日期未确认的 memory-orb 从首位移到末位。
+- Claude 与 OpenAI 板「本轮新增」指向 `2026-12-12-round`；其他板不变。
+- 所有样式与脚本资源版本及 revision.json 改为 `2026-12-12-round`。#42–#44 曾把 catalog.js 等脚本版本改为 `2026-12-12-astra-*`，但 revision.json 仍是 `2026-12-09-round`。
+- 预览：六张都用原帖视频官方封面，已下载到本地并看过画面。
+- 旧卡不删除，本轮没有给旧卡补链接。
+
 # 本轮 · 2026-12-09（`2026-12-09-round`）
 
 官方型号核对：2026-12-09（亚洲/上海）。Anthropic 模型总览仍列 Claude Fable 5.2（`claude-fable-5-2`）、Opus 5.5、Sonnet 5.5、Haiku 5.5 与限量 Mythos 5.2，没有 Opus 5.6 / Sonnet 5.6 / Sonnet Next。OpenAI 模型索引列 gpt-6.2-astra、gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna、gpt-6-cyber、gpt-6-astra 等，没有 GPT-6.3 Astra。
