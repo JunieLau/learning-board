@@ -13,3 +13,5 @@ Object.assign(window.learningModels, {"astra63-jelly":{"label":"GPT‑6.3 Astra 
 Object.assign(window.learningModels, {"astra63-navigator":{"label":"GPT‑6.3 Astra (creator-reported)","status":"uncertain"},"astra63-ring":{"label":"MiniMax M4 / GPT‑6.2 Astra / claimed GPT‑6.3 Astra / Google Neon","status":"uncertain"}});
 
 Object.assign(window.learningModels,{"rez-sonnet-world":{"label":"Claude Sonnet 5.5 routed (creator calls it Sonnet 5.6 Next)","status":"uncertain"}});
+
+Object.assign(window.learningModels,{"astra63-dark-rpg":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-qingming":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-driver":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-ocean":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-xiaoyao":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-motion":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-aftershock":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-slopwater":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-crystal":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-bili-pencil":{"label":"GPT-6.3 Astra","status":"uncertain"}});
