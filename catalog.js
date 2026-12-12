@@ -6,7 +6,7 @@
   const tabs = [...document.querySelectorAll('[data-tab]')];
   let current = '';
   const prefKey = 'learning-web-study-v1';
-  const cycles = {claude:'2026-12-09-round',openai:'2026-12-12-astra63',pico:'2026-12-03-pico-creative',seedance:'2026-12-04-sort-mayday'};
+  const cycles = {claude:'2026-12-09-round',openai:'2026-12-12-astra-uses',pico:'2026-12-03-pico-creative',seedance:'2026-12-04-sort-mayday'};
   const read = key => {
     try { return JSON.parse(localStorage.getItem(key)) || null; }
     catch (_) { return null; }
@@ -95,19 +95,36 @@
       (card.querySelector('.meta') || card).append(wrap);
       refresh();
     }
+    const trackPicker = section.querySelector('[data-track-filter]');
+    const trackEmpty = section.querySelector('[data-track-empty]');
     let latest = false;
     const filter = () => {
       const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       let shown = 0;
       for (const card of cards) {
-        const match = (!latest || card.dataset.cycle === cycle) && words.every(term => card.textContent.toLowerCase().includes(term));
+        const type = trackPicker?.value;
+        const match = (!type || (card.dataset.track || '').split(' ').includes(type)) && (!latest || card.dataset.cycle === cycle) && words.every(term => card.textContent.toLowerCase().includes(term));
         card.hidden = !match;
         if (match) shown++;
       }
-      count.textContent = shown === cards.length ? `${shown} 个项目` : `${shown} / ${cards.length} 个项目`;
-      empty.hidden = shown !== 0;
+      const countLabel = shown === cards.length ? shown : `${shown} / ${cards.length}`;
+      const locale = document.documentElement.dataset.edition || 'zh';
+      count.textContent = locale === 'en' ? `${countLabel} projects` : locale === 'bi' ? `${countLabel} 个项目 / ${countLabel} projects` : `${countLabel} 个项目`;
+      const explain = shown === 0 && trackPicker?.value === 'emotion';
+      if (trackEmpty) trackEmpty.hidden = !explain;
+      empty.hidden = shown !== 0 || explain;
     };
     search.addEventListener('input',filter);
+    if (trackPicker) {
+      const options = [...trackPicker.options].map(o=>[o,o.textContent,o.dataset.en]);
+      const localise = () => {
+        const lang=document.documentElement.dataset.edition;
+        for(const [option,zh,en] of options) option.textContent=lang==='en'?en:lang==='bi'?zh+' / '+en:zh;
+      };
+      new MutationObserver(localise).observe(document.documentElement,{attributes:true,attributeFilter:['data-edition']});
+      trackPicker.addEventListener('change',filter);
+      localise();
+    }
     onlyButton.addEventListener('click', () => {
       latest = !latest;
       onlyButton.setAttribute('aria-pressed', String(latest));
