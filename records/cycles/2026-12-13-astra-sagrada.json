@@ -1,0 +1,26 @@
+{
+  "cycle": "2026-12-13-astra-sagrada",
+  "batch": "2026-12-13-astra-interview-racing",
+  "board": "openai",
+  "new": [
+    {
+      "id": "astra63-casa-de-llum",
+      "source": "https://x.com/krishnerkar/status/2131877531280347304",
+      "published": "2026-12-13T06:23:06+08:00",
+      "cover": "https://github.com/krishnerkar/sagrada-familia/blob/main/gh_og_share_image.png",
+      "project": "https://github.com/krishnerkar/sagrada-familia",
+      "camera_study": "https://sagrada.krish.sh/watch?frame=2314",
+      "public_reach": {
+        "source": "https://aidukey.uk/post/2131877531280347304",
+        "date": "2026-12-13",
+        "impressions_approx": 81000
+      },
+      "tracks": [
+        "model",
+        "animation"
+      ],
+      "prompt": "full original not verified",
+      "model_attribution": "creator-reported"
+    }
+  ]
+}

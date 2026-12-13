@@ -22,3 +22,5 @@ Object.assign(window.learningModels,{"bodycam-fumikiri":{"label":"Claude Fable 5
 Object.assign(window.learningModels,{"astra63-goal-explainer":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-sutro-baths":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-linea-gt":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-little-wing":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-black-rain":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-phone-audio":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-melody-edit":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-dance-stickfigure":{"label":"GPT-6.3 Astra","status":"creator"}});
 
 Object.assign(window.learningModels,{"astra63-interview-scope":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-fighting-replay":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-sumo-replay":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-rainy-car-to-game":{"label":"GPT-6.3 Astra","status":"official"},"astra63-christmas-supercar":{"label":"GPT-6.3 Astra","status":"creator"}});
+
+window.learningModels["astra63-casa-de-llum"]={"label":"GPT-6.3 Astra","status":"creator"};
