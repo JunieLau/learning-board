@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-13（`2026-12-13-astra-sagrada`）：OpenAI 栏增补《Casa de Llum》圣家堂建造短片，归入三维建模／三维动画，保留同日「本轮新增」的既有案例。附原帖、Blender 工程与机位对照。
+
 2026-12-13（`2026-12-13-astra-interview-racing`）：OpenAI 栏新增 5 张访谈音视频与赛车案例，复核并补全两张既有赛车卡的时间点与复现提示词。访谈分析不作为测谎或情绪识别交互。
 
 2026-12-13（`2026-12-13-astra-highlights`）：OpenAI 栏补充 8 个热门 GPT‑6.3 Astra 实作（剪辑、音视频理解、三维与游戏），与已有资料去重，原帖封面和传播快照来源见卡片与 records/cycles。情绪识别交互无合格增量。仅更新 OpenAI 栏的「本轮新增」。
