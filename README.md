@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-13（`2026-12-13-astra-interview-racing`）：OpenAI 栏新增 5 张访谈音视频与赛车案例，复核并补全两张既有赛车卡的时间点与复现提示词。访谈分析不作为测谎或情绪识别交互。
+
 2026-12-13（`2026-12-13-astra-highlights`）：OpenAI 栏补充 8 个热门 GPT‑6.3 Astra 实作（剪辑、音视频理解、三维与游戏），与已有资料去重，原帖封面和传播快照来源见卡片与 records/cycles。情绪识别交互无合格增量。仅更新 OpenAI 栏的「本轮新增」。
 
 2026-12-12 晚（`2026-12-12-round`）：72 小时例行更新。Claude 板新收 2 张（踏切ボディカメラ、一张照片到绑定 MetaHuman），OpenAI 板新收 4 张独立创作者的 GPT-6.3 Astra 作品（Shikhar 的 Unreal 城市场景预览、Blacktide 海盗船海战、模拟胶片相机街景、Twelve Steps from the Sea）。当天 #42–#44 加入的 20 张 OpenAI 案例保留。各板按原发布日期新到旧重排，资源版本改为 `2026-12-12-round`。

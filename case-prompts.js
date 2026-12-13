@@ -739,6 +739,8 @@ Object.assign(window.learningPrompts,{"astra63-qingming":{"kind":"original","not
 
 Object.assign(window.learningPrompts,{"astra63-nayu-mv":{"kind":"original","note":["原文为日语，提示词全文在作者原帖。","The full Japanese prompt is in the creator’s original post."],"items":[{"name":"なゆ · 生成歌曲与 MV / Song and music video","url":"https://x.com/nayuengin/status/2131495293971832968"}]}});
 
+Object.assign(window.learningPrompts,{"astra63-rainy-car-to-game":{"kind":"original","items":[{"name":"Dominik Kundel · 制作手记公开原词","url":"https://x.com/dkundel/status/2131522632688291959","quote":"Turn this shot into a racing game. Keep the rain."}],"note":["作者还附上了原镜头的暂停帧。","The paused reference frame was attached."]},"astra63-christmas-supercar":{"kind":"original","items":[{"name":"@0chob · 模型对照原词","url":"https://x.com/0chob/status/2130723847787712981","quote":"a red supercar driving home on christmas night. three.js, 20 seconds"}]}});
+
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
@@ -795,4 +797,3 @@ Object.assign(window.learningPrompts,{"astra63-nayu-mv":{"kind":"original","note
     if(b)requestAnimationFrame(()=>{card.scrollIntoView({block:'center'});open(card,b);});
   }
 })();
-
