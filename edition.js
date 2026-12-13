@@ -49,7 +49,7 @@
     const interact=['likes','comments','shares','upvotes','stars'];
     const measured=interact.some(k=>Object.hasOwn(n,k));
     if(!measured && !Object.hasOwn(n,'views')) return null;
-    return {source:v.source,date:v.date, n, group:measured?2:1, points:measured?interact.reduce((s,k)=>s+(n[k]||0),0):n.views, views:n.views||0};
+    return {source:v.source,date:v.date, platform:v.platform, n, group:measured?2:1, points:measured?interact.reduce((s,k)=>s+(n[k]||0),0):n.views, views:n.views||0};
   }
   const labels={likes:['赞','likes'],comments:['评论','comments'],shares:['转发','shares'],upvotes:['赞同','upvotes'],stars:['星标','stars'],views:['播放','views']};
   const sectionData=[];
@@ -202,7 +202,7 @@
             : copy('这栏暂无可核实热度，按学习资料排序：先看有正片或可试玩的，再看教程、幕后及原始出处。','No verified popularity figures in this section. Full works and playable demos first, then tutorials, production notes and original sources.');
       for(const entry of info){
         entry.indicator.hidden=chronological;
-        entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
+        entry.summary.textContent=entry.m?Object.entries(entry.m.n).map(([k,n])=>f.format(n)+' '+(k==='views' && (entry.m.platform==='x' || /^https?:\/\/(?:www\.)?(?:x|twitter)\.com/.test(entry.m.source)) ? (language==='en'?'post views':'帖文浏览') : labels[k][language==='en'?1:0])).join(' · '):copy('暂无可核实数据','No verified data');
         const b=entry.card.querySelector('.study-button');
         if(b){
           const done=b.getAttribute('aria-pressed')==='true';
