@@ -1,0 +1,84 @@
+{
+  "cycle": "2026-12-13-astra-interview-racing",
+  "board": "openai",
+  "new": [
+    {
+      "id": "astra63-interview-scope",
+      "source": "https://x.com/aimikoda/status/2131560823101546625",
+      "date": "2026-12-12T09:24:37+08:00",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg",
+      "snapshot": "2026-12-12T15:57:22Z",
+      "views": 738444,
+      "likes": 8393,
+      "tracks": [
+        "av",
+        "edit"
+      ]
+    },
+    {
+      "id": "astra63-fighting-replay",
+      "source": "https://x.com/gamemangaanime/status/2131524861654876578",
+      "date": "2026-12-12T07:01:43+08:00",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131524507374694400/img/POpu6fyC_XrC-sGQ.jpg",
+      "snapshot": "2026-12-12T15:55:43Z",
+      "views": 559813,
+      "likes": 3367,
+      "tracks": [
+        "av",
+        "edit"
+      ]
+    },
+    {
+      "id": "astra63-sumo-replay",
+      "source": "https://x.com/ctgptlb/status/2131508442670227759",
+      "date": "2026-12-12T05:56:28+08:00",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131507245624279040/img/6ylH_g_o0JFZv-yo.jpg",
+      "snapshot": "2026-12-12T15:55:40Z",
+      "views": 219685,
+      "likes": 1930,
+      "tracks": [
+        "av",
+        "edit"
+      ]
+    },
+    {
+      "id": "astra63-rainy-car-to-game",
+      "source": "https://x.com/OpenAIDevs/status/2131467777986945381",
+      "date": "2026-12-12T03:14:53+08:00",
+      "cover": "https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16 (frame at 0:07)",
+      "snapshot": "2026-12-12T15:55:34Z",
+      "views": 1906838,
+      "likes": 10760,
+      "tracks": [
+        "game",
+        "interactive",
+        "animation"
+      ]
+    },
+    {
+      "id": "astra63-christmas-supercar",
+      "source": "https://x.com/0chob/status/2130723847787712981",
+      "date": "2026-12-10T01:58:46+08:00",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2130687117881647104/img/tavWnTxpIAdtyNSq.jpg",
+      "snapshot": "2026-12-12T15:55:38Z",
+      "views": 397318,
+      "likes": 879,
+      "tracks": [
+        "animation"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "id": "astra63-linea-gt",
+      "reel_time_seconds": 23.167,
+      "prompt": "reconstruction"
+    },
+    {
+      "id": "astra63-official-launch-film",
+      "reel_time_seconds": 113.167,
+      "prompt": "reconstruction"
+    }
+  ],
+  "archive": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl"
+}
