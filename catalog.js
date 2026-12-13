@@ -96,6 +96,7 @@
       refresh();
     }
     const trackPicker = section.querySelector('[data-track-filter]');
+    const promptPicker = section.querySelector('[data-prompt-filter]');
     const trackEmpty = section.querySelector('[data-track-empty]');
     let latest = false;
     const filter = () => {
@@ -103,7 +104,9 @@
       let shown = 0;
       for (const card of cards) {
         const type = trackPicker?.value;
-        const match = (!type || (card.dataset.track || '').split(' ').includes(type)) && (!latest || card.dataset.cycle === cycle) && words.every(term => card.textContent.toLowerCase().includes(term));
+        const promptType = promptPicker?.value;
+        const matchesPrompt = !promptType || window.learningPrompts?.[card.dataset.id]?.kind === promptType;
+        const match = matchesPrompt && (!type || (card.dataset.track || '').split(' ').includes(type)) && (!latest || card.dataset.cycle === cycle) && words.every(term => card.textContent.toLowerCase().includes(term));
         card.hidden = !match;
         if (match) shown++;
       }
@@ -115,14 +118,14 @@
       empty.hidden = shown !== 0 || explain;
     };
     search.addEventListener('input',filter);
-    if (trackPicker) {
-      const options = [...trackPicker.options].map(o=>[o,o.textContent,o.dataset.en]);
+    for (const picker of [trackPicker,promptPicker].filter(Boolean)) {
+      const options = [...picker.options].map(o=>[o,o.textContent,o.dataset.en]);
       const localise = () => {
         const lang=document.documentElement.dataset.edition;
         for(const [option,zh,en] of options) option.textContent=lang==='en'?en:lang==='bi'?zh+' / '+en:zh;
       };
       new MutationObserver(localise).observe(document.documentElement,{attributes:true,attributeFilter:['data-edition']});
-      trackPicker.addEventListener('change',filter);
+      picker.addEventListener('change',filter);
       localise();
     }
     onlyButton.addEventListener('click', () => {

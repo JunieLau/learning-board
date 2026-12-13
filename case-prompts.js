@@ -741,6 +741,389 @@ Object.assign(window.learningPrompts,{"astra63-nayu-mv":{"kind":"original","note
 
 Object.assign(window.learningPrompts,{"astra63-rainy-car-to-game":{"kind":"original","items":[{"name":"Dominik Kundel · 制作手记公开原词","url":"https://x.com/dkundel/status/2131522632688291959","quote":"Turn this shot into a racing game. Keep the rain."}],"note":["作者还附上了原镜头的暂停帧。","The paused reference frame was attached."]},"astra63-christmas-supercar":{"kind":"original","items":[{"name":"@0chob · 模型对照原词","url":"https://x.com/0chob/status/2130723847787712981","quote":"a red supercar driving home on christmas night. three.js, 20 seconds"}]}});
 
+Object.assign(window.learningPrompts,{
+  "astra63-crystal": {
+    "kind": "original",
+    "note": [
+      "作者在同一个制作帖下贴了完整起始指令。这里保留原文开头，点出处看完整提示词；不包含后面的动画修改。",
+      "The creator posted the full initial instruction in the project thread. This is its opening; follow the source for the full prompt. Later animation changes are not included."
+    ],
+    "items": [
+      {
+        "name": "Thomas Ricouard · 作者发出的完整指令",
+        "url": "https://x.com/Dimillian/status/2131471492412027075",
+        "quote": "I want you to create, render and design a Blender scene of the Crystal Palace in London that got destroyed in a fire."
+      }
+    ]
+  },
+  "astra63-blacktide-pirates": {
+    "kind": "original",
+    "note": [
+      "作者在发布帖中引用自己给模型的日语指令，意思是「做个海盗船用大炮互相对打的游戏」。原帖没有展示完整对话。",
+      "The creator quotes this Japanese instruction in the launch post: “Make a pirate ship cannon battle game.” The full session was not shared."
+    ],
+    "items": [
+      {
+        "name": "あかくま屋 · 作者在原帖引用的一句话",
+        "url": "https://x.com/akakuma0219/status/2131561938668945746",
+        "quote": "海賊船で大砲で撃ち合うゲーム作って"
+      }
+    ]
+  },
+  "forest-walks": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/forest-walks",
+        "quote": "Build a forest I can walk through freely at sunset."
+      }
+    ]
+  },
+  "light-and-matter": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/light-and-matter",
+        "quote": "Also make a nice material / graphics showcase"
+      }
+    ]
+  },
+  "escapement": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/escapement",
+        "quote": "please create a demo [of a Rube Goldberg machine]"
+      }
+    ]
+  },
+  "paris-atlas": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/paris-atlas",
+        "quote": "Build a Paris I can explore in my browser, on foot or by car. Use Blender for the monuments."
+      }
+    ]
+  },
+  "notre-damn": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/notre-damn",
+        "quote": "Build a Gothic cathedral interior I can explore at walking height. Use the nave of Notre-Dame as the inspiration."
+      }
+    ]
+  },
+  "terrarium": {
+    "kind": "starter",
+    "note": [
+      "OpenAI 官方案例页公开了可复制的起始提示词或制作指令。此处为节录，完整内容见官方页面，不代表整段制作对话。",
+      "The official showcase publishes a copyable starter prompt or build instruction. This excerpt is not a full production chat."
+    ],
+    "items": [
+      {
+        "name": "OpenAI Developers · Showcase",
+        "url": "https://developers.openai.com/showcase/terrarium-glasshouse-studio",
+        "quote": "Build a full-screen 3D terrarium editor in a calm room. Start with a glass jar, soil, and pebbles."
+      }
+    ]
+  },
+  "astra63-black-rain": {
+    "kind": "excerpt",
+    "note": [
+      "媒体引述了作者回复，但未核实到可直接打开的作者提示词全文。这里保留报道引用，不当作完整原词。",
+      "This is a trade publication’s quotation of the creator’s reply. The full original reply wasn’t independently verified."
+    ],
+    "items": [
+      {
+        "name": "AI Game News · 引用作者回复的节录",
+        "url": "https://aigame.news/en/games/black-rain",
+        "quote": "Make everything fully procedural, without external assets."
+      }
+    ]
+  },
+  "astra63-dark-rpg": {
+    "kind": "excerpt",
+    "note": [
+      "媒体引述的提示词开头；未核实到作者回复的完整原文。",
+      "The opening quoted in a trade publication. The creator’s complete original reply wasn’t independently verified."
+    ],
+    "items": [
+      {
+        "name": "AI Game News · 引用作者回复的节录",
+        "url": "https://aigame.news/en/games/vespers-of-the-drowned",
+        "quote": "Build a photorealistic, AAA-quality third-person dark fantasy RPG in Three.js, inspired by Elden Ring."
+      }
+    ]
+  },
+  "astra63-casa-de-llum": {
+    "kind": "reviewed",
+    "url": "https://github.com/krishnerkar/sagrada-familia",
+    "note": [
+      "作者说使用一条提示词，并公开了 Blender 工程、史料和制作记录；没有核实到完整输入原文。",
+      "The creator reports a single prompt and shares the Blender project, archival material and production records. The complete exact input wasn’t verified."
+    ]
+  },
+  "astra63-interview-scope": {
+    "kind": "reviewed",
+    "url": "https://x.com/aimikoda/status/2131560823101546625",
+    "note": [
+      "找到项目演示，没有核实到作者的实际输入。",
+      "The project demo is available; the creator’s exact input wasn’t verified."
+    ]
+  },
+  "astra63-linea-gt": {
+    "kind": "reviewed",
+    "url": "https://x.com/skirano/status/2131468244158726622",
+    "note": [
+      "作者称只用了一个提示词，尚未核实到原文；案例里的「复现提示词」不是作者原文。",
+      "The creator reports a single prompt; the exact wording wasn’t verified. The recreation prompt on this card isn’t the creator’s prompt."
+    ]
+  },
+  "astra63-official-launch-film": {
+    "kind": "reviewed",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "note": [
+      "没有核实到整支发布片或红色开轮赛车镜头的原始输入。雨中老爷车的提示词属于独立演示，不适用于这张卡。",
+      "The exact input for the launch film or its red open-wheel sequence wasn’t verified. The rainy classic car’s published command is for a different demo."
+    ]
+  },
+  "astra63-melody-edit": {
+    "kind": "reviewed",
+    "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+    "note": [
+      "官方演示讲了先分析与混音、再按主奏乐器选择机位的做法；不把口播里的流程复述当作完整输入。",
+      "The official demo explains the audio-first edit and camera cuts by lead instrument. That workflow description is not the complete input."
+    ]
+  },
+  "astra63-sutro-baths": {
+    "kind": "reviewed",
+    "url": "https://x.com/sharifshameem/status/2131470229683548483",
+    "note": [
+      "有制作过程的转述，但没有核实到作者发表的两条完整指令。",
+      "The process is described publicly, but neither of the two complete inputs was verified from the creator’s publication."
+    ]
+  },
+  "astra63-twelve-steps-sea": {
+    "kind": "reviewed",
+    "url": "https://github.com/petergpt/cpp-3d-styles/blob/main/films/twelve-steps-from-the-sea/README.md",
+    "note": [
+      "作者公开了镜头、C++ 源码及渲染资料。仓库首页的练习提示词是通用的，不是这部影片的原始输入。",
+      "The creator released shots, C++ and render materials. The repository’s practice prompt is generic, not the exact prompt for this film."
+    ]
+  },
+  "astra63-fighting-replay": {
+    "kind": "reviewed",
+    "url": "https://x.com/gamemangaanime/status/2131524861654876578",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-sumo-replay": {
+    "kind": "reviewed",
+    "url": "https://x.com/ctgptlb/status/2131508442670227759",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-xikhar-unreal-preview": {
+    "kind": "reviewed",
+    "url": "https://x.com/xikhar/status/2131710174582960467",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-islet": {
+    "kind": "reviewed",
+    "url": "https://x.com/op7418/status/2131590027503436112",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-dance-stickfigure": {
+    "kind": "reviewed",
+    "url": "https://x.com/miyayu_jp/status/2131530719952576700",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-skirano-film-camera": {
+    "kind": "reviewed",
+    "url": "https://x.com/skirano/status/2131528006225084892",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-driver": {
+    "kind": "reviewed",
+    "url": "https://x.com/kimmonismus/status/2131522912675156443",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-floating-palace": {
+    "kind": "reviewed",
+    "url": "https://x.com/lepadphone/status/2131520908150067623",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-little-wing": {
+    "kind": "reviewed",
+    "url": "https://x.com/gakonst/status/2131513729556815971",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-ocean": {
+    "kind": "reviewed",
+    "url": "https://x.com/pter/status/2131511624758669562",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-night-castle": {
+    "kind": "reviewed",
+    "url": "https://x.com/nemumusitocha/status/2131504258235445485",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-xiaoyao": {
+    "kind": "reviewed",
+    "url": "https://x.com/lanshu/status/2131498828822085869",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-assembly-motion": {
+    "kind": "reviewed",
+    "url": "https://x.com/0x00B1/status/2131492760255369600",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-motion": {
+    "kind": "reviewed",
+    "url": "https://x.com/motion_so/status/2131491238235025830",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-ben-previz": {
+    "kind": "reviewed",
+    "url": "https://x.com/davis7/status/2131482130106773628",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-phone-audio": {
+    "kind": "reviewed",
+    "url": "https://x.com/nickbaumann_/status/2131481862354723192",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-music-transcription": {
+    "kind": "reviewed",
+    "url": "https://x.com/aug5thmusic/status/2131479218890694760",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-cat-glass": {
+    "kind": "reviewed",
+    "url": "https://x.com/gabrielchua/status/2131479019971555620",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-aftershock": {
+    "kind": "reviewed",
+    "url": "https://x.com/mattshumer_/status/2131474253505573013",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-slopwater": {
+    "kind": "reviewed",
+    "url": "https://x.com/theo/status/2131472985521607127",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-goal-explainer": {
+    "kind": "reviewed",
+    "url": "https://x.com/TheMoustafa_/status/2131471102853722370",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-native-av": {
+    "kind": "reviewed",
+    "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  },
+  "astra63-bili-pencil": {
+    "kind": "reviewed",
+    "url": "https://www.bilibili.com/video/BV1QdC3z1EN6/",
+    "note": [
+      "公开案例能对应到这件作品，但尚未找到足以确认原始提示词的来源。",
+      "The public case is matched, but no source sufficient to verify the exact input was located."
+    ]
+  }
+});
+
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
@@ -751,13 +1134,15 @@ Object.assign(window.learningPrompts,{"astra63-rainy-car-to-game":{"kind":"origi
   const bar=el('div','prompt-sheet-bar'), h=dual('h2','','原提示词','Original prompts');h.id='case-prompt-heading';
   const close=dual('button','prompt-sheet-close','关闭','Close');close.type='button';
   bar.append(h,close);const body=el('div','prompt-sheet-body');dialog.append(bar,body);document.body.append(dialog);
+  const promptLabels={"original":["原提示词","Original prompts"],"starter":["官方起始提示词","Official starter prompts"],"excerpt":["转引节录","Reported excerpts"]};
   let previous;
   close.addEventListener('click',()=>dialog.close());
   dialog.addEventListener('close',()=>previous?.focus());
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
   function HTTPS(value){try{const u=new URL(value);return u.protocol==='https:'?u.href:null;}catch{return null;}}
   function open(card,button){
-    const r=data[card.dataset.id]; if(r?.kind!=='original')return;
+    const r=data[card.dataset.id]; if(!promptLabels[r?.kind])return;
+    const heading=dual('h2','',...promptLabels[r.kind]);heading.id=h.id;h.replaceChildren(...heading.childNodes);
     previous=button;body.replaceChildren();
     const title=card.querySelector('h2');
     if(title){const label=el('p','prompt-case-name');for(const n of title.childNodes)label.append(n.cloneNode(true));body.append(label);}
@@ -767,9 +1152,11 @@ Object.assign(window.learningPrompts,{"astra63-rainy-car-to-game":{"kind":"origi
       const block=el('section','prompt-source');
       block.append(el('h3','',item.name));
       if(item.quote){
-        block.append(dual('p','prompt-note','作者原文节录','Verbatim excerpt'),el('pre','prompt-excerpt',item.quote));
+        const excerptLabel=r.kind==='starter'?['官方节录','Official excerpt']:r.kind==='excerpt'?['转引的原文节录','Excerpt quoted by a publication']:['作者原文节录','Verbatim excerpt'];
+        block.append(dual('p','prompt-note',...excerptLabel),el('pre','prompt-excerpt',item.quote));
       }
-      const a=dual('a','case-primary','打开作者发布的原文 ↗','Read original at source ↗');
+      const linkLabel=r.kind==='starter'?['打开官方案例 ↗','Open official showcase ↗']:r.kind==='excerpt'?['打开引述来源 ↗','Open the publication ↗']:['打开作者发布的原文 ↗','Read original at source ↗'];
+      const a=dual('a','case-primary',...linkLabel);
       a.href=url;a.target='_blank';a.rel='noopener noreferrer';block.append(a);body.append(block);
     }
     dialog.showModal();
@@ -777,8 +1164,8 @@ Object.assign(window.learningPrompts,{"astra63-rainy-car-to-game":{"kind":"origi
   for(const card of cards){
     const footer=card.querySelector('.case-footer');
     const r=data[card.dataset.id];if(!footer||!r)continue;
-    if(r.kind==='original'){
-      const b=dual('button','case-prompt-btn','原提示词','Original prompts');b.type='button';b.setAttribute('aria-haspopup','dialog');
+    if(promptLabels[r.kind]){
+      const b=dual('button','case-prompt-btn',...promptLabels[r.kind]);b.type='button';b.setAttribute('aria-haspopup','dialog');
       b.addEventListener('click',()=>open(card,b));footer.insertBefore(b, footer.querySelector('.case-detail'));
     }else{
       const [zh,en]=r.kind==='reviewed'?['未核实原词','Exact prompt not verified']:['来源受限','Source access limited'];
