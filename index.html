@@ -7,13 +7,13 @@
   <title>AI 影像学习 · Junie Lau</title>
   <link rel="stylesheet" href="catalog.css?v=2026-12-12-round">
   <link rel="stylesheet" href="edition.css?v=2026-12-12-round">
-  <script src="catalog.js?v=2026-12-13-astra-interview-racing" defer></script>
+  <script src="catalog.js?v=2026-12-13-astra-prompts" defer></script>
   <script src="edition-data.js?v=2026-12-13-astra-sagrada" defer></script>
   <script src="edition.js?v=2026-12-13-astra-interview-racing" defer></script>
   <link rel="stylesheet" href="editorial.css?v=2026-12-12-round">
   <script src="case-models.js?v=2026-12-13-astra-sagrada" defer></script>
   <script src="editorial.js?v=2026-12-12-round" defer></script>
-  <script src="case-prompts.js?v=2026-12-13-astra-interview-racing" defer></script>
+  <script src="case-prompts.js?v=2026-12-13-astra-prompts" defer></script>
   <link rel="stylesheet" href="ai-safety.css?v=2026-12-12-round">
 </head>
 <body>
@@ -2379,6 +2379,12 @@
           <option value="av" data-en="Audio/video understanding">音视频理解</option>
           <option value="emotion" data-en="Emotion-responsive interaction">情绪识别交互</option>
 </select></label>
+        <label class="catalog-button"><span class="edition-zh">提示词：</span><span class="edition-en" lang="en">Prompt: </span><select data-prompt-filter aria-label="提示词来源 · Prompt source">
+          <option value="" data-en="All cases">全部案例</option>
+          <option value="original" data-en="Creator’s original prompt">作者原提示词</option>
+          <option value="starter" data-en="Official starter prompt">官方起始提示词</option>
+          <option value="excerpt" data-en="Reported excerpt">转引节录</option>
+        </select></label>
         <button type="button" class="catalog-button" data-latest aria-pressed="false" hidden>本轮新增</button>
       </div>
       <p class="rank-note" hidden></p>

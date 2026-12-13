@@ -1,0 +1,181 @@
+{
+  "revision": "2026-12-13-astra-prompts",
+  "board": "openai",
+  "total_cards": 68,
+  "added": {
+    "astra63-crystal": {
+      "kind": "original",
+      "source": "https://x.com/Dimillian/status/2131471492412027075"
+    },
+    "astra63-blacktide-pirates": {
+      "kind": "original",
+      "source": "https://x.com/akakuma0219/status/2131561938668945746"
+    },
+    "forest-walks": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/forest-walks"
+    },
+    "light-and-matter": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/light-and-matter"
+    },
+    "escapement": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/escapement"
+    },
+    "paris-atlas": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/paris-atlas"
+    },
+    "notre-damn": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/notre-damn"
+    },
+    "terrarium": {
+      "kind": "starter",
+      "source": "https://developers.openai.com/showcase/terrarium-glasshouse-studio"
+    },
+    "astra63-black-rain": {
+      "kind": "excerpt",
+      "source": "https://aigame.news/en/games/black-rain"
+    },
+    "astra63-dark-rpg": {
+      "kind": "excerpt",
+      "source": "https://aigame.news/en/games/vespers-of-the-drowned"
+    }
+  },
+  "previously_attached": [
+    "astra63-rainy-car-to-game",
+    "astra63-christmas-supercar",
+    "astra63-qingming",
+    "astra63-nayu-mv",
+    "astra63-ring",
+    "astra63-harukaze",
+    "astra63-pelican",
+    "atat-threejs-blender",
+    "kasane-valley"
+  ],
+  "unverified": [
+    {
+      "id": "astra63-casa-de-llum",
+      "reviewed_entry": "https://github.com/krishnerkar/sagrada-familia"
+    },
+    {
+      "id": "astra63-interview-scope",
+      "reviewed_entry": "https://x.com/aimikoda/status/2131560823101546625"
+    },
+    {
+      "id": "astra63-linea-gt",
+      "reviewed_entry": "https://x.com/skirano/status/2131468244158726622"
+    },
+    {
+      "id": "astra63-official-launch-film",
+      "reviewed_entry": "https://x.com/OpenAI/status/2131466959531442389"
+    },
+    {
+      "id": "astra63-melody-edit",
+      "reviewed_entry": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+    },
+    {
+      "id": "astra63-sutro-baths",
+      "reviewed_entry": "https://x.com/sharifshameem/status/2131470229683548483"
+    },
+    {
+      "id": "astra63-twelve-steps-sea",
+      "reviewed_entry": "https://github.com/petergpt/cpp-3d-styles/blob/main/films/twelve-steps-from-the-sea/README.md"
+    },
+    {
+      "id": "astra63-fighting-replay",
+      "reviewed_entry": "https://x.com/gamemangaanime/status/2131524861654876578"
+    },
+    {
+      "id": "astra63-sumo-replay",
+      "reviewed_entry": "https://x.com/ctgptlb/status/2131508442670227759"
+    },
+    {
+      "id": "astra63-xikhar-unreal-preview",
+      "reviewed_entry": "https://x.com/xikhar/status/2131710174582960467"
+    },
+    {
+      "id": "astra63-islet",
+      "reviewed_entry": "https://x.com/op7418/status/2131590027503436112"
+    },
+    {
+      "id": "astra63-dance-stickfigure",
+      "reviewed_entry": "https://x.com/miyayu_jp/status/2131530719952576700"
+    },
+    {
+      "id": "astra63-skirano-film-camera",
+      "reviewed_entry": "https://x.com/skirano/status/2131528006225084892"
+    },
+    {
+      "id": "astra63-driver",
+      "reviewed_entry": "https://x.com/kimmonismus/status/2131522912675156443"
+    },
+    {
+      "id": "astra63-floating-palace",
+      "reviewed_entry": "https://x.com/lepadphone/status/2131520908150067623"
+    },
+    {
+      "id": "astra63-little-wing",
+      "reviewed_entry": "https://x.com/gakonst/status/2131513729556815971"
+    },
+    {
+      "id": "astra63-ocean",
+      "reviewed_entry": "https://x.com/pter/status/2131511624758669562"
+    },
+    {
+      "id": "astra63-night-castle",
+      "reviewed_entry": "https://x.com/nemumusitocha/status/2131504258235445485"
+    },
+    {
+      "id": "astra63-xiaoyao",
+      "reviewed_entry": "https://x.com/lanshu/status/2131498828822085869"
+    },
+    {
+      "id": "astra63-assembly-motion",
+      "reviewed_entry": "https://x.com/0x00B1/status/2131492760255369600"
+    },
+    {
+      "id": "astra63-motion",
+      "reviewed_entry": "https://x.com/motion_so/status/2131491238235025830"
+    },
+    {
+      "id": "astra63-ben-previz",
+      "reviewed_entry": "https://x.com/davis7/status/2131482130106773628"
+    },
+    {
+      "id": "astra63-phone-audio",
+      "reviewed_entry": "https://x.com/nickbaumann_/status/2131481862354723192"
+    },
+    {
+      "id": "astra63-music-transcription",
+      "reviewed_entry": "https://x.com/aug5thmusic/status/2131479218890694760"
+    },
+    {
+      "id": "astra63-cat-glass",
+      "reviewed_entry": "https://x.com/gabrielchua/status/2131479019971555620"
+    },
+    {
+      "id": "astra63-aftershock",
+      "reviewed_entry": "https://x.com/mattshumer_/status/2131474253505573013"
+    },
+    {
+      "id": "astra63-slopwater",
+      "reviewed_entry": "https://x.com/theo/status/2131472985521607127"
+    },
+    {
+      "id": "astra63-goal-explainer",
+      "reviewed_entry": "https://x.com/TheMoustafa_/status/2131471102853722370"
+    },
+    {
+      "id": "astra63-native-av",
+      "reviewed_entry": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+    },
+    {
+      "id": "astra63-bili-pencil",
+      "reviewed_entry": "https://www.bilibili.com/video/BV1QdC3z1EN6/"
+    }
+  ],
+  "note": "Checked the board’s public links and existing prompt map. Recent cases were cross-checked against archived posts and project materials; where the author’s source was inaccessible, no original prompt was inferred."
+}
