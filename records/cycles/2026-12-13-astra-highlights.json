@@ -1,0 +1,135 @@
+{
+  "cycle": "2026-12-13-astra-highlights",
+  "cases": [
+    {
+      "id": "astra63-goal-explainer",
+      "post": "https://x.com/TheMoustafa_/status/2131471102853722370",
+      "published": "2026-12-11T19:28:06Z",
+      "tracks": [
+        "edit",
+        "av"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131468514510901248/img/SsBqMYfjz5F1Xj1O.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4",
+      "views": 2537243,
+      "likes": 16892,
+      "statsAt": "2026-12-12T15:55:34Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-sutro-baths",
+      "post": "https://x.com/sharifshameem/status/2131470229683548483",
+      "published": "2026-12-11T19:24:38Z",
+      "tracks": [
+        "model",
+        "animation"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4",
+      "views": 1761993,
+      "likes": 12690,
+      "statsAt": "2026-12-12T15:55:34Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-linea-gt",
+      "post": "https://x.com/skirano/status/2131468244158726622",
+      "published": "2026-12-11T19:16:44Z",
+      "tracks": [
+        "game",
+        "interactive"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4",
+      "views": 537449,
+      "likes": 6318,
+      "statsAt": "2026-12-12T15:55:35Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-little-wing",
+      "post": "https://x.com/gakonst/status/2131513729556815971",
+      "published": "2026-12-11T22:17:29Z",
+      "tracks": [
+        "edit",
+        "av"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131513622597890048/img/wU_D1kxWik3LcG82.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4",
+      "views": 842144,
+      "likes": 8902,
+      "statsAt": "2026-12-12T15:55:37Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-black-rain",
+      "post": "https://x.com/TokenGremlin/status/2131546330287784256",
+      "published": "2026-12-12T00:27:02Z",
+      "tracks": [
+        "game",
+        "model",
+        "interactive"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4",
+      "views": 1151442,
+      "likes": 6887,
+      "statsAt": "2026-12-12T15:55:38Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-phone-audio",
+      "post": "https://x.com/nickbaumann_/status/2131481862354723192",
+      "published": "2026-12-11T20:10:51Z",
+      "tracks": [
+        "av",
+        "edit"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131481831237136384/img/wD2KzpLRA8iZR2E3.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131481831237136384/vid/avc1/960x960/kPgCLFWCQJ3_siRN.mp4",
+      "views": 179342,
+      "likes": 2018,
+      "statsAt": "2026-12-12T15:55:39Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-melody-edit",
+      "post": "https://x.com/romainhuet/status/2131499393945899177",
+      "published": "2026-12-11T21:20:31Z",
+      "tracks": [
+        "edit",
+        "av"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4",
+      "views": 80931,
+      "likes": 1032,
+      "statsAt": "2026-12-12T15:55:43Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    },
+    {
+      "id": "astra63-dance-stickfigure",
+      "post": "https://x.com/miyayu_jp/status/2131530719952576700",
+      "published": "2026-12-11T23:25:00Z",
+      "tracks": [
+        "animation",
+        "av"
+      ],
+      "originalThumbnail": "https://pbs.twimg.com/amplify_video_thumb/2131529700732440576/img/Xq33s2CjULsjWg2t.jpg",
+      "video": "https://video.twimg.com/amplify_video/2131529700732440576/vid/avc1/1374x1046/G9yGQ31jfMFfPneM.mp4",
+      "views": 283396,
+      "likes": 967,
+      "statsAt": "2026-12-12T15:55:52Z",
+      "metricSource": "https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/6798438a4a933e01a95b57df574327c2ea60c526/data/cases.jsonl",
+      "modelAttribution": "creator-reported"
+    }
+  ],
+  "excluded": "No verified emotion-responsive case; no attribution from returned reposts alone."
+}
