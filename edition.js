@@ -121,7 +121,7 @@
           :/作者|原帖/.test(caption.textContent)?'Creator artwork or footage (see source)':'Image credit in Chinese';
           bilingual(caption,en);
         }
-        for(const d of card.querySelectorAll('details.more > summary')) dynamic(d,d.textContent,'Production notes and sources (Chinese)');
+        for(const d of card.querySelectorAll('details.more > summary')) if(!d.querySelector('.edition-en')) dynamic(d,d.textContent,'Production notes and sources (Chinese)');
       }
       const m=packedMetric(card.dataset.id);
       const indicator=document.createElement('div');indicator.hidden=true;indicator.className='attention';
