@@ -39,9 +39,10 @@
         "model",
         "animation"
       ],
-      "originalPromptVerified": false,
+      "originalPromptVerified": true,
       "metricSource": "https://aidukey.uk/post/2132275712455540912",
-      "postImpressionsApprox": 457000
+      "postImpressionsApprox": 457000,
+      "promptSource": "https://reader.mx/p/17972109572986"
     },
     {
       "id": "astra63-ai-slop-satire",
