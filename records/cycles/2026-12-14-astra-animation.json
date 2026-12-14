@@ -42,7 +42,10 @@
       "originalPromptVerified": true,
       "metricSource": "https://aidukey.uk/post/2132275712455540912",
       "postImpressionsApprox": 457000,
-      "promptSource": "https://reader.mx/p/17972109572986"
+      "promptSource": "https://reader.mx/p/17972109572986",
+      "makingOfSources": [
+        "https://reader.mx/p/17972109572986"
+      ]
     },
     {
       "id": "astra63-ai-slop-satire",
@@ -51,10 +54,15 @@
       "track": [
         "animation"
       ],
-      "originalPromptVerified": false,
+      "originalPromptVerified": true,
       "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
       "postImpressionsApprox": 627300,
-      "promptProvenance": "quoted_by_independent_replication"
+      "promptProvenance": "creator_post_archive",
+      "makingOfSources": [
+        "https://www.nitter.gq/MatthewBerman/status/2131483662709592168",
+        "https://github.com/simonw/zero-likes"
+      ],
+      "promptSource": "https://www.nitter.gq/MatthewBerman/status/2131483662709592168"
     },
     {
       "id": "astra63-sunwind-aurelia",
@@ -66,7 +74,12 @@
       ],
       "originalPromptVerified": false,
       "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
-      "postImpressionsApprox": 500500
+      "postImpressionsApprox": 500500,
+      "makingOfSources": [
+        "https://x.com/TokenGremlin/status/2131657235101045177",
+        "https://x.com/TokenGremlin/status/2131657587464478921",
+        "https://browsergaming.com/games/sunwind/"
+      ]
     },
     {
       "id": "astra63-gummy-bears",
@@ -75,9 +88,14 @@
       "track": [
         "animation"
       ],
-      "originalPromptVerified": false,
+      "originalPromptVerified": true,
       "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
-      "postImpressionsApprox": 416100
+      "postImpressionsApprox": 416100,
+      "makingOfSources": [
+        "https://www.nitter.gq/0xRhinoX/status/2131500967778553909"
+      ],
+      "promptSource": "https://www.nitter.gq/0xRhinoX/status/2131500967778553909",
+      "promptProvenance": "creator_post_archive"
     }
   ],
   "enriched": [
