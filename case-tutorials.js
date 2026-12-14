@@ -2,6 +2,384 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "bodycam-fumikiri": [
+    "making",
+    "https://x.com/mizugame_22/status/2131367873545412906",
+    "作者自述制作条件",
+    "作者自述制作条件"
+  ],
+  "mengto-3d-mac": [
+    "tutorial",
+    "https://x.com/MengTo/status/2130548559766593564",
+    "原帖（27 分钟教程）",
+    "原帖（27 分钟教程）"
+  ],
+  "magepunk-city-walk": [
+    "making",
+    "https://github.com/awesomeguy2323/magepunk-city-walk/blob/main/HOW_IT_WAS_MADE.md",
+    "制作说明 HOW_IT_WAS_MADE",
+    "制作说明 HOW_IT_WAS_MADE"
+  ],
+  "lockdown-fps": [
+    "making",
+    "https://x.com/leozzz515/status/2130359230758842700",
+    "开发日志 #2 文章",
+    "开发日志 #2 文章"
+  ],
+  "music-box-city": [
+    "code",
+    "https://github.com/RezAIT00/agent-demos/tree/main/prompts/music-box-city",
+    "提示词与源码",
+    "提示词与源码"
+  ],
+  "hollowcore": [
+    "code",
+    "https://github.com/kevintngo/hollowcore",
+    "源码（MIT）",
+    "源码（MIT）"
+  ],
+  "paper-odyssey": [
+    "code",
+    "https://github.com/xikhar/papercraft",
+    "papercraft 技能源码",
+    "papercraft 技能源码"
+  ],
+  "fable-shader-anime": [
+    "related",
+    "https://github.com/gokayfem/shader-skills",
+    "相邻教程：gokayfem/shader-skills",
+    "相邻教程：gokayfem/shader-skills"
+  ],
+  "pixelcore": [
+    "code",
+    "https://github.com/xikhar/pixelcore",
+    "技能源码",
+    "技能源码"
+  ],
+  "last-lantern": [
+    "making",
+    "https://x.com/kevin_t_ngo/status/2128626764901646456",
+    "作者制作拆解视频",
+    "作者制作拆解视频"
+  ],
+  "blade-runner-ue-street": [
+    "making",
+    "https://x.com/echtzeittokyo/status/2127813220690010219",
+    "原帖（含完整拆解视频）",
+    "原帖（含完整拆解视频）"
+  ],
+  "observer-ryan-allen": [
+    "making",
+    "https://www.reddit.com/r/ClaudeAI/comments/1yb6cgz/had_opus_blender_make_an_interactive_lovecraft/",
+    "作者原帖与制作讨论",
+    "作者原帖与制作讨论"
+  ],
+  "anime-budget-cut": [
+    "related",
+    "https://x.com/nakazakifam/status/2126487354131275887",
+    "相邻教程：同作者《桃太郎》前作与制作说明",
+    "相邻教程：同作者《桃太郎》前作与制作说明"
+  ],
+  "keep-warm": [
+    "code",
+    "https://github.com/awesomeguy2323/keep-warm",
+    "作者公开的 GitHub 仓库",
+    "作者公开的 GitHub 仓库"
+  ],
+  "emberwick": [
+    "making",
+    "https://x.com/xikhar/status/2127886539103609325",
+    "作者制作拆解视频",
+    "作者制作拆解视频"
+  ],
+  "higgsfield-fable-motion-four-formats": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+    "官方教程",
+    "官方教程"
+  ],
+  "gulliver-jinkun-sun": [
+    "tutorial",
+    "https://www.meshy.ai/tutorials/make-a-gullivers-travels-3d-game-with-claude-code-and-meshy",
+    "作者图文制作教程",
+    "作者图文制作教程"
+  ],
+  "sac-shenzhen-huaqiangbei": [
+    "tutorial",
+    "https://x.com/Saccc_c/status/2127356976036503957",
+    "实机演示与教程",
+    "实机演示与教程"
+  ],
+  "dan-kieft-seedance25-threejs-previs": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=OBZT227BVUU",
+    "作者教程",
+    "作者教程"
+  ],
+  "ainthropos-world": [
+    "notes",
+    "https://x.com/Ainthropos/status/2127124800803848445",
+    "作者贴出的提示词",
+    "作者贴出的提示词"
+  ],
+  "golden-line": [
+    "code",
+    "https://github.com/StarKnightt/golden-line",
+    "源码 StarKnightt/golden-line",
+    "源码 StarKnightt/golden-line"
+  ],
+  "tetsuo-claude-code-warhammer-selects": [
+    "making",
+    "https://news.nabulines.com/2026/11/27/a-warhammer-40k-film-made-in-one-53-hour-claude-code-session",
+    "制作账本整理",
+    "制作账本整理"
+  ],
+  "voidlight-depths": [
+    "code",
+    "https://github.com/kevintngo/voidlight",
+    "源码",
+    "源码"
+  ],
+  "claude-pelican-1": [
+    "notes",
+    "https://x.com/shneural/status/2125660484472820005",
+    "提示词",
+    "提示词"
+  ],
+  "rsi-clawd": [
+    "notes",
+    "https://x.com/fluxxrider/status/2125712628677013710",
+    "作者给出的提示词（大意）",
+    "作者给出的提示词（大意）"
+  ],
+  "the-last-boring-slide": [
+    "notes",
+    "https://x.com/fluxxrider/status/2125701190872915996",
+    "提示词",
+    "提示词"
+  ],
+  "noroi-iwai": [
+    "notes",
+    "https://x.com/chetaslua/status/2125331990144798783",
+    "提示词截图",
+    "提示词截图"
+  ],
+  "procedural-rpg": [
+    "code",
+    "https://github.com/kevintngo/procedural-rpg",
+    "源码（MIT）",
+    "源码（MIT）"
+  ],
+  "bide-danny-boy": [
+    "making",
+    "https://github.com/ChetasLua/bide",
+    "作者源码与制作说明",
+    "作者源码与制作说明"
+  ],
+  "the-last-page": [
+    "code",
+    "https://github.com/ChetasLua/the-last-page",
+    "代码和提示词",
+    "代码和提示词"
+  ],
+  "cinderwatch": [
+    "code",
+    "https://github.com/kevintngo/cinderwatch",
+    "源码（MIT）",
+    "源码（MIT）"
+  ],
+  "claude-blender-commercial": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=jc0Qh09Qrlo",
+    "教程",
+    "教程"
+  ],
+  "rourke-claude-blender": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=DU9vZGXkD0Y",
+    "教程",
+    "教程"
+  ],
+  "uno-com-escada": [
+    "code",
+    "https://github.com/viktorkav/uno-com-escada",
+    "源码（含三个版本）",
+    "源码（含三个版本）"
+  ],
+  "blender-ai-video-course": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=OO6J2w_FBnE",
+    "教程",
+    "教程"
+  ],
+  "cat-garden": [
+    "code",
+    "https://github.com/BubbleBrainBB/awesome-fable-5.2/tree/main/cat-garden",
+    "源码",
+    "源码"
+  ],
+  "fable-of-clawd": [
+    "making",
+    "https://claude.ai/artifact/BkA6dzdGMx796WymCFpRyZ",
+    "制作拆解",
+    "制作拆解"
+  ],
+  "small-magic": [
+    "code",
+    "https://patch.gg/blendi/small-magic",
+    "项目与源码页",
+    "项目与源码页"
+  ],
+  "fable-blender-walkthrough": [
+    "tutorial",
+    "https://www.aiformortals.co/blog/fable-5-2-blender",
+    "书面教程与提示词",
+    "书面教程与提示词"
+  ],
+  "python-blender-ads": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=qyaHfXiT6d8",
+    "教程",
+    "教程"
+  ],
+  "painted-valley": [
+    "code",
+    "https://patch.gg/blendi/painted-valley/files",
+    "源码与改造说明",
+    "源码与改造说明"
+  ],
+  "apimodels-blender-python": [
+    "tutorial",
+    "https://apimodels.app/blender-python-claude-code",
+    "教程",
+    "教程"
+  ],
+  "apimodels-threejs-export": [
+    "tutorial",
+    "https://apimodels.app/claude-code-threejs",
+    "教程",
+    "教程"
+  ],
+  "animated-show-intro": [
+    "related",
+    "https://www.youtube.com/watch?v=qyaHfXiT6d8",
+    "相邻教程：Blender广告",
+    "相邻教程：Blender广告"
+  ],
+  "oil-paint": [
+    "code",
+    "https://patch.gg/blendi/oil-paint/files",
+    "源码页",
+    "源码页"
+  ],
+  "blender-code-film": [
+    "tutorial",
+    "https://varg.ai/how-to/skills/blender-code-film",
+    "教程",
+    "教程"
+  ],
+  "crosstown": [
+    "notes",
+    "https://www.youtube.com/watch?v=M--oC9_5HI8&t=601s",
+    "原发布来源",
+    "Published source"
+  ],
+  "nineties-toy-commercial": [
+    "related",
+    "https://www.youtube.com/watch?v=qyaHfXiT6d8",
+    "相邻教程：Blender广告",
+    "相邻教程：Blender广告"
+  ],
+  "saltline": [
+    "notes",
+    "https://x.com/felixrieseberg/status/2119927483994907024",
+    "提示词回复",
+    "提示词回复"
+  ],
+  "pelican-bicycle": [
+    "making",
+    "https://x.com/techfren/status/2119926681716834440",
+    "技术说明",
+    "技术说明"
+  ],
+  "portals": [
+    "code",
+    "https://github.com/emollick/ai-portals",
+    "源代码",
+    "源代码"
+  ],
+  "the-edge": [
+    "making",
+    "https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa",
+    "制作说明",
+    "制作说明"
+  ],
+  "welcome-fable-worlds": [
+    "making",
+    "https://x.com/jeremyberman/status/2119870801730245009",
+    "制作回复",
+    "制作回复"
+  ],
+  "connect-claude-code-to-blender": [
+    "tutorial",
+    "https://thegrowthengine.net/connect-claude-code-to-blender",
+    "教程",
+    "教程"
+  ],
+  "moss-keeper": [
+    "code",
+    "https://github.com/ChetasLua/moss-keeper",
+    "源代码",
+    "源代码"
+  ],
+  "threejs-shorts": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=OtbLL6OBNE4",
+    "教程",
+    "教程"
+  ],
+  "wontfix-station": [
+    "making",
+    "https://github.com/emollick/audiologs",
+    "源码与分步说明",
+    "源码与分步说明"
+  ],
+  "playable-worlds-video-to-game": [
+    "code",
+    "https://github.com/lovisdotio/video-to-game",
+    "GitHub Skill 与源码",
+    "GitHub Skill 与源码"
+  ],
+  "legal-documents-scale": [
+    "making",
+    "https://aiwithayushman.com/blog/opus-5-5-is-insane-at-producing-videos",
+    "制作说明",
+    "制作说明"
+  ],
+  "slop-newyork": [
+    "code",
+    "https://github.com/mrdoob/slop-newyork",
+    "源代码",
+    "源代码"
+  ],
+  "sac-little-prince": [
+    "tutorial",
+    "https://x.com/i/article/2110601994578866176",
+    "作者制作教程",
+    "作者制作教程"
+  ],
+  "javascript-frames": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=rscb1DgJtNg",
+    "教程",
+    "教程"
+  ],
+  "escape-velocity": [
+    "making",
+    "https://claudia.gallery/record/escape-velocity/readme.md",
+    "制作说明",
+    "制作说明"
+  ],
   "astra63-yuanmingyuan-4k": [
     "making",
     "https://reader.mx/p/17972109572986#:~:text=%E6%88%91%E7%9B%B4%E6%8E%A5%E5%BC%80%E7%9D%80",
@@ -19,6 +397,432 @@
     "https://x.com/TokenGremlin/status/2131657587464478921",
     "作者说明两次后续迭代",
     "Creator explains two follow-up iterations"
+  ],
+  "astra63-gummy-bears": [
+    "notes",
+    "https://www.nitter.gq/0xRhinoX/status/2131500967778553909",
+    "原作者帖子存档 · 同题测试与提示词Archived creator post · Comparison and prompt",
+    "原作者帖子存档 · 同题测试与提示词Archived creator post · Comparison and prompt"
+  ],
+  "astra63-casa-de-llum": [
+    "making",
+    "https://github.com/krishnerkar/sagrada-familia/blob/main/evidence/geometry/README.md#the-last-lift--013609",
+    "工人制作拆解 · 动捕与修正Crew breakdown · Mocap and corrections",
+    "工人制作拆解 · 动捕与修正Crew breakdown · Mocap and corrections"
+  ],
+  "astra63-paper-diorama": [
+    "notes",
+    "https://www.youtube.com/watch?v=9LixESsOVuI",
+    "正片 · 简介里的提示词Watch · Prompt in description",
+    "正片 · 简介里的提示词Watch · Prompt in description"
+  ],
+  "astra63-rainy-car-to-game": [
+    "making",
+    "https://x.com/dkundel/status/2131522632688291959",
+    "官方制作手记Production notes",
+    "官方制作手记Production notes"
+  ],
+  "astra63-christmas-supercar": [
+    "notes",
+    "https://x.com/0chob/status/2130723847787712981",
+    "原发布来源",
+    "Published source"
+  ],
+  "astra63-blacktide-pirates": [
+    "notes",
+    "https://x.com/akakuma0219/status/2131615182627786838",
+    "作者公开的提示词",
+    "作者公开的提示词"
+  ],
+  "astra63-black-rain": [
+    "notes",
+    "https://aigame.news/en/games/black-rain",
+    "第三方转引，非完整制作教程",
+    "Published source"
+  ],
+  "astra63-dark-rpg": [
+    "notes",
+    "https://aigame.news/en/games/vespers-of-the-drowned",
+    "第三方转引，非完整制作教程",
+    "Published source"
+  ],
+  "astra63-qingming": [
+    "making",
+    "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&chksm=f13ef11ee58fff69457d8d2ac264fbdda452104edf7cb1b0ede0b807ac81581e6d248e824158&idx=1&mid=2647689410&sn=59dd19bdb85f520410b996269d6f8504",
+    "作者制作复盘 · 含提示词Creator’s making-of · Includes prompts",
+    "作者制作复盘 · 含提示词Creator’s making-of · Includes prompts"
+  ],
+  "astra63-twelve-steps-sea": [
+    "making",
+    "https://x.com/petergostev/status/2131537111018824176",
+    "作者自述制作流程",
+    "作者自述制作流程"
+  ],
+  "astra63-nayu-mv": [
+    "notes",
+    "https://x.com/nayuengin/status/2131495293971832968",
+    "原发布来源",
+    "Published source"
+  ],
+  "astra63-crystal": [
+    "notes",
+    "https://x.com/Dimillian/status/2131471492412027075",
+    "原发布来源",
+    "Published source"
+  ],
+  "astra63-ring": [
+    "notes",
+    "https://x.com/VeknQAQ/status/2129399301856260467",
+    "原发布来源",
+    "Published source"
+  ],
+  "astra63-harukaze": [
+    "notes",
+    "https://x.com/vib3coded/status/2129255818457403512",
+    "原发布来源",
+    "Published source"
+  ],
+  "astra63-pelican": [
+    "notes",
+    "https://pelicanmap.aveniqa.com/en/specimens/x-veknqaq-astra-routed-coastal-pelican-2026-12-05/",
+    "完整录屏与提示词来源",
+    "完整录屏与提示词来源"
+  ],
+  "atat-threejs-blender": [
+    "notes",
+    "https://x.com/vib3coded/status/2124327971565527275",
+    "提示词（作者回复）",
+    "提示词（作者回复）"
+  ],
+  "forest-walks": [
+    "making",
+    "https://developers.openai.com/showcase/forest-walks",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "kasane-valley": [
+    "notes",
+    "https://x.com/givros/status/2122816315542925338",
+    "提示词回复",
+    "提示词回复"
+  ],
+  "pink-sky-train": [
+    "related",
+    "https://x.com/soyukke_game/status/2119928049982640282",
+    "同一提示词的旧帖",
+    "同一提示词的旧帖"
+  ],
+  "light-and-matter": [
+    "making",
+    "https://developers.openai.com/showcase/light-and-matter",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "escapement": [
+    "making",
+    "https://developers.openai.com/showcase/escapement",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "paris-atlas": [
+    "making",
+    "https://developers.openai.com/showcase/paris-atlas",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "notre-damn": [
+    "making",
+    "https://developers.openai.com/showcase/notre-damn",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "dot-rumble": [
+    "making",
+    "https://developers.openai.com/showcase/dot-rumble",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "terrarium": [
+    "making",
+    "https://developers.openai.com/showcase/terrarium-glasshouse-studio",
+    "官方制作过程",
+    "官方制作过程"
+  ],
+  "gemini-neon-last-train": [
+    "making",
+    "https://x.com/teddyaisi/status/2126185557814645186",
+    "制作拆解",
+    "制作拆解"
+  ],
+  "gemini-neon-scramble": [
+    "making",
+    "https://x.com/agenticjay/status/2123433948831453539",
+    "作者幕后",
+    "作者幕后"
+  ],
+  "gemini-ramen": [
+    "making",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "官方制作说明",
+    "官方制作说明"
+  ],
+  "gemini-desk-racer": [
+    "making",
+    "https://www.youtube.com/watch?v=zvoNbz_0q3k",
+    "官方制作演示",
+    "官方制作演示"
+  ],
+  "gemini-wizard-chess": [
+    "making",
+    "https://www.youtube.com/watch?v=LJJ3zXx-ptU",
+    "官方制作演示",
+    "官方制作演示"
+  ],
+  "gemini-sunlit-library": [
+    "code",
+    "https://github.com/google-gemini/gemini-4-demo-vanilla-3D#running-the-live-webgl2-room",
+    "官方源码及本地运行说明",
+    "官方源码及本地运行说明"
+  ],
+  "gemini-tpu": [
+    "making",
+    "https://www.youtube.com/watch?v=jHEEaQJxJyo",
+    "制作花絮",
+    "制作花絮"
+  ],
+  "gemini-xr-volcano": [
+    "tutorial",
+    "https://developers.googleblog.com/turn-creative-prompts-into-interactive-xr-experiences-with-gemini/",
+    "官方教程及提示词",
+    "官方教程及提示词"
+  ],
+  "gemini-universe": [
+    "notes",
+    "https://www.youtube.com/watch?v=K-p80fCfB4Q",
+    "官方演示和原提示词",
+    "官方演示和原提示词"
+  ],
+  "ink-studio": [
+    "code",
+    "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+    "源码",
+    "源码"
+  ],
+  "splat-walk": [
+    "related",
+    "https://www.youtube.com/watch?v=4k7oZA1oZlw",
+    "Michael Rubloff 的类似效果复现教程；非原开发者制作复盘",
+    "Michael Rubloff’s walkthrough for a similar effect, not the original making-of"
+  ],
+  "spark-radix": [
+    "making",
+    "https://sparkjs.dev/radix/",
+    "文档与示例",
+    "文档与示例"
+  ],
+  "wascape": [
+    "making",
+    "https://www.wascape.com/devlog",
+    "开发者技术日志",
+    "Developer’s technical blog"
+  ],
+  "supersplat-24m": [
+    "code",
+    "https://github.com/playcanvas/supersplat",
+    "官方仓库与上手说明",
+    "Official repository and setup"
+  ],
+  "splat-fps": [
+    "making",
+    "https://blog.playcanvas.com/turning-a-gaussian-splat-into-a-videogame/",
+    "制作说明",
+    "制作说明"
+  ],
+  "spark-2": [
+    "making",
+    "https://worldlabs.ai/blog/spark-2.0",
+    "技术说明",
+    "技术说明"
+  ],
+  "pico-vibelab-workflow": [
+    "tutorial",
+    "https://developer.picoxr.com/blog/vibelab-ai-workflow/",
+    "PICO 官方工作流",
+    "PICO’s workflow tutorial"
+  ],
+  "pico-shape-of-memory": [
+    "making",
+    "https://devpost.com/software/shadow-g0f4iv",
+    "团队制作说明",
+    "团队制作说明"
+  ],
+  "pico-yume": [
+    "making",
+    "https://www.youtube.com/watch?v=sRwMlbFAf3Y",
+    "YUME 团队工作流分享",
+    "YUME team’s workflow talk"
+  ],
+  "pico-earth-explorer": [
+    "making",
+    "https://github.com/nigelhartman/earth-explorer",
+    "案例和步骤",
+    "案例和步骤"
+  ],
+  "pico-welcome-space": [
+    "tutorial",
+    "https://www.youtube.com/watch?v=bj4j3f16fpM",
+    "官方教学演示",
+    "Official walkthrough"
+  ],
+  "pico-worldlabs-unity": [
+    "making",
+    "https://github.com/SensAIHackademy/SensAI-PICO-Kits#3-worldlabs-unity-kit-pico-emulator",
+    "案例和步骤",
+    "案例和步骤"
+  ],
+  "pico-spatial-video": [
+    "code",
+    "https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialVideo",
+    "官方源码和演示",
+    "官方源码和演示"
+  ],
+  "pico-spatial-audio": [
+    "code",
+    "https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialAudio",
+    "官方源码和演示",
+    "官方源码和演示"
+  ],
+  "pico-spatial-mesh": [
+    "code",
+    "https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialMesh",
+    "官方源码和演示",
+    "官方源码和演示"
+  ],
+  "seedance-submerged": [
+    "tutorial",
+    "https://developer.apple.com/videos/play/meet-with-apple/230/",
+    "Apple：沉浸式影片拍摄与导演讲解",
+    "Apple’s filmmaking session"
+  ],
+  "astra63-beat-it-guitar": [
+    "making",
+    "https://x.com/_mnat_/status/2131961432640258138",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-sumo-replay": [
+    "making",
+    "https://x.com/ctgptlb/status/2131508442670227759",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-dance-stickfigure": [
+    "making",
+    "https://x.com/miyayu_jp/status/2131530719952576700",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-driver": [
+    "making",
+    "https://x.com/kimmonismus/status/2131522912675156443",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-floating-palace": [
+    "making",
+    "https://x.com/lepadphone/status/2131520908150067623",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-little-wing": [
+    "making",
+    "https://x.com/gakonst/status/2131513729556815971",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-xiaoyao": [
+    "making",
+    "https://x.com/lanshu/status/2131498828822085869",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-assembly-motion": [
+    "making",
+    "https://x.com/0x00B1/status/2131492760255369600",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-motion": [
+    "making",
+    "https://x.com/motion_so/status/2131491238235025830",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-ben-previz": [
+    "making",
+    "https://x.com/davis7/status/2131482130106773628",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-music-transcription": [
+    "making",
+    "https://x.com/aug5thmusic/status/2131479218890694760",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-goal-explainer": [
+    "making",
+    "https://x.com/TheMoustafa_/status/2131471102853722370",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-linea-gt": [
+    "making",
+    "https://x.com/skirano/status/2131468244158726622",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "astra63-cooper": [
+    "making",
+    "https://x.com/FiniYang/status/2129293127714324836",
+    "作者原帖包含制作方法简述；不是完整教程",
+    "The creator’s post includes brief process notes, not a full tutorial"
+  ],
+  "felix-studio-room": [
+    "making",
+    "https://nitter.gq/gofelixpy/status/2126133038300238290",
+    "作者简述 Blender、参考照片与 Three.js；原帖存档",
+    "Creator’s Blender and Three.js workflow (archive)"
+  ],
+  "gemini-neon-turing-study": [
+    "making",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/#built-for-production-ready-code",
+    "Google 官方案例与制作条件",
+    "Google’s original case notes"
+  ],
+  "gracia-f1": [
+    "making",
+    "https://youtu.be/hsEa3KYNrKg?t=271",
+    "节目讨论这个 F1 进站镜头的制作管线",
+    "A pipeline discussion of this pit stop shot"
+  ],
+  "insta360-house": [
+    "related",
+    "https://github.com/harry7557558/spirula-studio",
+    "实验使用工具的公开代码与说明",
+    "Documentation for the tool used"
+  ],
+  "pico-tripospatial": [
+    "making",
+    "https://developers.tripo3d.ai/en/showcase/tripospatial-for-pico",
+    "开发团队发布的工作流示例",
+    "Developer’s workflow showcase"
+  ],
+  "astra63-islet": [
+    "making",
+    "https://x.com/op7418/status/2131590027503436112",
+    "作者公开的做法概要，无完整教程",
+    "Creator’s brief notes, not a full tutorial"
   ],
   "astra63-witch-hat": [
     "making",
@@ -62,29 +866,11 @@
     "Google 案例：19 世纪光学实验室",
     "Google’s optics-lab case notes"
   ],
-  "splat-walk": [
-    "related",
-    "https://www.youtube.com/watch?v=4k7oZA1oZlw",
-    "Michael Rubloff 的类似效果复现教程；非原开发者制作复盘",
-    "Michael Rubloff’s walkthrough for a similar effect, not the original making-of"
-  ],
-  "wascape": [
-    "making",
-    "https://www.wascape.com/devlog",
-    "开发者技术日志",
-    "Developer’s technical blog"
-  ],
   "voxel-collision": [
     "related",
     "https://developer.playcanvas.com/user-manual/supersplat/studio/collision/",
     "SuperSplat 官方碰撞制作文档",
     "Official SuperSplat collision guide"
-  ],
-  "supersplat-24m": [
-    "code",
-    "https://github.com/playcanvas/supersplat",
-    "官方仓库与上手说明",
-    "Official repository and setup"
   ],
   "memory-orb": [
     "related",
@@ -98,18 +884,6 @@
     "创作方早期提案与原型",
     "Creator’s early proposal and prototypes"
   ],
-  "pico-vibelab-workflow": [
-    "tutorial",
-    "https://developer.picoxr.com/blog/vibelab-ai-workflow/",
-    "PICO 官方工作流",
-    "PICO’s workflow tutorial"
-  ],
-  "pico-yume": [
-    "making",
-    "https://www.youtube.com/watch?v=sRwMlbFAf3Y",
-    "YUME 团队工作流分享",
-    "YUME team’s workflow talk"
-  ],
   "pico-infinite-inside": [
     "making",
     "https://luigitowers.com/HTML/games/work/infinite.html",
@@ -121,12 +895,6 @@
     "https://story.app/prostory/",
     "同平台的空间场景编辑资料；不是该演示的制作复盘",
     "Authoring guide for the same platform, not a making-of for this demo"
-  ],
-  "pico-welcome-space": [
-    "tutorial",
-    "https://www.youtube.com/watch?v=bj4j3f16fpM",
-    "官方教学演示",
-    "Official walkthrough"
   ],
   "apple-mayday-front-row": [
     "making",
@@ -169,12 +937,6 @@
     "https://voicesofvr.com/1757-embody-a-geranium-in-immersive-comedy-about-boredom-in-the-great-escape/",
     "导演 Joren Vandenbroucke 访谈",
     "Interview with director Joren Vandenbroucke"
-  ],
-  "seedance-submerged": [
-    "tutorial",
-    "https://developer.apple.com/videos/play/meet-with-apple/230/",
-    "Apple：沉浸式影片拍摄与导演讲解",
-    "Apple’s filmmaking session"
   ],
   "seedance-goliath": [
     "making",
@@ -241,6 +1003,8 @@
     for(const [lang,label] of [['zh',zh],['en',en]]){
       const s=document.createElement('span');s.className='edition-'+lang;s.lang=lang;s.textContent=label;control.append(s);
     }
-    footer.insertBefore(control,footer.querySelector('.card-progress'));
+    const primary=url && [...footer.querySelectorAll('a.case-primary')].find(a=>a.href===url);
+    if(primary)primary.replaceWith(control);
+    else footer.insertBefore(control,footer.querySelector('.card-progress'));
   }
 })();
