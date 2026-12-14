@@ -1,0 +1,7 @@
+.case-tutorial{display:inline-flex;align-items:center;justify-content:center;gap:.25em;max-width:100%;min-height:30px;box-sizing:border-box;padding:4px 8px;border:1px solid #66877c;border-radius:6px;background:#203430;color:#e3fff2;font-family:inherit;font-size:11px;font-weight:650;line-height:1.3;text-decoration:none;overflow-wrap:anywhere}
+.case-tutorial[href]::after{content:"↗";color:#a1d9c4}
+.case-tutorial[href]:hover,.case-tutorial[href]:focus-visible{background:#29483f;border-color:#9fdac4;color:#fff}
+.case-tutorial:focus-visible{outline:2px solid #9fdac4;outline-offset:2px}
+.case-tutorial:disabled{background:transparent;color:#a99ba4;border-color:#544753;cursor:default}
+.case-tutorial-footer{justify-content:flex-start}
+@media(max-width:500px){.case-tutorial{min-height:36px}.case-footer{row-gap:8px}}
