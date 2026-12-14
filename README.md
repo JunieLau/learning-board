@@ -64,3 +64,9 @@ Junie Lau 的学习 moodboard：黑底网页，每块是一个想学的项目—
 Live: https://junielau.github.io/learning-board/
 
 画面来自各项目的官方发布，或作者视频的官方封面，版权仍归原作者。Portals 为 CC BY-NC-SA 4.0，仅限非商业使用。The Moss Keeper 的海报取自 Chetaslua 仓库里的官方画面。splat-walk 封面取自作者原帖视频，场景是 David Fletcher 的 “Artillery Passage”，CC BY 4.0。
+
+### 卡片教程入口
+
+每张主学习板卡片在底部显示一个小入口。优先使用本案例原作者的教程、制作复盘、答疑或官方文档；如果来源是开源工程、提示词、独立复做、相关教程或研究资料，入口明确区分。只有成片、宣传页或没有找到资料时，显示不可点的「暂无教程」。不要以项目主页或同题作品冒充教程。
+
+新增或补录时可在 `case-tutorials.js` 的 `entries` 更新对应卡片 ID，也可给卡加 `data-tutorial="https://…"`（只用于已确认的逐步教程）。现有的明确制作链接会自动被识别；需要区分复做、源码、提示词等时，请用人工记录。
