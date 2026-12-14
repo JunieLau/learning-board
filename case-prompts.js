@@ -1125,6 +1125,7 @@ Object.assign(window.learningPrompts,{
     ]
   }
 });
+Object.assign(window.learningPrompts, {"astra63-yuanmingyuan-4k":{"kind":"reviewed","url":"https://x.com/Khazix0918/status/2132275712455540912","note":["没有核实到能对应此案例的完整原提示词。","No exact full prompt for this case was verified."]},"astra63-ai-slop-satire":{"kind":"excerpt","note":["单句提示词，已由 Simon Willison 逐字转引并独立复做。","The one-line prompt was quoted verbatim and reused independently by Simon Willison."],"items":[{"name":"Simon Willison · 引述并复做","url":"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/","quote":"Make the most AI-slop video you possibly can"}]},"astra63-sunwind-aurelia":{"kind":"reviewed","url":"https://x.com/TokenGremlin/status/2131553197080576035","note":["没有核实到能对应此案例的完整原提示词。","No exact full prompt for this case was verified."]},"astra63-gummy-bears":{"kind":"reviewed","url":"https://x.com/0xRhinoX/status/2131500967778553909","note":["没有核实到能对应此案例的完整原提示词。","No exact full prompt for this case was verified."]}});
 
 (() => {
   'use strict';

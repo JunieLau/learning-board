@@ -26,3 +26,4 @@ Object.assign(window.learningModels,{"astra63-interview-scope":{"label":"GPT-6.3
 window.learningModels["astra63-casa-de-llum"]={"label":"GPT-6.3 Astra","status":"creator"};
 
 Object.assign(window.learningModels, {"astra63-paper-diorama":{"label":"GPT‑6.3 Astra","status":"creator"},"astra63-witch-hat":{"label":"GPT‑6.3 Astra","status":"creator"},"astra63-beat-it-guitar":{"label":"GPT‑6.3 Astra","status":"creator"}});
+Object.assign(window.learningModels, {"astra63-yuanmingyuan-4k":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-ai-slop-satire":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-sunwind-aurelia":{"label":"GPT-6.3 Astra","status":"creator"},"astra63-gummy-bears":{"label":"GPT-6.3 Astra","status":"creator"}});

@@ -30,6 +30,53 @@
         "av"
       ],
       "originalPromptVerified": false
+    },
+    {
+      "id": "astra63-yuanmingyuan-4k",
+      "source": "https://x.com/Khazix0918/status/2132275712455540912",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg",
+      "track": [
+        "model",
+        "animation"
+      ],
+      "originalPromptVerified": false,
+      "metricSource": "https://aidukey.uk/post/2132275712455540912",
+      "postImpressionsApprox": 457000
+    },
+    {
+      "id": "astra63-ai-slop-satire",
+      "source": "https://x.com/MatthewBerman/status/2131483662709592168",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131542619528556545/img/f26ZYLPuQabJVfuz.jpg",
+      "track": [
+        "animation"
+      ],
+      "originalPromptVerified": false,
+      "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
+      "postImpressionsApprox": 627300,
+      "promptProvenance": "quoted_by_independent_replication"
+    },
+    {
+      "id": "astra63-sunwind-aurelia",
+      "source": "https://x.com/TokenGremlin/status/2131553197080576035",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131538704523042816/img/Yz7mzJEdNgimceCj.jpg",
+      "track": [
+        "game",
+        "model"
+      ],
+      "originalPromptVerified": false,
+      "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
+      "postImpressionsApprox": 500500
+    },
+    {
+      "id": "astra63-gummy-bears",
+      "source": "https://x.com/0xRhinoX/status/2131500967778553909",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131497242775240704/img/CQ1FtsDkuhIiBRUx.jpg",
+      "track": [
+        "animation"
+      ],
+      "originalPromptVerified": false,
+      "metricSource": "https://www.hunteralphahub.com/gpt-6.3-astra/demos",
+      "postImpressionsApprox": 416100
     }
   ],
   "enriched": [
