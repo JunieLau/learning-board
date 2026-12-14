@@ -1125,6 +1125,7 @@ Object.assign(window.learningPrompts,{
     ]
   }
 });
+Object.assign(window.learningPrompts, {"astra63-yuanmingyuan-4k":{"kind":"original","note":["作者在 12 月 14 日制作复盘中完整刊出两段起始提示词；打开链接后搜「我直接开着」。不是完整对话记录。","The creator’s December 14 write-up reproduces the two-paragraph starting prompt. It is not a full production transcript."],"items":[{"name":"卡兹克 · 公开的完整起始提示词 / Creator’s published starting prompt","url":"https://reader.mx/p/17972109572986#:~:text=我直接开着","quote":"完整重建1860年被毁前的圆明园。"}]},"astra63-ai-slop-satire":{"kind":"excerpt","note":["单句提示词，已由 Simon Willison 逐字转引并独立复做。","The one-line prompt was quoted verbatim and reused independently by Simon Willison."],"items":[{"name":"Simon Willison · 引述并复做","url":"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/","quote":"Make the most AI-slop video you possibly can"}]},"astra63-sunwind-aurelia":{"kind":"reviewed","url":"https://x.com/TokenGremlin/status/2131553197080576035","note":["没有核实到能对应此案例的完整原提示词。","No exact full prompt for this case was verified."]},"astra63-gummy-bears":{"kind":"reviewed","url":"https://x.com/0xRhinoX/status/2131500967778553909","note":["没有核实到能对应此案例的完整原提示词。","No exact full prompt for this case was verified."]}});
 
 (() => {
   'use strict';
