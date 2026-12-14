@@ -973,6 +973,48 @@
     "https://www.anthropic.com/research/agentic-misalignment",
     "Anthropic 研究原文",
     "Anthropic original research"
+  ],
+  "serpents-sun": [
+    "making",
+    "https://x.com/Izkimar/status/2128269208916025589",
+    "作者长文：怎么把一个区做好，再扩展成整个世界",
+    "Creator’s walkthrough: use one polished area to seed the larger world"
+  ],
+  "stefan-metahuman-photo": [
+    "making",
+    "https://opendrama.ai/create/wiki/photo-to-rigged-metahuman-claude-meshy-blender-mcp",
+    "同一案例的 Meshy → Blender → MetaHuman 流程整理",
+    "Workflow notes on this exact Meshy → Blender → MetaHuman project"
+  ],
+  "gta-cursed-trailer": [
+    "making",
+    "https://x.com/thedorbrothers/status/2123170931321307605",
+    "作者讲自动化生成、后期与人工剪辑的分工",
+    "Creator explains automation versus hands-on editing"
+  ],
+  "what-the-water-keeps": [
+    "making",
+    "https://www.shipfoundary.com/discover/what-the-water-keeps/#:~:text=Creator%20replies%20credit",
+    "制作线索：作者回复中的工具与分工；不是完整教程",
+    "Build evidence from creator replies, not a full step-by-step guide"
+  ],
+  "cloud-pass": [
+    "tutorial",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax",
+    "作者公布的路面循环和视差实现",
+    "Creator’s guide to looping road segments and parallax"
+  ],
+  "saltmere": [
+    "tutorial",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/interactive-topography",
+    "作者公开的互动地形实现；其他技术见卡片详情",
+    "Creator’s interactive terrain guide; additional techniques in case details"
+  ],
+  "opus-creates": [
+    "making",
+    "https://hermes-ai.net/ai-models/claude-opus-5-6/case/2125766502985224495/",
+    "第三方整理原帖中的渲染器、程序化画面与合成音频；未核实模型版本",
+    "A source-based account of the custom renderer and procedural animation; model version unverified"
   ]
 };
   function secureURL(raw){try{const url=new URL(raw);return url.protocol==='https:'?url.href:null;}catch{return null;}}
