@@ -1,0 +1,42 @@
+{
+  "revision": "2026-12-14-astra-animation",
+  "section": "openai",
+  "added": [
+    {
+      "id": "astra63-paper-diorama",
+      "source": "https://www.youtube.com/watch?v=9LixESsOVuI",
+      "cover": "https://i.ytimg.com/vi/9LixESsOVuI/hqdefault.jpg",
+      "track": [
+        "animation",
+        "edit"
+      ],
+      "originalPromptVerified": false
+    },
+    {
+      "id": "astra63-witch-hat",
+      "source": "https://x.com/filicroval/status/2131738485178486833",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131736495778054144/img/qB0ZETkdFlizVWKL.jpg",
+      "track": [
+        "animation"
+      ],
+      "originalPromptVerified": false
+    },
+    {
+      "id": "astra63-beat-it-guitar",
+      "source": "https://x.com/_mnat_/status/2131961432640258138",
+      "cover": "https://pbs.twimg.com/amplify_video_thumb/2131960696363765760/img/L7ASGfRAW9g9BrVU.jpg",
+      "track": [
+        "animation",
+        "av"
+      ],
+      "originalPromptVerified": false
+    }
+  ],
+  "enriched": [
+    {
+      "id": "astra63-casa-de-llum",
+      "source": "https://github.com/krishnerkar/sagrada-familia/blob/main/evidence/geometry/README.md#the-last-lift--013609"
+    }
+  ],
+  "emotionResponsiveCasesAdded": 0
+}

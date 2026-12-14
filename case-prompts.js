@@ -668,6 +668,8 @@ window.learningPrompts = {
     "url":"https://goliathvr.io/"
   }
 };
+Object.assign(window.learningPrompts, {"astra63-paper-diorama":{"kind":"reviewed","url":"https://www.youtube.com/watch?v=9LixESsOVuI","note":["作者在视频简介公开了可跟做的提示词，点击出处查看；未独立核对它是否与该片实际输入完全相同。","The creator shares a follow-along prompt in the video description; its identity to the exact production input was not independently established."]},"astra63-witch-hat":{"kind":"reviewed","url":"https://x.com/filicroval/status/2131738485178486833","note":["未核实到该作品的作者原始输入。","No exact original prompt for this work was verified."]},"astra63-beat-it-guitar":{"kind":"reviewed","url":"https://x.com/_mnat_/status/2131961432640258138","note":["未核实到该作品的作者原始输入。","No exact original prompt for this work was verified."]}});
+
 Object.assign(window.learningPrompts, {
   "gemini-island": {
     "kind": "reviewed",
