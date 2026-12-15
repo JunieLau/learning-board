@@ -1,0 +1,203 @@
+{
+  "cycle": "2026-12-15-tuesday",
+  "checked": "2026-12-15 Asia/Shanghai",
+  "cases": [
+    {
+      "section": "openai",
+      "id": "astra-afterlight",
+      "date": "2026-12-13",
+      "source": "https://developers.openai.com/showcase/afterlight",
+      "view": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "process": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "cover": "images/astra-afterlight/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-bell-pond",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/the-bell-pond",
+      "view": "https://sun-garden-solstice-remix.openai.chatgpt.site/",
+      "process": "https://developers.openai.com/showcase/the-bell-pond",
+      "cover": "images/astra-bell-pond/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-strata",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/strata",
+      "view": "https://cdn.openai.com/devhub/showcase/strata/flight-5f92b497f361.webm",
+      "process": "https://developers.openai.com/showcase/strata",
+      "cover": "images/astra-strata/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-abyss",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/abyss",
+      "view": "https://abyss-reef.openai.chatgpt.site/",
+      "process": "https://developers.openai.com/showcase/abyss",
+      "cover": "images/astra-abyss/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-two-taps",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/two-taps",
+      "view": "https://cdn.openai.com/devhub/showcase/two-taps/film-16b75469e414.webm",
+      "process": "https://developers.openai.com/showcase/two-taps",
+      "cover": "images/astra-two-taps/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-vesper-house",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/vesper-house",
+      "view": "https://cdn.openai.com/devhub/showcase/vesper-house/film-8add4ed4b96b.webm",
+      "process": "https://developers.openai.com/showcase/vesper-house",
+      "cover": "images/astra-vesper-house/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-metro-paris",
+      "date": null,
+      "source": "https://developers.openai.com/showcase/metro-paris",
+      "view": "https://metro-paris-simulator.openai.chatgpt.site/",
+      "process": "https://developers.openai.com/showcase/metro-paris",
+      "cover": "images/astra-metro-paris/preview.webp",
+      "coverCredit": "OpenAI Showcase · 作品原画面",
+      "prompt": "starter",
+      "metrics": null
+    },
+    {
+      "section": "pico",
+      "id": "pico-starlight-music-box",
+      "date": "2026-12-14",
+      "source": "https://forum.trae.cn/t/topic/612784",
+      "view": "https://trae-forum-cdn.trae.com.cn/prod/original/4X/b/e/6/be66982aa4fb6317ab137ea215f6644310a390bc.mp4",
+      "process": "https://forum.trae.cn/t/topic/612784",
+      "cover": "images/pico-starlight-music-box/preview.webp",
+      "coverCredit": "北辰原演示视频静帧",
+      "prompt": "original",
+      "metrics": null
+    },
+    {
+      "section": "ai-safety",
+      "id": "anthropic-dec-risk",
+      "date": "2026-12-10",
+      "source": "https://www.anthropic.com/news/risk-report-updates",
+      "view": null,
+      "process": "https://www.anthropic.com/news/risk-report-updates",
+      "cover": "images/anthropic-dec-risk/preview.webp",
+      "coverCredit": "Anthropic 原报告发布页配图",
+      "prompt": null,
+      "metrics": null
+    },
+    {
+      "section": "openai",
+      "id": "astra-priy-end",
+      "date": "2026-12-12T22:54:00+08:00",
+      "source": "https://x.com/alwayspriyesh/status/2131764510654640587",
+      "view": "https://alwayspriyesh.github.io/voidbloom/",
+      "process": "https://github.com/alwayspriyesh/voidbloom",
+      "cover": "images/astra-priy-end/preview.webp",
+      "coverCredit": "作者原片封面／静帧",
+      "prompt": null,
+      "metrics": {
+        "source": "https://x.com/alwayspriyesh/status/2131764510654640587",
+        "date": "2026-12-15",
+        "views": 5190,
+        "likes": 73
+      }
+    },
+    {
+      "section": "openai",
+      "id": "astra-worldofai-rpg",
+      "date": "2026-12-12T12:44:00+08:00",
+      "source": "https://x.com/intheworldofai/status/2131610999903920218",
+      "view": "https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4?tag=29",
+      "process": null,
+      "cover": "images/astra-worldofai-rpg/preview.webp",
+      "coverCredit": "作者原片封面／静帧",
+      "prompt": null,
+      "metrics": {
+        "source": "https://x.com/intheworldofai/status/2131610999903920218",
+        "date": "2026-12-15",
+        "views": 14618,
+        "likes": 280
+      }
+    },
+    {
+      "section": "claude",
+      "id": "claude-car",
+      "date": "2026-12-10T22:09:06+08:00",
+      "source": "https://x.com/MrTacticalX/status/2131028435556286594",
+      "view": "https://video.twimg.com/amplify_video/2131027318676094976/vid/avc1/1080x1350/lQ8ewZ3ESGmhO9Lb.mp4?tag=29",
+      "process": null,
+      "cover": "images/claude-car/preview.webp",
+      "coverCredit": "作者原片封面／静帧",
+      "prompt": null,
+      "metrics": {
+        "source": "https://x.com/MrTacticalX/status/2131028435556286594",
+        "date": "2026-12-15",
+        "views": 5315,
+        "likes": 21
+      }
+    },
+    {
+      "section": "gemini",
+      "id": "gemini-neon-pelican-film",
+      "date": "2026-12-04T22:19:53+08:00",
+      "source": "https://x.com/chetaslua/status/2128856821624611184",
+      "view": "https://video.twimg.com/amplify_video/2128855235875770369/vid/avc1/1920x804/lvpY6oTuaXq3QvbE.mp4?tag=29",
+      "process": "https://x.com/chetaslua/status/2128856821624611184",
+      "cover": "images/gemini-neon-pelican-film/preview.webp",
+      "coverCredit": "作者原片封面／静帧",
+      "prompt": null,
+      "metrics": {
+        "source": "https://x.com/chetaslua/status/2128856821624611184",
+        "date": "2026-12-15",
+        "views": 16560,
+        "likes": 311
+      }
+    },
+    {
+      "section": "gsplat",
+      "id": "scapely-skylark",
+      "date": "2026-12-12",
+      "source": "https://www.reddit.com/r/GaussianSplatting/comments/1yiaduk/we_turned_a_whole_3d_scene_into_something_you_can/",
+      "view": "https://app.scapely.world/experiences/skylark",
+      "process": "https://scapely.world/services/interactive-3d/",
+      "cover": "images/scapely-skylark/preview.webp",
+      "coverCredit": "Scapely 官方源场景图 · 非漫游截图",
+      "prompt": null,
+      "metrics": null
+    }
+  ],
+  "corrected": [
+    "pico-alice-garden",
+    "apple-mayday-front-row"
+  ],
+  "fundingAdded": [
+    "gamehaus-anamana-2026",
+    "locus-animation-2026"
+  ],
+  "fbrc": "Press4 already correctly lists 1,982,071 USD; legacy amount clearly labelled."
+}

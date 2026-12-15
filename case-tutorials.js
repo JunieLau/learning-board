@@ -2,6 +2,22 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-afterlight": ["making", "https://developers.openai.com/blog/building-afterlight-with-astra", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-bell-pond": ["making", "https://developers.openai.com/showcase/the-bell-pond", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-strata": ["making", "https://developers.openai.com/showcase/strata", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-abyss": ["making", "https://developers.openai.com/showcase/abyss", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-two-taps": ["making", "https://developers.openai.com/showcase/two-taps", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-vesper-house": ["making", "https://developers.openai.com/showcase/vesper-house", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "astra-metro-paris": ["making", "https://developers.openai.com/showcase/metro-paris", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
+  "pico-starlight-music-box": ["tutorial", "https://forum.trae.cn/t/topic/612784", "北辰原教程、演示及初始指令", "Creator’s tutorial, demo and initial brief"],
+  "anthropic-dec-risk": ["reading", "https://www.anthropic.com/news/risk-report-updates", "Anthropic 风险更新及两份技术报告", "Risk update and two technical reports"],
+  "astra-priy-end": ["code", "https://github.com/alwayspriyesh/voidbloom", "源码与作者整合复做稿，非逐字原提示词", "Source and creator’s consolidated recreation, not verbatim"],
+  "astra-worldofai-rpg": ["missing", null, "", ""],
+  "claude-car": ["missing", null, "", ""],
+  "gemini-neon-pelican-film": ["making", "https://x.com/chetaslua/status/2128856821624611184", "作者说明工具、渲染与资产复用；非完整教程", "Creator’s notes on rendering and asset reuse; not a full walkthrough"],
+  "scapely-skylark": ["making", "https://scapely.world/services/interactive-3d/", "Scapely 场景转换与浏览器交付说明", "Scapely’s scene conversion and browser delivery notes"],
+  "pico-alice-garden": ["making", "https://m.weibo.cn/2/detail/5372047576532745", "阿文与海辛 12 月 3 日制作幕后，Three.js 网页经 PICO CLI 进入 MR／VR", "December 3 making-of: Three.js to MR/VR via PICO CLI"],
+
   "bodycam-fumikiri": [
     "making",
     "https://x.com/mizugame_22/status/2131367873545412906",
@@ -877,12 +893,6 @@
     "https://github.com/xibihe/walk-into-memory",
     "开源底座与复现说明；不是完整原项目教程",
     "Open-source rendering base, not the full project tutorial"
-  ],
-  "pico-alice-garden": [
-    "making",
-    "https://ringhyacinth.github.io/hyacinth.im-site/alice-garden-pico/",
-    "创作方早期提案与原型",
-    "Creator’s early proposal and prototypes"
   ],
   "pico-infinite-inside": [
     "making",
