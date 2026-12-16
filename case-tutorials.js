@@ -2,6 +2,17 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-lune": ["making", "https://dream.hello.cx/build-guide/", "作者资料与制作方法", "Creator’s source and process"],
+  "astra-skyline-run": ["missing", null, "", ""],
+  "astra-marcus-camera": ["making", "https://x.com/marcusgrip/status/2131856895946207373", "作者资料与制作方法", "Creator’s source and process"],
+  "astra-deepseek-chan": ["making", "https://banipest.com/posts/deepseek-chan-3d/en/", "作者资料与制作方法", "Creator’s source and process"],
+  "astra-blenderbench-squirrel": ["reading", "https://blenderbench.realityreprojector.com/runs/squirrel-feeder__gpt-6.3-astra-think-xhigh__r1__20261212-201643", "作者资料与制作方法", "Creator’s source and process"],
+  "astra-running-late": ["making", "https://x.com/becky_exists/status/2131727730014384519", "作者资料与制作方法", "Creator’s source and process"],
+  "claude-feline-havoc": ["code", "https://github.com/ogrodmichal/advent-of-slop-09-feline-havoc#readme", "作者资料与制作方法", "Creator’s source and process"],
+  "claude-black-tide-planet": ["code", "https://github.com/jjguai166/black-tide-planet", "作者资料与制作方法", "Creator’s source and process"],
+  "atlas-darkroom-splat-lens": ["making", "https://x.com/theworldlabs/status/2131440807098110165", "作者资料与制作方法", "Creator’s source and process"],
+  "anthropic-dec-risk": ["reading", "https://www.anthropic.com/responsible-scaling-policy/updates", "12 月 15 日路线图更正；原风险报告仍保留", "December 15 roadmap correction; original risk report retained"],
+
   "astra-afterlight": ["making", "https://developers.openai.com/blog/building-afterlight-with-astra", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
   "astra-bell-pond": ["making", "https://developers.openai.com/showcase/the-bell-pond", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
   "astra-strata": ["making", "https://developers.openai.com/showcase/strata", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
@@ -10,7 +21,6 @@
   "astra-vesper-house": ["making", "https://developers.openai.com/showcase/vesper-house", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
   "astra-metro-paris": ["making", "https://developers.openai.com/showcase/metro-paris", "OpenAI 作者分步制作说明", "Step-by-step notes from the OpenAI creator"],
   "pico-starlight-music-box": ["tutorial", "https://forum.trae.cn/t/topic/612784", "北辰原教程、演示及初始指令", "Creator’s tutorial, demo and initial brief"],
-  "anthropic-dec-risk": ["reading", "https://www.anthropic.com/news/risk-report-updates", "Anthropic 风险更新及两份技术报告", "Risk update and two technical reports"],
   "astra-priy-end": ["code", "https://github.com/alwayspriyesh/voidbloom", "源码与作者整合复做稿，非逐字原提示词", "Source and creator’s consolidated recreation, not verbatim"],
   "astra-worldofai-rpg": ["missing", null, "", ""],
   "claude-car": ["missing", null, "", ""],

@@ -1,0 +1,33 @@
+{
+  "checked": "2026-12-16 Asia/Shanghai",
+  "new": {
+    "openai": [
+      "astra-lune",
+      "astra-skyline-run",
+      "astra-marcus-camera",
+      "astra-deepseek-chan",
+      "astra-blenderbench-squirrel",
+      "astra-running-late"
+    ],
+    "claude": [
+      "claude-feline-havoc",
+      "claude-black-tide-planet"
+    ],
+    "gsplat": [
+      "atlas-darkroom-splat-lens"
+    ]
+  },
+  "supplemented": [
+    "magepunk-city-walk",
+    "anthropic-dec-risk",
+    "apple-mayday-front-row"
+  ],
+  "funding": [
+    "fly-media-seed-2026"
+  ],
+  "unchanged": [
+    "gemini",
+    "pico",
+    "fbrc"
+  ]
+}
