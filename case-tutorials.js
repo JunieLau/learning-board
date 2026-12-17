@@ -2,6 +2,15 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-kowloon-catwalk": ["making", "https://x.com/teddyaisi/status/2132481408660623437", "", ""],
+  "astra-cloud-lab": ["code", "https://github.com/lovisdotio/cloud-lab", "", ""],
+  "astra-tokyo-platform": ["missing", null, "", ""],
+  "astra-yebisu-cpp-film": ["missing", null, "", ""],
+  "pointport-360-matcher": ["tutorial", "https://tetraface.co.jp/3dgs/point-port/manual/en-matcher.html", "", ""],
+  "aximmetry-instant-splat-set": ["tutorial", "https://aximmetry.com/learn/virtual-production-workflow/starting-with-aximmetry/aximmetry-instant/how-to-use-aximmetry-instant/", "", ""],
+  "astra63-sutro-baths": ["making", "https://x.com/sharifshameem/status/2131472455046930477", "作者制作说明", "Creator workflow notes"],
+  "astra63-crystal": ["making", "https://x.com/Dimillian/status/2131468158393368850", "作者制作说明", "Creator workflow notes"],
+
   "astra-lune": ["making", "https://dream.hello.cx/build-guide/", "作者资料与制作方法", "Creator’s source and process"],
   "astra-skyline-run": ["missing", null, "", ""],
   "astra-marcus-camera": ["making", "https://x.com/marcusgrip/status/2131856895946207373", "作者资料与制作方法", "Creator’s source and process"],
@@ -490,12 +499,6 @@
     "原发布来源",
     "Published source"
   ],
-  "astra63-crystal": [
-    "notes",
-    "https://x.com/Dimillian/status/2131471492412027075",
-    "原发布来源",
-    "Published source"
-  ],
   "astra63-ring": [
     "notes",
     "https://x.com/VeknQAQ/status/2129399301856260467",
@@ -861,12 +864,6 @@
     "https://news.nabulines.com/2026/12/12/a-gpt-6-3-astra-short-made-in-12-hours",
     "发布线程的制作信息整理",
     "Production notes drawn from the release thread"
-  ],
-  "astra63-sutro-baths": [
-    "notes",
-    "https://www.tripo3d.ai/3d-prompts/sutro-baths-4k-flythrough",
-    "浴场复原提示词资料页；不视为作者完整复盘",
-    "Published prompt reference, not the creator’s complete workflow"
   ],
   "astra63-official-launch-film": [
     "making",

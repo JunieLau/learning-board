@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-17：OpenAI 新增 4 个案例，补 3 个作者资料；高斯泼溅新收 PointPort、Aximmetry，补 Spirula 版本说明；融资页补 Anamana 自 12 月并表，不另列融资。
+
 2026-12-16：OpenAI 新增 6 张，Claude 新增 2 张并补 1 份作者起始指令，高斯泼溅新增 Atlas 实例。更新五月天沉浸式演唱会大陆上线出处与 Anthropic 路线图更正；融资补 Fly Media 种子轮。其余栏目或 FBRC 没有合格改动。
 
 2026-12-15（`2026-12-15-tuesday`）：OpenAI 栏新增 9 个案例；Claude、Gemini、高斯泼溅、AI 安全各收 1 条。PICO 新收圣诞八音盒并补《爱丽丝花园》幕后；沉浸影像更新五月天区域观看说明。融资加入 Gamehaus／Anamana 并购及 LOCUS，Press4 原有年报口径不重复。官网起始提示、作者复做稿及原输入分列。
