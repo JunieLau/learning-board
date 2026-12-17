@@ -1,0 +1,36 @@
+{
+  "checked": "2026-12-17 Asia/Shanghai",
+  "new": {
+    "openai": [
+      "astra-kowloon-catwalk",
+      "astra-cloud-lab",
+      "astra-tokyo-platform",
+      "astra-yebisu-cpp-film"
+    ],
+    "gsplat": [
+      "pointport-360-matcher",
+      "aximmetry-instant-splat-set"
+    ]
+  },
+  "supplements": {
+    "openai": [
+      "astra-afterlight",
+      "astra63-sutro-baths",
+      "astra63-crystal"
+    ],
+    "gsplat": [
+      "insta360-house"
+    ],
+    "funding": [
+      "gamehaus-anamana-2026"
+    ]
+  },
+  "unchanged": [
+    "claude",
+    "gemini",
+    "pico",
+    "seedance",
+    "ai-safety",
+    "fbrc"
+  ]
+}
