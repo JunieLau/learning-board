@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-18 Asia/Shanghai",
+  "new": {
+    "openai": [
+      "astra-nagi-portfolio",
+      "astra-morgan-two-games",
+      "astra-ashen-vow",
+      "astra-storm-run",
+      "astra-xcm-ink"
+    ]
+  },
+  "supplements": {
+    "openai": [
+      "astra-lune"
+    ]
+  },
+  "sourceNotes": {
+    "astra-nagi-portfolio": {
+      "primary": "https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/",
+      "date": "2026-12-16",
+      "image": "Nikita Pyrkh 教程录屏静帧",
+      "prompt": null
+    },
+    "astra-morgan-two-games": {
+      "primary": "https://www.youtube.com/watch?v=I8gkQy_gwfA",
+      "date": "2026-12-16",
+      "image": "Daniel Morgan 作者视频封面",
+      "prompt": null
+    },
+    "astra-ashen-vow": {
+      "primary": "https://evolink.ai/blog/gpt-6-3-astra-game",
+      "date": "2026-12-14",
+      "image": "EvoLink 游戏内照片模式",
+      "prompt": "https://evolink.ai/blog/gpt-6-3-astra-game"
+    },
+    "astra-storm-run": {
+      "primary": "https://x.com/prasenx/status/2131815679796052441",
+      "date": "2026-12-13T02:17:19+08:00",
+      "image": "Prasenjit 原仓库第 4 轮 hero 画面",
+      "prompt": "https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md"
+    },
+    "astra-xcm-ink": {
+      "primary": "https://www.reddit.com/r/ChatGPT/comments/1yn5osh/i_spent_30_hours_testing_how_well_gpt63_astra/",
+      "date": null,
+      "image": "作者公开 V2 视频的时间抽帧图",
+      "prompt": "https://github.com/earthwalker17/xcm-ink/blob/main/PROMPT.md"
+    }
+  },
+  "unchanged": [
+    "claude",
+    "gemini",
+    "gsplat",
+    "pico",
+    "seedance",
+    "ai-safety",
+    "funding",
+    "fbrc"
+  ]
+}

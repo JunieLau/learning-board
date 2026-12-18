@@ -2,6 +2,11 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-nagi-portfolio": ["tutorial","https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/","作者流程与四份改写示例","Creator workflow and four adapted prompts"],
+  "astra-morgan-two-games": ["making","https://www.youtube.com/watch?v=I8gkQy_gwfA&t=258s","从 04:18 看作者制作取舍","Creator’s production choices from 04:18"],
+  "astra-ashen-vow": ["making","https://evolink.ai/blog/gpt-6-3-astra-game","作者测试记录与镜头前后对照","Creator’s test log and camera comparison"],
+  "astra-storm-run": ["making","https://github.com/StarKnightt/storm-run/blob/master/PROGRESS.md","四轮独立审片与问题日志","Four rounds of independent visual review"],
+  "astra-xcm-ink": ["making","https://github.com/earthwalker17/xcm-ink/blob/main/docs/v2/final.md","V2 单镜头拆解与终剪","V2 shot breakdown and final-cut notes"],
   "astra-kowloon-catwalk": ["making", "https://x.com/teddyaisi/status/2132481408660623437", "", ""],
   "astra-cloud-lab": ["code", "https://github.com/lovisdotio/cloud-lab", "", ""],
   "astra-tokyo-platform": ["missing", null, "", ""],
