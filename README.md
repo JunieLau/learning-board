@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-18（`2026-12-18-round`）：72 小时例行更新。OpenAI 板新收 4 张 GPT-6.3 Astra 作品（STRADA · Passo Sera、Unreal Engine 5.8 极端天气生存切片、Squeeze Club Hero、Urban Skate），Claude 板新收 2 张（《海底两万里》3D 浏览器游戏，型号存疑；The Serenity of a Fleeting Moment）。Claude 与 OpenAI 按原发布日期从新到旧排列。官方型号表查于 2026-12-18（亚洲/上海）：Anthropic 列 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，没有 Opus 5.6；OpenAI 列 GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6 Luna。
+
 2026-12-18：只更新 OpenAI 创作案例。新增 Storm Run、Nagi 教程、Daniel Morgan 双项目复盘、Ashen Vow 与 XCM Ink；补 LUNE 作者后续复盘。3 张附原始起始指令，Nexfield 四份为作者改写范例。
 
 2026-12-17：OpenAI 新增 4 个案例，补 3 个作者资料；高斯泼溅新收 PointPort、Aximmetry，补 Spirula 版本说明；融资页补 Anamana 自 12 月并表，不另列融资。

@@ -2,6 +2,12 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra63-strada-passo-sera": ["code","https://github.com/Leonxlnx/Strada","完整源码；页面另有浏览器试玩","Source repository; the card also links the browser build"],
+  "astra63-ue58-weather-survival": ["missing", null, "", ""],
+  "astra63-squeeze-club-hero": ["code","https://github.com/madebysourasith-sudo/squeeze-club-hero","前端源码","Front-end source"],
+  "astra63-urban-skate-spline": ["code","https://github.com/josazar/skill-endless-scene","无尽场景技能仓库","Endless-scene skill repository"],
+  "claude-20000-leagues-3d": ["missing", null, "", ""],
+  "claude-pixel-splats-wind": ["missing", null, "", ""],
   "astra-nagi-portfolio": ["tutorial","https://nexfield.academy/en/knowledge/gpt-astra-interactive-websites/","作者流程与四份改写示例","Creator workflow and four adapted prompts"],
   "astra-morgan-two-games": ["making","https://www.youtube.com/watch?v=I8gkQy_gwfA&t=258s","从 04:18 看作者制作取舍","Creator’s production choices from 04:18"],
   "astra-ashen-vow": ["making","https://evolink.ai/blog/gpt-6-3-astra-game","作者测试记录与镜头前后对照","Creator’s test log and camera comparison"],

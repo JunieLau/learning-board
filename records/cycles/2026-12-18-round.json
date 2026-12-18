@@ -1,0 +1,134 @@
+{
+  "cycle": "2026-12-18-round",
+  "timezone": "Asia/Shanghai",
+  "routine": "每72小时更新 Learning Board（2026-12-18 例行轮次）",
+  "checked": "2026-12-18 Asia/Shanghai",
+  "base": {
+    "branch_from": "origin/main",
+    "note": "当天已合并的 2026-12-18-friday（PR #56）五张 OpenAI 案例保留，不算本轮例行新增"
+  },
+  "official_model_check": {
+    "checked_at": "2026-12-18 Asia/Shanghai",
+    "anthropic": {
+      "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+      "listed": ["Claude Fable 5.2", "Claude Opus 5.5", "Claude Sonnet 5.5", "Claude Haiku 5.5"],
+      "absent": ["Claude Opus 5.6"]
+    },
+    "openai": {
+      "url": "https://platform.openai.com",
+      "listed": ["GPT-6.3 Astra", "GPT-6.2 Astra", "GPT-6.2 Sol", "GPT-6 Luna"]
+    }
+  },
+  "new": {
+    "openai": [
+      "astra63-ue58-weather-survival",
+      "astra63-squeeze-club-hero",
+      "astra63-urban-skate-spline",
+      "astra63-strada-passo-sera"
+    ],
+    "claude": [
+      "claude-20000-leagues-3d",
+      "claude-pixel-splats-wind"
+    ]
+  },
+  "board_counts_after_round": {
+    "claude": 89,
+    "openai": 103
+  },
+  "added": [
+    {
+      "id": "astra63-strada-passo-sera",
+      "board": "openai",
+      "title": "STRADA · Passo Sera（24 公里浏览器 3D 公路驾驶游戏）",
+      "author": "Leon Lin @LexnLin",
+      "published": "2026-12-14T09:00:02+08:00",
+      "source": "https://x.com/LexnLin/status/2132279413462974506",
+      "demo": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "source_code": "https://github.com/Leonxlnx/Strada",
+      "image": "images/astra63-strada-passo-sera/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "GPT-6.3 Astra (Persistent) + Three.js + Blender",
+      "verdict": "keep",
+      "tutorial": "公开仓库与可玩页；暂未找到逐步教程",
+      "metrics": {"likes": 942, "reposts": 64, "replies": 66, "quotes": 19, "bookmarks": 588, "views": 66435}
+    },
+    {
+      "id": "astra63-ue58-weather-survival",
+      "board": "openai",
+      "title": "Unreal Engine 5.8 + Blender 极端天气开放世界生存 Demo",
+      "author": "Alex Vainshtein @Alex_Vainshtein",
+      "published": "2026-12-16T01:18:56+08:00",
+      "source": "https://x.com/Alex_Vainshtein/status/2132888147079901527",
+      "demo": null,
+      "image": "images/astra63-ue58-weather-survival/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "GPT-6.3 Astra · Codex 多会话 · Unreal Engine 5.8 · Blender",
+      "verdict": "keep",
+      "tutorial": "暂未找到公开教程与可运行包",
+      "metrics": {"likes": 594, "reposts": 37, "replies": 45, "quotes": 5, "bookmarks": 261, "views": 30982}
+    },
+    {
+      "id": "astra63-squeeze-club-hero",
+      "board": "openai",
+      "title": "可摇晃爆裂的 3D 汽水罐交互落地页（Squeeze Club Hero）",
+      "author": "Sourasith @titepommee",
+      "published": "2026-12-16T00:12:10+08:00",
+      "source": "https://x.com/titepommee/status/2132871345281126519",
+      "source_code": "https://github.com/madebysourasith-sudo/squeeze-club-hero",
+      "image": "images/astra63-squeeze-club-hero/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "GPT-6.3 Astra + Three.js",
+      "verdict": "keep",
+      "tutorial": "前端源码公开；暂未找到逐步教程",
+      "metrics": {"likes": 229, "reposts": 16, "replies": 22, "quotes": 2, "bookmarks": 192, "views": 12483}
+    },
+    {
+      "id": "astra63-urban-skate-spline",
+      "board": "openai",
+      "title": "Urban Skate（GPT-6.3 Astra × Spline 多会话编排滑板 Demo）",
+      "author": "Joseph Azar @parazar",
+      "published": "2026-12-15T23:03:09+08:00",
+      "source": "https://x.com/parazar/status/2132853978975371287",
+      "source_code": "https://github.com/josazar/skill-endless-scene",
+      "image": "images/astra63-urban-skate-spline/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "GPT-6.3 Astra + Spline + Orchestrator Agent",
+      "verdict": "keep",
+      "interest": "作者为 @splinetool 在职开发者",
+      "tutorial": "技能仓库公开；暂未找到逐步教程",
+      "metrics": {"likes": 100, "reposts": 11, "replies": 9, "quotes": 3, "bookmarks": 66, "views": 10067}
+    },
+    {
+      "id": "claude-20000-leagues-3d",
+      "board": "claude",
+      "title": "《海底两万里》3D 浏览器游戏（17 天单人全流程 · 型号存疑）",
+      "author": "Rion Wu @rionaifantasy",
+      "published": "2026-12-17T23:01:40+08:00",
+      "source": "https://x.com/rionaifantasy/status/2133578382357168607",
+      "demo": "https://20000leagues.rionwu.com/",
+      "image": "images/claude-20000-leagues-3d/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "型号存疑：作者称 Opus 5.6 (early access)；另用 GPT-6.3 Astra、Gemini 4 Neon、Tripo、Blender、Three.js",
+      "model_claim": "unverified",
+      "verdict": "keep-model-disputed",
+      "interest": "回复中附 @Tripoai 邀请码 UFBE5DXRF6",
+      "tutorial": "暂未找到公开教程与源码",
+      "metrics": {"likes": 100, "reposts": 11, "replies": 42, "quotes": 17, "bookmarks": 37, "views": 21294}
+    },
+    {
+      "id": "claude-pixel-splats-wind",
+      "board": "claude",
+      "title": "The Serenity of a Fleeting Moment（像素泼溅 3D 检查器 + 笔触驱动风声）",
+      "author": "Dmitri @dmitri_builds",
+      "published": "2026-12-11T21:55:40+08:00",
+      "source": "https://x.com/dmitri_builds/status/2131387445669187875",
+      "image": "images/claude-pixel-splats-wind/preview.webp",
+      "image_credit": "原作视频封面",
+      "model": "Claude Code（具体版本未披露）+ Codex + Gemini + ElevenLabs",
+      "verdict": "keep",
+      "tutorial": "暂未找到公开教程与源码",
+      "metrics": {"likes": 171, "reposts": 18, "replies": 7, "quotes": 1, "bookmarks": 82, "views": 18772}
+    }
+  ],
+  "unchanged": ["gemini", "gsplat", "pico", "seedance", "ai-safety", "funding", "fbrc"]
+}
