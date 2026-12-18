@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-18：只更新 OpenAI 创作案例。新增 Storm Run、Nagi 教程、Daniel Morgan 双项目复盘、Ashen Vow 与 XCM Ink；补 LUNE 作者后续复盘。3 张附原始起始指令，Nexfield 四份为作者改写范例。
+
 2026-12-17：OpenAI 新增 4 个案例，补 3 个作者资料；高斯泼溅新收 PointPort、Aximmetry，补 Spirula 版本说明；融资页补 Anamana 自 12 月并表，不另列融资。
 
 2026-12-16：OpenAI 新增 6 张，Claude 新增 2 张并补 1 份作者起始指令，高斯泼溅新增 Atlas 实例。更新五月天沉浸式演唱会大陆上线出处与 Anthropic 路线图更正；融资补 Fly Media 种子轮。其余栏目或 FBRC 没有合格改动。
