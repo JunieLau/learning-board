@@ -1,0 +1,38 @@
+{
+  "cycle": "2026-12-19-saturday",
+  "date": "2026-12-19",
+  "new": {
+    "openai": [
+      "astra-lightcone",
+      "astra-jeep-pass",
+      "astra-mineral-zone-recut",
+      "astra-tornado-photo-chase",
+      "astra-unity-live-build",
+      "astra-yule-studio"
+    ],
+    "claude": [
+      "claude-josh-christmas-village",
+      "claude-blender-anything"
+    ],
+    "gemini": [
+      "gemini-helios-station",
+      "gemini-skycrest-antigravity",
+      "gemini-pop-out-poster-studio"
+    ],
+    "gsplat": [
+      "gaussfx-relight-ue58",
+      "opsiclear-qr-4d-viewer"
+    ]
+  },
+  "revised": [
+    "pico-vibelab-workflow",
+    "fly-media-seed-2026"
+  ],
+  "skipped": [
+    "JAy pelican game (distinct; no verified cover)",
+    "TypeGPU penthouse (provided cover depicted a different demo)",
+    "Koyal (production tool company)",
+    "Mayday and Alice Garden already corrected",
+    "no verified new Seedance Space or FBRC item"
+  ]
+}
