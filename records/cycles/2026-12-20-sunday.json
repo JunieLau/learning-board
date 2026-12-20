@@ -1,0 +1,25 @@
+{
+  "cycle": "2026-12-20-sunday",
+  "date": "2026-12-20",
+  "new": {
+    "openai": [
+      "astra-after-rain-unity",
+      "astra-mercury-lane-night-market",
+      "astra-tripo-rider-loop",
+      "astra-house-lights-storm",
+      "astra-nocode-vertical-animation-engine",
+      "astra-tokyo-skytree-one-shot"
+    ]
+  },
+  "revised": [],
+  "scope": "Sunday: OpenAI only",
+  "promptEvidence": {
+    "astra-after-rain-unity": "Author repository Japanese README, exact input",
+    "astra-tokyo-skytree-one-shot": "Creator original post; independently authenticated via post mirror and original 15-second media"
+  },
+  "skipped": [
+    "Daniel Morgan and XCM Ink already listed",
+    "same-challenge HappyWan and Kling references out of Sunday OpenAI scope",
+    "unconfirmed original prompts not added"
+  ]
+}
