@@ -1202,3 +1202,5 @@ Object.assign(window.learningPrompts, {"magepunk-city-walk": {"kind": "original"
 
 Object.assign(window.learningPrompts, {"astra-cloud-lab": {"kind": "original", "items": [{"name": "作者公开起始指令 / Creator’s public starting instruction", "url": "https://x.com/OdinLovis/status/2131825651758125216"}], "note": ["原帖公开的是一条起始指令，不是完整开发对话。", "The original post shares one starting instruction, not the full development transcript."]}});
 
+
+Object.assign(window.learningPrompts, {"astra-after-rain-unity":{"kind":"original","items":[{"name":"日文原始任务 / Original Japanese task","url":"https://github.com/keijiro/astra-cp-street/blob/main/README.ja.md#プロンプト原文"}],"note":["为作者公开任务说明或发布方起始词；不等于完整制作聊天记录。","Published brief or official starter, not a full session transcript."]},"astra-tokyo-skytree-one-shot":{"kind":"original","items":[{"name":"作者公开日文原提示词 / Creator’s original Japanese prompt","url":"https://x.com/Ayu_AI_0912/status/2131940923269583051"}],"note":["为作者公开任务说明或发布方起始词；不等于完整制作聊天记录。","Published brief or official starter, not a full session transcript."]}});

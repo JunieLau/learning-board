@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-20：只更新 OpenAI 栏；新增 6 张案例，Unity 雨后街区和东京晴空塔有作者原始提示词。
+
 2026-12-19：OpenAI 6 个、Claude 2 个、Gemini 3 个、高斯泼溅 2 个、AI 安全 0 个；PICO 补 CLI 和大陆发布原文，融资页补 Fly Media 早期轮次。其余无可核增量。
 
 2026-12-18：只更新 OpenAI 创作案例。新增 Storm Run、Nagi 教程、Daniel Morgan 双项目复盘、Ashen Vow 与 XCM Ink；补 LUNE 作者后续复盘。3 张附原始起始指令，Nexfield 四份为作者改写范例。
