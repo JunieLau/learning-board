@@ -2,6 +2,13 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-after-rain-unity": ["making","https://github.com/keijiro/astra-cp-street/blob/main/README.md#how-the-scene-took-shape","作者制作说明","Creator workflow"],
+  "astra-mercury-lane-night-market": ["making","https://github.com/highsierralabs/Cyberpunk_alleyway_market/blob/main/docs/BUILD.md","作者制作说明","Creator workflow"],
+  "astra-tripo-rider-loop": ["tutorial","https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models#walkthrough-rigging-and-animating-a-3d-rider-with-gpt-6-3-astra-and-tripo","原始资料与操作说明","Primary reference and workflow"],
+  "astra-house-lights-storm": ["tutorial","https://www.youtube.com/watch?v=IgkP0Q0mfKM&t=252s","原始资料与操作说明","Primary reference and workflow"],
+  "astra-nocode-vertical-animation-engine": ["tutorial","https://github.com/nocodehack/animation-engine/blob/main/docs/workflow.md","原始资料与操作说明","Primary reference and workflow"],
+  "astra-tokyo-skytree-one-shot": ["related","https://threejs.org/docs/#api/en/cameras/PerspectiveCamera","Three.js 官方文档：相关参考，非原作教程","Related Three.js docs, not a project tutorial"],
+
   "astra-lightcone": ["making","https://community.openai.com/t/i-gave-gpt-6-3-astra-a-persistent-3d-virtual-world-to-direct-24-7/1440420","作者制作说明","Creator workflow"],
   "astra-jeep-pass": ["making","https://github.com/StarKnightt/jeep-pass/blob/master/PROGRESS.md","作者制作说明","Creator workflow"],
   "astra-mineral-zone-recut": ["making","https://www.reddit.com/r/aigamedev/comments/1yj3g1h/i_asked_gpt63_astra_to_recut_my_game_trailer_my/","作者制作说明","Creator workflow"],
