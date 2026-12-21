@@ -1,5 +1,6 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-21 晚（`2026-12-21-72h-round`）：72 小时例行更新。Claude 板新收 3 张（Shikhar AAA Game Demo、CRASHTERRA、实时视频重打光），OpenAI 板新收 3 张（Thunder Passage，以及 Voyager Rally Car、CRITTERZ / Bite Size Town 两张官方案例）。各板按原发布日期新到旧重排，资源版本改为 `2026-12-21-72h-round`。
 2026-12-21：只更新 OpenAI 栏。新增 6 个案例，含 Open House、Fourways、Mirai Bay 和《Truck Boys》；有制作资料的按作者复盘、教程或第三方复做分别标注，未核到原词不补写。
 2026-12-20：只更新 OpenAI 栏；新增 6 张案例，Unity 雨后街区和东京晴空塔有作者原始提示词。
 

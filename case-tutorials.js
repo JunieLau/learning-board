@@ -2,6 +2,12 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "claude-xikhar-aaa-blender-rig": ["missing", null, "", ""],
+  "claude-crashterra-oneshot-fps": ["missing", null, "", ""],
+  "claude-egebese-realtime-video-relight": ["missing", null, "", ""],
+  "astra63-chetanankola-thunder-webgpu": ["notes", "https://x.com/chetanankola/status/2133864895154393451", "作者原帖公开核心工作流提示词", "Creator post publishes the workflow prompt"],
+  "openai-voyager-rally-car-blender": ["making", "https://openai.com/index/voyager/", "官方发布说明，非逐步教程", "Official launch notes, not a step-by-step guide"],
+  "openai-gpt-ada-critterz-unreal": ["making", "https://openai.com/index/next-generation-game-development/", "官方技术博文，非逐步教程", "Official technical article, not a step-by-step guide"],
   "astra-open-house-tour": ["making", "https://www.reddit.com/r/ChatGPT/comments/1ypib7j/i_spent_the_last_week_trying_to_achieve/", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
   "astra-fourways-vehicle-lod": ["making", "https://www.reddit.com/r/codex/comments/1yphq8g/codex_spent_over_6_hours_rebuilding_45_vehicles/", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
   "astra-official-whats-new-animation": ["related", "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra/", "官方模型资料，非本片教程", "Official model docs, not a project guide"],
