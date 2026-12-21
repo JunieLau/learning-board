@@ -1842,7 +1842,7 @@
     "checked_at": "2026-12-18 Asia/Shanghai",
     "board_counts_after_round": {
       "claude": 91,
-      "openai": 115
+      "openai": 121
     },
     "added_this_round": [
       {
@@ -1888,6 +1888,6 @@
       "anthropic": "Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5；没有公开 Opus 5.6",
       "openai": "GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6 Luna"
     },
-    "note": "cards 列表仍是 2026-11-25 的快照。本轮 6 张与 main 上 2026-12-19、2026-12-20 的新增合并后，Claude 91 张、OpenAI 115 张。fundingRevision 保持 main 的 2026-12-19-saturday。"
+    "note": "cards 列表仍是 2026-11-25 的快照。本轮 6 张与 main 上 2026-12-19 至 2026-12-21 的新增合并后，Claude 91 张、OpenAI 121 张。fundingRevision 保持 main 的 2026-12-19-saturday。"
   }
 }

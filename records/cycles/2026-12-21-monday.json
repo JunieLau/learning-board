@@ -1,0 +1,76 @@
+{
+  "cycle": "2026-12-21-monday",
+  "date": "2026-12-21",
+  "new": {
+    "openai": [
+      "astra-open-house-tour",
+      "astra-fourways-vehicle-lod",
+      "astra-official-whats-new-animation",
+      "astra-mirai-bay-fishing",
+      "astra-truck-boys-js",
+      "astra-fal-sky-circuit"
+    ]
+  },
+  "revised": [],
+  "scope": "Monday: OpenAI only",
+  "records": [
+    {
+      "id": "astra-open-house-tour",
+      "source": "https://www.reddit.com/r/ChatGPT/comments/1ypib7j/i_spent_the_last_week_trying_to_achieve/",
+      "original_published_at": "2026-12-20",
+      "image": "https://tour.sozosozo.com/preview.jpg",
+      "tutorial": "https://www.reddit.com/r/ChatGPT/comments/1ypib7j/i_spent_the_last_week_trying_to_achieve/",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt"
+    },
+    {
+      "id": "astra-fourways-vehicle-lod",
+      "source": "https://www.reddit.com/r/codex/comments/1yphq8g/codex_spent_over_6_hours_rebuilding_45_vehicles/",
+      "original_published_at": "2026-12-20",
+      "image": "https://i.redd.it/cvjiepvijq8i1.png",
+      "tutorial": "https://www.reddit.com/r/codex/comments/1yphq8g/codex_spent_over_6_hours_rebuilding_45_vehicles/",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt"
+    },
+    {
+      "id": "astra-official-whats-new-animation",
+      "source": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "original_published_at": "2026-12-18",
+      "image": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/maxresdefault.jpg",
+      "tutorial": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra/",
+      "tutorial_kind": "related",
+      "prompt": "No publicly verified original prompt"
+    },
+    {
+      "id": "astra-mirai-bay-fishing",
+      "source": "https://x.com/Diesol/status/2133114034526568767",
+      "original_published_at": "2026-12-16T16:16:00+08:00",
+      "image": "https://aicookd.com/media/d66cac66d6e2a1152e6041de.jpg",
+      "tutorial": "https://nitter.cf/Diesol/status/2133114034526568767",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt"
+    },
+    {
+      "id": "astra-truck-boys-js",
+      "source": "https://www.reddit.com/r/ChatGPT/comments/1yl0wdc/i_used_gpt63_astra_to_turn_my_old_grocery_store/",
+      "original_published_at": "2026-12-14T18:01:27+08:00",
+      "image": "https://i.ytimg.com/vi/yvW6P67dsIg/maxresdefault.jpg",
+      "tutorial": "https://www.reddit.com/r/ChatGPT/comments/1yl0wdc/i_used_gpt63_astra_to_turn_my_old_grocery_store/",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt"
+    },
+    {
+      "id": "astra-fal-sky-circuit",
+      "source": "https://www.youtube.com/watch?v=9Po8TjqUbg8",
+      "original_published_at": "2026-12-11",
+      "image": "https://i.ytimg.com/vi/9Po8TjqUbg8/maxresdefault.jpg",
+      "tutorial": "https://www.youtube.com/watch?v=9Po8TjqUbg8&t=80s",
+      "tutorial_kind": "tutorial",
+      "prompt": "No publicly verified original prompt"
+    }
+  ],
+  "skipped": [
+    "LightCone already listed; older duplicate breakdowns excluded.",
+    "Reddit-only steampunk and KUZEY covers could not be independently retrieved."
+  ]
+}
