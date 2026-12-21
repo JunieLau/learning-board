@@ -1,3 +1,80 @@
+# 本轮 · 2026-12-21 晚（`2026-12-21-72h-round`，72 小时例行更新）
+
+基线：从当天 origin/main（5394ede，#60 合并）新建分支。当天稍早 #60 已在 OpenAI 板加入 6 张案例（Open House、Fourways、Mirai Bay、《Truck Boys》等），保留不动，不算本轮例行新增。旧卡不删除、不改写卡面正文，只按原发布日期重排。
+
+官方型号核对：2026-12-21（亚洲/上海）。Anthropic 模型总览列 Claude Fable 5.2（`claude-fable-5-2`）、Mythos 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5，没有 Opus 5.6。OpenAI 模型索引旗舰为 GPT-6.3 Astra（`gpt-6.3-astra`），并仍列 GPT-6.2 Astra（`gpt-6.2-astra`）、GPT-6 Astra（`gpt-6-astra`）及 Sol / Luna。同日 OpenAI 公布 Voyager 计划与早期访问模型 GPT-Ada，与公开 Astra 型号分开记录。作者写的 Ultra 不是官方型号名。
+
+检索与核验：互动数据按任务给定快照，核验时间 2026-12-21 22:59（亚洲/上海）。原帖、封面、演示页与官方发布页在提交前再次打开核对。预览均从指定 JPEG 封面转为本地 `preview.webp`，非空、可解码、非近黑。
+
+新收 6 张：Claude 板 89→92，OpenAI 板 117→120。Gemini、高斯泼溅、PICO、Seedance、AI 安全不变。
+
+## 1. AAA Game Demo｜Tripo 资产 + Fable 5.2 在 Blender 里绑定并驱动角色动画
+- 卡片：`claude-xikhar-aaa-blender-rig` · Shikhar · @xikhar · Claude 板
+- 原发时间：2026-12-08 10:33:22 亚洲/上海（UTC 2026-12-08T02:33:22Z）。X 原帖 https://x.com/xikhar/status/2130128573747036616
+- 作者原话分工： “Made a AAA game demo with AI / Assets made using Tripo H3.5 and other models on fal / Characters rigged and animated by Fable 5.2 in Blender / It runs in the browser using Three.js”
+- 核验数据（2026-12-21 22:59 亚洲/上海）：70,950 浏览、550 赞、25 转发、8 引用、90 评论、286 收藏。
+- 含批评的回复抽样：正面肯定红光 Boss 房氛围（@dingding991），并追问跨视角角色一致性与自动化测试（@Its_Maxie_、@EricW_Cloud）；批评指出剑击音效与打击感不足（@Spidermanzdev），也有质疑成本高、像廉价魂类模仿或浏览器游玩意义（@goodoldgrim、@Vaei00、@clyde_shafer）。
+- 推广/利益关系：作者提及 fal 与 Tripo H3.5；作者简介为 fal 创意工程师。未披露付费赞助。
+- 限度：未公开可玩链接与 Blender 工程文件，无法独立复跑绑定质量。暂未找到公开教程或源码。
+- 结论：通过收录。真实传播与跨工具角色动画流程具备高学习价值。
+
+## 2. CRASHTERRA｜零资产单提示纯代码 3D 第一人称射击与程序化配乐
+- 卡片：`claude-crashterra-oneshot-fps` · Chuck · @iamchuck504 · Claude 板（多模型混用，规范记录于 Claude 板并写清分工）
+- 原发时间：2026-12-03 13:01:33 亚洲/上海（UTC 2026-12-03T05:01:33Z）。X 原帖 https://x.com/iamchuck504/status/2128353925380080013 ；试玩 https://crashterra.vercel.app/
+- 作者原话分工： “using Claude Fable 5.2 as the orchestrator with Opus 5.5 and Astra 6.2 working alongside it.” 并写明 TypeScript and Three.js；无外部资产文件，地形/飞船/生物/武器/音效/音乐全部代码生成，耗时 2 小时 40 分钟。
+- 核验数据（2026-12-21 22:59 亚洲/上海）：114,846 浏览、426 赞、19 转发、5 引用、17 评论、114 收藏（176 粉账号的自然破圈）。
+- 含批评的回复抽样：正面称赞视觉与纯代码配乐及可玩度（@stas_sorokin_、@ManicNovaSoft 探讨 AI 数值平衡）；负面评价斥其为 “firt person slop”（@kukukikisee）。
+- 推广/利益关系：无商业赞助或推广披露，纯个人实验。
+- 限度：未公开完整单条提示词和源码仓库，多模型各自改动比例依赖作者自述。本机打开试玩页可访问。2026-12-03 轮曾因当时 76 赞未收，本轮按更新后的传播与可玩证据收录。
+- 结论：通过收录。
+
+## 3. Real-Time Video Relighting｜不重绘单帧的实时视频重打光实验
+- 卡片：`claude-egebese-realtime-video-relight` · Ege Beşe · @egebese · Claude 板
+- 原发时间：2026-12-03 22:48:27 亚洲/上海（UTC 2026-12-03T14:48:27Z）。X 原帖 https://x.com/egebese/status/2128501624524157120
+- 作者原话分工： “i built exactly that with the help of fable 5.2, gemini 4 neon and opus 5.5.” 未公开三模型具体代码/视觉分工。
+- 核验数据（2026-12-21 22:59 亚洲/上海）：42,914 浏览、439 赞、27 转发、11 引用、28 评论、393 收藏。
+- 含批评的回复抽样：多名创作者与开发者称赞并追问开源或试用（@ringular、@shotpoet、@0xdierich、@promptacisi），也有严肃技术追问原片硬阴影如何处理及三模型协作机制（@ayu_raniko、@ArefBuilder）；轻度调侃某暖色预设像“Click to Mexico 滤镜”（@tetrisgm）。
+- 推广/利益关系：未披露付费赞助或商业推广。作者简介为 fal 创意工程师。
+- 限度：未开源且未提供在线试用，原片硬阴影边界效果尚无法独立复测。
+- 结论：通过收录。高收藏比与视频实时重打光方向对导演后期极具启发。
+
+## 4. Thunder Passage｜Three.js WebGPU 实时光影场景与「同步生成调参面板」工作流
+- 卡片：`astra63-chetanankola-thunder-webgpu` · Chetan Ankola · @chetanankola · OpenAI 板
+- 原发时间：2026-12-18 18:00:10 亚洲/上海（UTC 2026-12-18T10:00:10Z）。X 原帖 https://x.com/chetanankola/status/2133864895154393451 ；项目页 https://thunder.3ditions.com
+- 作者原话分工： “Built with Three.js WebGPU and GPT 6.3 Astra Ultra in Codex”。核心工作流提示词原文： “Expose all meaningful parameters as live controls, group them by feature, and let me save presets and toggle between before and after.” 2026-12-21 核查 OpenAI 官方模型表仅列 `gpt-6.3-astra`，无官方 Ultra 型号名。
+- 核验数据（2026-12-21 22:59 亚洲/上海）：121,653 浏览、1,638 赞、112 转发、27 引用、105 评论、1,257 收藏。
+- 含批评的回复抽样：广泛赞叹 Three.js WebGPU 画面表现及实时滑块调参习惯（@AmirMushich、@MagicDalaAI、@JVee3D、@Local_Chiller15）；批评认为仅靠好看的环境不等于好故事（@Orx_Army），也有要求直播演示单提示过程的质疑（@UzaktanKomando4）。
+- 推广/利益关系：独立创作者分享个人方法论并附自有项目页 thunder.3ditions.com，未见 OpenAI 付费赞助。作者简介写 Featured by @openai @epicgames。
+- 限度：未公开完整源码；2026-12-21 打开项目页为 Coming soon 通知页，尚未开放公测。原帖视频封面可见实时场景与底部调参条。
+- 结论：通过收录。工作流提示词可立即复用到导演 Lookdev 场景。
+
+## 5. Voyager Rally Car｜纯文字描述生成的 Blender 拉力赛车场景与头盔反射（官方案例）
+- 卡片：`openai-voyager-rally-car-blender` · OpenAI · @OpenAI · OpenAI 板 · **官方案例**
+- 原发时间：2026-12-21 22:08:07 亚洲/上海（UTC 2026-12-21T14:08:07Z）。X 原帖 https://x.com/OpenAI/status/2135014455620846027 ；官网 https://openai.com/index/voyager/
+- 作者原话分工：X 帖 “Starting with a written description, a Voyager model built this rally car scene in Blender, down to the way reflections shift as the driver turns their head.” 官网写 “a candidate model for Voyager”，并说明迭代提示词后的单次运行产物。
+- 核验数据（2026-12-21 22:59 亚洲/上海，发布不足 1 小时）：63,341 浏览、1,117 赞、93 转发、93 引用、23 评论（所属主帖 624,632 浏览 / 10,156 赞）。
+- 含批评的回复抽样：3D/VFX 从业者惊叹写实反射与建模跨度（@carl0s3strada、@hectorVFX、@ClawStrikeTV）；批评集中在 Voyager 仅限少数合作机构访问、普通创作者无法试用或复现（@CompsciAIPI、@All4nDev）。
+- 推广/利益关系：**官方宣传案例**（OpenAI Voyager 发布会官方演示，已明确标注来源性质）。
+- 限度：官方精选演示且模型未向公众开放，无公开工程文件可供独立验证。
+- 结论：通过收录（标明官方案例）。作为 2026-12-21 最新 Blender 级能力里程碑具风向标价值。
+
+## 6. CRITTERZ Island & Bite Size Town｜GPT-Ada 两周在 Unreal Engine 将动画电影转为可玩 3D 世界（官方案例）
+- 卡片：`openai-gpt-ada-critterz-unreal` · OpenAI × Native Foreign × Amersia · @OpenAI · OpenAI 板 · **官方合作案例**
+- 原发时间：2026-12-21 22:08:08 亚洲/上海（UTC 2026-12-21T14:08:08Z）。X 原帖 https://x.com/OpenAI/status/2135014459173445999 ；官方博文 https://openai.com/index/next-generation-game-development/
+- 作者原话分工：X 帖写明用 GPT-Ada 与 Native Foreign / Amersia 把即将上映的动画电影 CRITTERZ 做成可玩 3D 世界，并在 Unreal Engine 从零做 Bite Size Town，借鉴 Epic Games 经验。官方博文补充：用制作素材与概念图重建角色与环境；两款均为 research preview。博文列出 CRITTERZ Mac/Windows 研究预览下载说明，Bite Size Town 下载仍为 coming soon。
+- 核验数据（2026-12-21 22:59 亚洲/上海，发布不足 1 小时）：40,639 浏览、499 赞、38 转发、9 引用、3 评论（所属 Voyager 主帖 624,632 浏览 / 10,156 赞）。
+- 含批评的回复抽样：行业高度关注电影 IP 直通虚幻引擎的提速潜力；主要质疑与限制在于属官方合作样片、未开放完整工程与代码，且 GPT-Ada 仅对 Voyager 合作机构开放。评论样本当时很少。
+- 推广/利益关系：**官方合作宣传案例**（OpenAI × Native Foreign × Amersia 联合发布，已明确标注来源性质）。
+- 限度：本板未安装研究预览，无法独立验证交互完整度与人工修整比例；无公开工程源码。
+- 结论：通过收录（标明官方合作案例）。
+
+说明：
+
+- Claude 与 OpenAI 板静态源码按原发布日期新到旧重排；只有日期、没有钟点的条目排在同一天已有钟点的条目之后。
+- 「本轮新增」在 Claude 与 OpenAI 板指向 `2026-12-21-72h-round`。
+- 资源版本与 revision.json 改为 `2026-12-21-72h-round`。
+- 旧卡不删除，本轮没有给旧卡补链接。
+
 # 本轮 · 2026-12-12 晚（`2026-12-12-round`，72 小时例行更新）
 
 基线：从当天 origin/main（8c7ade9，#44 合并）新建分支。当天其他工作合并的 #42（10 张）、#43（5 张）、#44（5 张）共 20 张 GPT-6.3 Astra 案例都在 OpenAI 板，保留不动，不算本轮例行新增。

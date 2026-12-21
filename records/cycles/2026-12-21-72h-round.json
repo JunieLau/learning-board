@@ -1,0 +1,218 @@
+{
+  "cycle": "2026-12-21-72h-round",
+  "date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "routine": "每72小时更新 Learning Board（2026-12-21 晚间例行轮）",
+  "base": {
+    "branch_from": "origin/main",
+    "sha": "5394ede",
+    "note": "当天 #60 已在 OpenAI 板加入 6 张，保留不动，不计为本轮例行新增"
+  },
+  "previous_routine": {
+    "cycle": "2026-12-12-round",
+    "note": "上一轮 72 小时例行记录；其后至 12-21 的日更见各 cycles 文件"
+  },
+  "official_model_check": {
+    "checked_at": "2026-12-21 Asia/Shanghai",
+    "anthropic": {
+      "lineup": [
+        "Claude Fable 5.2",
+        "Claude Mythos 5.2",
+        "Claude Opus 5.5",
+        "Claude Sonnet 5.5",
+        "Claude Haiku 5.5"
+      ],
+      "absent": ["Claude Opus 5.6"],
+      "sources": [
+        "https://platform.claude.com/docs/en/models/overview",
+        "https://platform.claude.com/docs/en/models/mythos-5-2/overview"
+      ]
+    },
+    "openai": {
+      "flagship": "GPT-6.3 Astra",
+      "api_id": "gpt-6.3-astra",
+      "also_listed": [
+        "GPT-6.2 Astra / gpt-6.2-astra",
+        "GPT-6 Astra / gpt-6-astra",
+        "GPT-6.2 Sol",
+        "GPT-6 Luna"
+      ],
+      "voyager": "2026-12-21 公布 OpenAI Voyager 计划与早期访问模型 GPT-Ada，尚未作为公开 API 型号列入 gpt-6.3-astra 目录",
+      "note": "作者写的 Ultra / max 是推理或产品措辞，不是单独官方型号名",
+      "sources": [
+        "https://developers.openai.com/api/docs/models",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "https://developers.openai.com/api/docs/models/gpt-6.2-astra",
+        "https://developers.openai.com/api/docs/models/gpt-6-astra",
+        "https://openai.com/index/voyager/"
+      ]
+    }
+  },
+  "metrics_checked_at": "2026-12-21 22:59 Asia/Shanghai",
+  "board_counts_before_round": {
+    "claude": 89,
+    "openai": 117
+  },
+  "board_counts_after_round": {
+    "claude": 92,
+    "openai": 120
+  },
+  "new": {
+    "claude": [
+      "claude-xikhar-aaa-blender-rig",
+      "claude-egebese-realtime-video-relight",
+      "claude-crashterra-oneshot-fps"
+    ],
+    "openai": [
+      "openai-gpt-ada-critterz-unreal",
+      "openai-voyager-rally-car-blender",
+      "astra63-chetanankola-thunder-webgpu"
+    ]
+  },
+  "records": [
+    {
+      "id": "claude-xikhar-aaa-blender-rig",
+      "board": "claude",
+      "title": "AAA Game Demo｜Tripo 资产 + Fable 5.2 在 Blender 里绑定并驱动角色动画",
+      "author": "Shikhar @xikhar",
+      "original_published_at": "2026-12-08T10:33:22+08:00",
+      "source": "https://x.com/xikhar/status/2130128573747036616",
+      "image": "images/claude-xikhar-aaa-blender-rig/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2130127151689355264/img/7q7c5QsKrcIVS9xA.jpg",
+      "model": "Claude Fable 5.2（Blender 绑定与动画）+ Tripo H3.5 与 fal 其他模型 + Three.js",
+      "tutorial": null,
+      "tutorial_kind": "missing",
+      "prompt": "No publicly verified original prompt",
+      "metrics": {
+        "views": 70950,
+        "likes": 550,
+        "reposts": 25,
+        "quotes": 8,
+        "replies": 90,
+        "bookmarks": 286
+      },
+      "audit": "keep"
+    },
+    {
+      "id": "claude-crashterra-oneshot-fps",
+      "board": "claude",
+      "title": "CRASHTERRA｜零资产单提示纯代码 3D 第一人称射击与程序化配乐",
+      "author": "Chuck @iamchuck504",
+      "original_published_at": "2026-12-03T13:01:33+08:00",
+      "source": "https://x.com/iamchuck504/status/2128353925380080013",
+      "demo": "https://crashterra.vercel.app/",
+      "image": "images/claude-crashterra-oneshot-fps/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2128352672092741632/img/97GuvQJCZmEzHH82.jpg",
+      "model": "Claude Fable 5.2 总编排 + Claude Opus 5.5 + GPT-6.2 Astra；TypeScript + Three.js",
+      "tutorial": null,
+      "tutorial_kind": "missing",
+      "prompt": "No publicly verified original prompt",
+      "metrics": {
+        "views": 114846,
+        "likes": 426,
+        "reposts": 19,
+        "quotes": 5,
+        "replies": 17,
+        "bookmarks": 114
+      },
+      "audit": "keep"
+    },
+    {
+      "id": "claude-egebese-realtime-video-relight",
+      "board": "claude",
+      "title": "Real-Time Video Relighting｜不重绘单帧的实时视频重打光实验",
+      "author": "Ege Beşe @egebese",
+      "original_published_at": "2026-12-03T22:48:27+08:00",
+      "source": "https://x.com/egebese/status/2128501624524157120",
+      "image": "images/claude-egebese-realtime-video-relight/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2128500941712240640/img/kgIiqjCa1SDEGkU3.jpg",
+      "model": "Claude Fable 5.2 + Claude Opus 5.5 + Gemini 4 Neon；作者未细分三模型职责",
+      "tutorial": null,
+      "tutorial_kind": "missing",
+      "prompt": "No publicly verified original prompt",
+      "metrics": {
+        "views": 42914,
+        "likes": 439,
+        "reposts": 27,
+        "quotes": 11,
+        "replies": 28,
+        "bookmarks": 393
+      },
+      "audit": "keep"
+    },
+    {
+      "id": "astra63-chetanankola-thunder-webgpu",
+      "board": "openai",
+      "title": "Thunder Passage｜Three.js WebGPU 实时光影场景与「同步生成调参面板」工作流",
+      "author": "Chetan Ankola @chetanankola",
+      "original_published_at": "2026-12-18T18:00:10+08:00",
+      "source": "https://x.com/chetanankola/status/2133864895154393451",
+      "project_page": "https://thunder.3ditions.com",
+      "image": "images/astra63-chetanankola-thunder-webgpu/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2133856334357622784/img/mH06a3mR5av8ehO3.jpg",
+      "model": "GPT-6.3 Astra（作者写 GPT 6.3 Astra Ultra in Codex；官方 ID gpt-6.3-astra）+ Three.js WebGPU",
+      "tutorial": "https://x.com/chetanankola/status/2133864895154393451",
+      "tutorial_kind": "notes",
+      "prompt": "Expose all meaningful parameters as live controls, group them by feature, and let me save presets and toggle between before and after.",
+      "metrics": {
+        "views": 121653,
+        "likes": 1638,
+        "reposts": 112,
+        "quotes": 27,
+        "replies": 105,
+        "bookmarks": 1257
+      },
+      "audit": "keep"
+    },
+    {
+      "id": "openai-voyager-rally-car-blender",
+      "board": "openai",
+      "title": "Voyager Rally Car｜纯文字描述生成的 Blender 拉力赛车场景与头盔反射（官方案例）",
+      "author": "OpenAI @OpenAI",
+      "source_nature": "官方案例",
+      "original_published_at": "2026-12-21T22:08:07+08:00",
+      "source": "https://x.com/OpenAI/status/2135014455620846027",
+      "official_page": "https://openai.com/index/voyager/",
+      "image": "images/openai-voyager-rally-car-blender/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2135011436892196864/img/aixrjHZXRd40k2Xl.jpg",
+      "model": "OpenAI Voyager / GPT-Ada（早期研究合作，非公开 gpt-6.3-astra）+ Blender",
+      "tutorial": "https://openai.com/index/voyager/",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt",
+      "metrics": {
+        "views": 63341,
+        "likes": 1117,
+        "reposts": 93,
+        "quotes": 93,
+        "replies": 23
+      },
+      "audit": "keep"
+    },
+    {
+      "id": "openai-gpt-ada-critterz-unreal",
+      "board": "openai",
+      "title": "CRITTERZ Island & Bite Size Town｜GPT-Ada 两周在 Unreal Engine 将动画电影转为可玩 3D 世界（官方案例）",
+      "author": "OpenAI × Native Foreign × Amersia @OpenAI",
+      "source_nature": "官方合作案例",
+      "original_published_at": "2026-12-21T22:08:08+08:00",
+      "source": "https://x.com/OpenAI/status/2135014459173445999",
+      "official_article": "https://openai.com/index/next-generation-game-development/",
+      "image": "images/openai-gpt-ada-critterz-unreal/preview.webp",
+      "preview_source": "https://pbs.twimg.com/amplify_video_thumb/2135011664164700161/img/rpS4P5ZkgXU67w6s.jpg",
+      "model": "GPT-Ada + Unreal Engine",
+      "tutorial": "https://openai.com/index/next-generation-game-development/",
+      "tutorial_kind": "making",
+      "prompt": "No publicly verified original prompt",
+      "metrics": {
+        "views": 40639,
+        "likes": 499,
+        "reposts": 38,
+        "quotes": 9,
+        "replies": 3
+      },
+      "audit": "keep"
+    }
+  ],
+  "layout": "响应式目录，桌面每行 4 张；Claude 与 OpenAI 板按原发布日期新到旧重排；本轮新增指向 2026-12-21-72h-round；资源版本与 revision.json 同步",
+  "previews": "六张都用原帖视频官方封面，JPEG 下载后转为本地 preview.webp，并检查非空、可解码、非近黑"
+}
