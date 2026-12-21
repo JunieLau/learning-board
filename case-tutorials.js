@@ -2,6 +2,12 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-open-house-tour": ["making", "https://www.reddit.com/r/ChatGPT/comments/1ypib7j/i_spent_the_last_week_trying_to_achieve/", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
+  "astra-fourways-vehicle-lod": ["making", "https://www.reddit.com/r/codex/comments/1yphq8g/codex_spent_over_6_hours_rebuilding_45_vehicles/", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
+  "astra-official-whats-new-animation": ["related", "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra/", "官方模型资料，非本片教程", "Official model docs, not a project guide"],
+  "astra-mirai-bay-fishing": ["making", "https://nitter.cf/Diesol/status/2133114034526568767", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
+  "astra-truck-boys-js": ["making", "https://www.reddit.com/r/ChatGPT/comments/1yl0wdc/i_used_gpt63_astra_to_turn_my_old_grocery_store/", "作者制作复盘（部分流程）", "Creator notes (partial workflow)"],
+  "astra-fal-sky-circuit": ["tutorial", "https://www.youtube.com/watch?v=9Po8TjqUbg8&t=80s", "作者分段制作教程", "Creator’s chaptered walkthrough"],
   "astra-after-rain-unity": ["making","https://github.com/keijiro/astra-cp-street/blob/main/README.md#how-the-scene-took-shape","作者制作说明","Creator workflow"],
   "astra-mercury-lane-night-market": ["making","https://github.com/highsierralabs/Cyberpunk_alleyway_market/blob/main/docs/BUILD.md","作者制作说明","Creator workflow"],
   "astra-tripo-rider-loop": ["tutorial","https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models#walkthrough-rigging-and-animating-a-3d-rider-with-gpt-6-3-astra-and-tripo","原始资料与操作说明","Primary reference and workflow"],
