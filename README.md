@@ -1,5 +1,6 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-21：只更新 OpenAI 栏。新增 6 个案例，含 Open House、Fourways、Mirai Bay 和《Truck Boys》；有制作资料的按作者复盘、教程或第三方复做分别标注，未核到原词不补写。
 2026-12-20：只更新 OpenAI 栏；新增 6 张案例，Unity 雨后街区和东京晴空塔有作者原始提示词。
 
 2026-12-19：OpenAI 6 个、Claude 2 个、Gemini 3 个、高斯泼溅 2 个、AI 安全 0 个；PICO 补 CLI 和大陆发布原文，融资页补 Fly Media 早期轮次。其余无可核增量。
