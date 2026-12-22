@@ -1,3 +1,81 @@
+# 本轮 · 2026-12-18（`2026-12-18-round`，72 小时例行更新）
+
+基线：从当天 origin/main 新建分支。当天已合并的 PR #56（`2026-12-18-friday`）五张 OpenAI 案例保留，不算本轮例行新增。不改 CNAME、GitHub Pages，不删旧卡，不改 localStorage 已学键。
+
+官方型号核对：2026-12-18（亚洲/上海）。Anthropic 模型文档（docs.anthropic.com）在列 Claude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5，没有公开 Opus 5.6。OpenAI（platform.openai.com）在列 GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6 Luna。
+
+新收 6 张。与 12 月 19 日至 22 日已合并的更新合在一起后，OpenAI 为 124 张，Claude 为 92 张。Gemini、高斯泼溅、PICO、Seedance、AI 安全、融资与 FBRC 上已在 main 的改动保留。Claude 与 OpenAI 的静态顺序按 `data-published` 从新到旧重排（未知日期在最后），与页面脚本的排序一致；旧卡正文未改。六张封面都是原作视频封面，已下载为 `images/<id>/preview.webp` 并看过画面。
+
+## OpenAI
+
+### STRADA · Passo Sera · `astra63-strada-passo-sera`
+
+Leon Lin（@LexnLin）。原帖 <https://x.com/LexnLin/status/2132279413462974506>。试玩 <https://strada-passo-sera.lexn8.chatgpt.site/>。源码 <https://github.com/Leonxlnx/Strada>。
+
+1. 原发时间：2026-12-14 09:00:02（亚洲/上海；2026-12-14T01:00:02Z）。
+2. 作者原话里的做法与工具分工：GPT-6.3 Astra (Persistent) + Three.js + Blender，48 小时含渲染。24 公里意大利风貌路段、流式分段加载、实时碰撞与程序化引擎声效，仓库已开源。碰撞、内饰和 UI 仍在迭代。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。原帖 942 赞 / 64 转发 / 66 回复 / 19 引用 / 588 收藏 / 66,435 浏览。另被 @BrokeAIDev 等二次传播至约 21.6 万浏览，并引出社区衍生作品 Tideline。
+4. 含批评的回复抽样：@LivingInHarmony、@Ak47mNFT 称驾驶氛围 “meditative”。@samloufrani 建议优化转向比；二创帖下 @GoodKingSolomon、@NormikCzajka 认为可玩性与操控仍有差距。
+5. 推广/付费/利益关系：paid_partnership 为 false。非官方独立作者（高中生）。
+6. 仍成立的旧限度与结论：未实际复跑源码。结论：保留（keep）。暂未找到逐步教程；仓库与试玩页已链上。
+
+### Unreal Engine 5.8 极端天气生存切片 · `astra63-ue58-weather-survival`
+
+Alex Vainshtein（@Alex_Vainshtein）。原帖 <https://x.com/Alex_Vainshtein/status/2132888147079901527>。
+
+1. 原发时间：2026-12-16 01:18:56（亚洲/上海；2026-12-15T17:18:56Z）。
+2. 作者原话里的做法与工具分工：GPT-6.3 Astra 经 Codex 原生多会话协同，30 个 worker、9 小时 39 分、15.4 亿 tokens、约 $862 API 等价成本，直接操作本地 Unreal Engine 5.8 与 Blender，做出龙卷风/极端天气开放世界生存切片。作者说明只是本地测试构建。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。594 赞 / 37 转发 / 45 回复 / 5 引用 / 261 收藏 / 30,982 浏览。
+4. 含批评的回复抽样：@StankyDewkie、@ZihanTech 惊叹单人约 10 小时的环境氛围。@Oswaldo21992 调侃 “PS4 gameplay”；@DillAR93 追问玩法机制与发行计划。
+5. 推广/付费/利益关系：paid_partnership 为 false。独立压力测试者。
+6. 仍成立的旧限度与结论：只有视频切片，没有公开工程或可玩包，未核实完整游戏循环。结论：保留（keep）。暂未找到公开教程。
+
+### Squeeze Club Hero · `astra63-squeeze-club-hero`
+
+Sourasith（@titepommee，DesignCode）。原帖 <https://x.com/titepommee/status/2132871345281126519>。源码 <https://github.com/madebysourasith-sudo/squeeze-club-hero>。
+
+1. 原发时间：2026-12-16 00:12:10（亚洲/上海；2026-12-15T16:12:10Z）。
+2. 作者原话里的做法与工具分工：GPT-6.3 Astra + Three.js，从单条简洁提示词起步。可倾斜 3D 汽水罐、拨动水珠，或摇晃浏览器窗口直到罐子爆开。前端已开源。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。229 赞 / 16 转发 / 22 回复 / 2 引用 / 192 收藏 / 12,483 浏览。
+4. 含批评的回复抽样：@SpeQx、@Jinh42322 称交互 “delightfully chaotic”，认为强于常见 AI 静态样机。@smnaymurrahman 指出若做真实商业落地页，要照顾中端手机加载，并给动效做无障碍回退。
+5. 推广/付费/利益关系：paid_partnership 为 false。作者简介隶属 DesignCode，已在卡面披露。
+6. 仍成立的旧限度与结论：未本地复跑。移动端性能与无障碍降级未另测。结论：保留（keep）。
+
+### Urban Skate · `astra63-urban-skate-spline`
+
+Joseph Azar（@parazar，Creative Coder @splinetool）。原帖 <https://x.com/parazar/status/2132853978975371287>。技能仓库 <https://github.com/josazar/skill-endless-scene>。
+
+1. 原发时间：2026-12-15 23:03:09（亚洲/上海；2026-12-15T15:03:09Z）。
+2. 作者原话里的做法与工具分工：GPT-6.3 Astra + Spline，Orchestrator Agent 编排，每项任务独立会话，避免上下文污染，并开源 skill-endless-scene。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。100 赞 / 11 转发 / 9 回复 / 3 引用 / 66 收藏 / 10,067 浏览。
+4. 含批评的回复抽样：@MindctlAI、@bishrulhaq、@DannyLimanseta 称赞单任务单会话和开源技能。@Team_Echo_Dev 直言更像奇幻游戏，而不是真实滑板。
+5. 推广/付费/利益关系：原帖 paid_partnership 为 false。作者在 Spline 任职，与所用工具有直接利益关联，已披露。
+6. 仍成立的旧限度与结论：视觉原型，真实滑板手感有限。结论：保留（keep）。
+
+## Claude
+
+### 《海底两万里》3D 浏览器游戏 · `claude-20000-leagues-3d` · 型号存疑
+
+Rion Wu（@rionaifantasy）。原帖 <https://x.com/rionaifantasy/status/2133578382357168607>。试玩 <https://20000leagues.rionwu.com/>。卡面徽章以「型号存疑」开头，并写明作者称 Opus 5.6 (early access)，而 2026-12-18 的 Anthropic 官方表只有 Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5。`data-model-claim="unverified"`，`data-audit="keep-model-disputed"`。型号条用既有的 uncertain 样式。跨模型项目只在 Claude 板留这一条记录。
+
+1. 原发时间：2026-12-17 23:01:40（亚洲/上海；2026-12-17T15:01:40Z）。
+2. 作者原话里的做法与工具分工：作者自称 Opus 5.6 (early access)，并混用 GPT-6.3 Astra、Gemini 4 Neon（代码/协同）、Tripo API（约 $50、83 个核心模型、171 次运行）、Nano Banana 3 / GPT Image、Blender、Three.js。17 天单人，6 章节、10 场 Boss、14 首管弦、185 句配音。官方表无 Opus 5.6，也没有提交署名可改写型号，故不改写成已核型号。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。100 赞 / 11 转发 / 42 回复 / 17 引用 / 37 收藏 / 21,294 浏览。
+4. 含批评的回复抽样：@heypeld、@SusanPorte43223、@MainCaseZ 惊叹体量与配乐。作者本人说画质还差一些。Opus 5.6 没有官方型号表背书。
+5. 推广/付费/利益关系：原帖无 paid_partnership。回复里附 @Tripoai 邀请码 UFBE5DXRF6（首充 9 折返佣），已披露。
+6. 仍成立的旧限度与结论：型号存疑、有 Tripo 推广关系、源码尚未开源（作者称近期会开源流程）。学习价值达标，按 2026-11-25 规则标「型号存疑」收录。结论：保留（keep，型号存疑）。暂未找到公开教程。
+
+### The Serenity of a Fleeting Moment · `claude-pixel-splats-wind`
+
+Dmitri（@dmitri_builds）。原帖 <https://x.com/dmitri_builds/status/2131387445669187875>。
+
+1. 原发时间：2026-12-11 21:55:40（亚洲/上海；2026-12-11T13:55:40Z）。
+2. 作者原话里的做法与工具分工：Claude Code（具体版本未披露）与 Codex 写 Three.js 像素泼溅和 3D 检查器，Gemini 做美术，ElevenLabs 把笔触映射成风声。不补写成某一已核 Claude 型号。
+3. 当日数据及核验时间：2026-12-18（亚洲/上海）。171 赞 / 18 转发 / 7 回复 / 1 引用 / 82 收藏 / 18,772 浏览。
+4. 含批评的回复抽样：@isanyonether、@vidar_0208、@lichanglong6、@Moonbowow 赞赏笔触带动风声。回复只有 7 条，没有形成对画面的具体否定；样本小是限度。
+5. 推广/付费/利益关系：paid_partnership 为 false。独立个人创作。
+6. 仍成立的旧限度与结论：未披露具体 Claude 版本，无公开源码或试玩，只有视频。结论：保留（keep）。暂未找到公开教程。
+
 # 本轮 · 2026-12-12 晚（`2026-12-12-round`，72 小时例行更新）
 
 基线：从当天 origin/main（8c7ade9，#44 合并）新建分支。当天其他工作合并的 #42（10 张）、#43（5 张）、#44（5 张）共 20 张 GPT-6.3 Astra 案例都在 OpenAI 板，保留不动，不算本轮例行新增。
