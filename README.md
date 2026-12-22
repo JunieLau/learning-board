@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-22：ai-safety 1 张，claude 1 张，gemini 1 张，gsplat 1 张，openai 3 张。可用原始提示词与官方制作说明分列。
+
 2026-12-21：只更新 OpenAI 栏。新增 6 个案例，含 Open House、Fourways、Mirai Bay 和《Truck Boys》；有制作资料的按作者复盘、教程或第三方复做分别标注，未核到原词不补写。
 2026-12-20：只更新 OpenAI 栏；新增 6 张案例，Unity 雨后街区和东京晴空塔有作者原始提示词。
 

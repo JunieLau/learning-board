@@ -4,7 +4,7 @@
 
 官方型号核对：2026-12-18（亚洲/上海）。Anthropic 模型文档（docs.anthropic.com）在列 Claude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5，没有公开 Opus 5.6。OpenAI（platform.openai.com）在列 GPT-6.3 Astra、GPT-6.2 Astra、GPT-6.2 Sol、GPT-6 Luna。
 
-新收 6 张。与 12 月 19 日至 21 日已合并的更新合在一起后，OpenAI 为 121 张，Claude 为 91 张。Gemini、高斯泼溅、PICO、Seedance、AI 安全、融资与 FBRC 上已在 main 的改动保留。Claude 与 OpenAI 的静态顺序按 `data-published` 从新到旧重排（未知日期在最后），与页面脚本的排序一致；旧卡正文未改。六张封面都是原作视频封面，已下载为 `images/<id>/preview.webp` 并看过画面。
+新收 6 张。与 12 月 19 日至 22 日已合并的更新合在一起后，OpenAI 为 124 张，Claude 为 92 张。Gemini、高斯泼溅、PICO、Seedance、AI 安全、融资与 FBRC 上已在 main 的改动保留。Claude 与 OpenAI 的静态顺序按 `data-published` 从新到旧重排（未知日期在最后），与页面脚本的排序一致；旧卡正文未改。六张封面都是原作视频封面，已下载为 `images/<id>/preview.webp` 并看过画面。
 
 ## OpenAI
 
