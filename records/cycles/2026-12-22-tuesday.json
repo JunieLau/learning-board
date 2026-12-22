@@ -1,0 +1,180 @@
+{
+  "cycle": "2026-12-22-tuesday",
+  "counts": {
+    "ai-safety": 1,
+    "claude": 1,
+    "gemini": 1,
+    "gsplat": 1,
+    "openai": 3
+  },
+  "cases": [
+    {
+      "id": "ada-critterz-island",
+      "board": "openai",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game",
+          "官方预览与下载",
+          "Official preview and downloads"
+        ],
+        [
+          "https://openai.com/index/next-generation-game-development/",
+          "官方制作拆解",
+          "Official production breakdown"
+        ]
+      ],
+      "image": "https://cdn.openai.com/ctf-cdn/86171526-9d1e-4a03-b9ec-04ba2f110df8/2c4f55e5-d4ae-4f9e-97c3-9eb4c22f615a.webp",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game",
+        "官方制作拆解",
+        "Official production breakdown"
+      ]
+    },
+    {
+      "id": "ada-bite-size-town",
+      "board": "openai",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine",
+          "官方影片、制作与下载",
+          "Official footage, process and downloads"
+        ]
+      ],
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?fm=webp&q=50&w=1200",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine",
+        "官方 Unreal 制作拆解",
+        "Official Unreal production notes"
+      ]
+    },
+    {
+      "id": "astra-rushline-k2s",
+      "board": "openai",
+      "date": "2026-12-19",
+      "links": [
+        [
+          "https://rushline-8zv.pages.dev/",
+          "浏览器打开 Rushline",
+          "Open Rushline in a browser"
+        ],
+        [
+          "https://x.com/k2sbhai/status/2134241284818940232",
+          "原帖",
+          "Original post"
+        ],
+        [
+          "https://github.com/k2s1/rushline",
+          "项目源码",
+          "Project source"
+        ]
+      ],
+      "image": "https://forwhatai.com/usecase-media/build-rushline-a-modular-3d-arcade-racing-game-from-one-prompt.webp",
+      "tutorial": [
+        "code",
+        "https://github.com/k2s1/rushline",
+        "作者源码与模块说明",
+        "Creator source and module notes"
+      ]
+    },
+    {
+      "id": "gemini-pelican-ride-helium",
+      "board": "gemini",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://avaterxxx.github.io/pelican-ride-3d-hub/gemini-helium/",
+          "试玩 Helium 版",
+          "Play the Helium build"
+        ],
+        [
+          "https://avaterxxx.github.io/pelican-ride-3d-hub/",
+          "对照版本",
+          "Compare builds"
+        ],
+        [
+          "https://github.com/AvaterXXX/pelican-ride-3d-hub",
+          "作者仓库",
+          "Creator repository"
+        ]
+      ],
+      "image": "https://raw.githubusercontent.com/AvaterXXX/pelican-ride-3d-hub/main/shots/gemini-helium.jpg",
+      "tutorial": [
+        "code",
+        "https://github.com/AvaterXXX/pelican-ride-3d-hub",
+        "可比较源码与制作记录",
+        "Comparison source and build notes"
+      ]
+    },
+    {
+      "id": "claude-noplan-blender-monster",
+      "board": "claude",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://www.reddit.com/r/ClaudeGameDev/comments/1yqivwh/opus_56_built_a_rigged_horror_monster_with_9/",
+          "作者复盘与动作画面",
+          "Creator notes and animation frames"
+        ]
+      ],
+      "image": "https://i.redd.it/siz0x6oqgz8i1.jpeg",
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/ClaudeGameDev/comments/1yqivwh/opus_56_built_a_rigged_horror_monster_with_9/",
+        "作者流程与穿模检查",
+        "Creator workflow and clipping checks"
+      ]
+    },
+    {
+      "id": "gsplat-mote",
+      "board": "gsplat",
+      "date": "2026-12-20",
+      "links": [
+        [
+          "https://mote.gs",
+          "桌面浏览器体验",
+          "Desktop browser experience"
+        ],
+        [
+          "https://github.com/3merillon/mote",
+          "源码、运行条件及原理",
+          "Source, requirements and method"
+        ],
+        [
+          "https://x.com/3merillon/status/2134350463088853272",
+          "作者发布",
+          "Creator announcement"
+        ]
+      ],
+      "image": "https://raw.githubusercontent.com/3merillon/mote/main/assets/media/dusk.jpg",
+      "tutorial": [
+        "code",
+        "https://github.com/3merillon/mote",
+        "作者源码与原理",
+        "Creator source and technical notes"
+      ]
+    },
+    {
+      "id": "anthropic-aligning-claude-dec26",
+      "board": "ai-safety",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://www.anthropic.com/research/aligning-claude",
+          "阅读原文与两份研究报告",
+          "Read the original and its two reports"
+        ]
+      ],
+      "image": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg?fit=max&fm=webp&q=70&w=1200",
+      "tutorial": [
+        "reading",
+        "https://www.anthropic.com/research/aligning-claude",
+        "原文与报告入口",
+        "Original research and reports"
+      ]
+    }
+  ]
+}
