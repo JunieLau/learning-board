@@ -1,0 +1,150 @@
+{
+  "cycle": "2026-12-23-wednesday",
+  "counts": {
+    "openai": 6
+  },
+  "cases": [
+    {
+      "id": "astra-forest-asset-library",
+      "board": "openai",
+      "date": "2026-12-21",
+      "links": [
+        [
+          "https://www.reddit.com/r/OpenAI/comments/1yq4110/astra_63_is_insane_with_blender/",
+          "原帖、制作说明与工程链接",
+          "Original post, notes and project links"
+        ]
+      ],
+      "image": "https://i.redd.it/ostr7k3f6w8i1.jpeg",
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/OpenAI/comments/1yq4110/astra_63_is_insane_with_blender/",
+        "作者制作复盘与答疑",
+        "Creator workflow and Q&A"
+      ],
+      "source": "https://www.reddit.com/r/OpenAI/comments/1yq4110/astra_63_is_insane_with_blender/",
+      "notes": "先锁定一个成功的参考资产，再为新资产设定质量基线和时间预算。作者称单体一般约 2 小时，Claude 协助绑定，Claude 与 Gemini 分别提供状态调用与函数查询工具；外部 CC0 材质及背景资产有使用，非全程零资产。首发仅静帧，森林动画仍在制作。Reddit 搜索快照 12/23 上海：315 票，非播放数。作者提供了部分 .blend 链接，未下载验证。"
+    },
+    {
+      "id": "astra-sunward-maxblade",
+      "board": "openai",
+      "date": "2026-12-20",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=3MkVuY-VcM0",
+          "观看制作与试玩录像",
+          "Watch the build and playtest footage"
+        ]
+      ],
+      "image": "https://i.ytimg.com/vi/3MkVuY-VcM0/maxresdefault.jpg",
+      "tutorial": [
+        "tutorial",
+        "https://www.youtube.com/watch?v=3MkVuY-VcM0&t=164s",
+        "作者分段制作复盘",
+        "Creator’s chaptered walkthrough"
+      ],
+      "source": "https://www.youtube.com/watch?v=3MkVuY-VcM0",
+      "notes": "重点看 2:44 角色、4:13 动作、7:12 两种提示方法、8:59 试玩回馈。24 小时挑战以已有原型为起点，不是从零完成；800M tokens 是含重复上下文的估算总量。Higgsfield 赞助及推广佣金已披露。仅核到作者演示，未核到公开试玩下载或完整原词。12/23 上海检索快照 63,323 次观看、1,100 赞。"
+    },
+    {
+      "id": "astra-nightshoal-ocean",
+      "board": "openai",
+      "date": "2026-12-20",
+      "links": [
+        [
+          "https://www.reddit.com/r/codex/comments/1ypldyr/astra_63_did_a_complete_graphical_overhaul_of/",
+          "新版演示与作者原帖",
+          "New graphics footage and original post"
+        ],
+        [
+          "https://profactor.itch.io/nightshoal",
+          "旧版桌面试玩下载页",
+          "Older desktop demo download page"
+        ]
+      ],
+      "image": "https://img.itch.zone/aW1nLzMxODA3NzU0LnBuZw==/original/0wVfpw.png",
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/codex/comments/1ypldyr/astra_63_did_a_complete_graphical_overhaul_of/",
+        "作者新版美术与海面调参复盘",
+        "Creator notes on art direction and ocean controls"
+      ],
+      "source": "https://www.reddit.com/r/codex/comments/1ypldyr/astra_63_did_a_complete_graphical_overhaul_of/",
+      "notes": "作者称单独让 Persistent mode 打磨海洋约 20 小时，仍待修正；天气与时段采用不同表现。重点是人类审美选择与可编辑研发工具，不是自动生成整个游戏。itch.io 现有桌面下载仍是 11 月旧版，12 月新版未确认发布。封面来自该旧版项目页，只代表项目，不是新海面的证据。Reddit 检索快照 12/23：562 票，非播放数。"
+    },
+    {
+      "id": "astra-moon-whale-roblox",
+      "board": "openai",
+      "date": "2026-12-19",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=rxr55_5-3KA",
+          "观看游戏制作与试玩",
+          "Watch build and gameplay"
+        ]
+      ],
+      "image": "https://i.ytimg.com/vi/rxr55_5-3KA/maxresdefault.jpg",
+      "tutorial": [
+        "tutorial",
+        "https://www.youtube.com/watch?v=rxr55_5-3KA&t=34s",
+        "作者任务、技能与试玩复盘",
+        "Creator brief, skills and playtest walkthrough"
+      ],
+      "source": "https://www.youtube.com/watch?v=rxr55_5-3KA",
+      "notes": "0:34 展示作者任务与两项技能，1:33 查看 Blender，2:40 首次进入，11:25 摄影探索。作者称开放玩法由 12 小时持续开发生成。原视频展示提示词但未核到可直接复制的全文；Telegram 源码与实际 Roblox 试玩链接未验证，不视为公开可玩。12/23 上海检索快照 2,910 观看、112 赞。"
+    },
+    {
+      "id": "astra-little-sun-film",
+      "board": "openai",
+      "date": "2026-12-19",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=Ef3t06hFCOo",
+          "观看视口与制作复盘",
+          "Watch viewport review and breakdown"
+        ]
+      ],
+      "image": "https://i.ytimg.com/vi/Ef3t06hFCOo/maxresdefault.jpg",
+      "tutorial": [
+        "making",
+        "https://www.youtube.com/watch?v=Ef3t06hFCOo&t=25s",
+        "作者逐段动画复盘",
+        "Creator’s shot-by-shot review"
+      ],
+      "source": "https://www.youtube.com/watch?v=Ef3t06hFCOo",
+      "notes": "重点是找出动画失败：1:51 漂浮布料、2:22 手、3:54 行走与物理。作者同样披露 ElevenLabs 对白，不等于 Astra 单独完成全部声音。公开视频为作者评测及视口片段，不是已核的三分钟独立成片下载。0:25 显示原始任务但未核到逐字文本。12/23 上海检索快照 32 观看、2 赞，作为低传播的制作复盘收录。"
+    },
+    {
+      "id": "astra-ravine-express",
+      "board": "openai",
+      "date": "2026-12-18",
+      "links": [
+        [
+          "https://github.com/dilemma017/ai-demos/releases/tag/ravine-express",
+          "成片下载及版本",
+          "Film download and release"
+        ],
+        [
+          "https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express",
+          "作者源码与制作流程",
+          "Creator source and pipeline"
+        ]
+      ],
+      "image": "https://raw.githubusercontent.com/dilemma017/ai-demos/main/demos/ravine-express/preview.jpg",
+      "tutorial": [
+        "code",
+        "https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express#inside-the-flight",
+        "原作者源码和渲染流程",
+        "Creator source and render workflow"
+      ],
+      "source": "https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express",
+      "notes": "作者给出 0:03 机后跟拍、约 0:07 水幕和固定飞行路径，分别修改 camera.js 和 scene.js；先渲染六张测试静帧，再渲染 840 帧。作者发布 4K60 MP4、校验说明、匈牙利语原 brief（删去私人信息和本地配置）及英语译文。非可操控游戏；未下载整片重渲染，未核传播量。"
+    }
+  ],
+  "excluded": [
+    "XCM Ink 已收录；不重复。",
+    "Pyramids：Reddit 原片封面下载 403；未用无关图片补位。",
+    "NVMe：仅短提示及成品图、传播较低，未优先。"
+  ],
+  "date_checked": "2026-12-23 Asia/Shanghai"
+}
