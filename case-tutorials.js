@@ -2,6 +2,13 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+  "astra-forest-asset-library": ["making", "https://www.reddit.com/r/OpenAI/comments/1yq4110/astra_63_is_insane_with_blender/", "作者制作复盘与答疑", "Creator workflow and Q&A"],
+  "astra-sunward-maxblade": ["tutorial", "https://www.youtube.com/watch?v=3MkVuY-VcM0&t=164s", "作者分段制作复盘", "Creator’s chaptered walkthrough"],
+  "astra-nightshoal-ocean": ["making", "https://www.reddit.com/r/codex/comments/1ypldyr/astra_63_did_a_complete_graphical_overhaul_of/", "作者新版美术与海面调参复盘", "Creator notes on art direction and ocean controls"],
+  "astra-moon-whale-roblox": ["tutorial", "https://www.youtube.com/watch?v=rxr55_5-3KA&t=34s", "作者任务、技能与试玩复盘", "Creator brief, skills and playtest walkthrough"],
+  "astra-little-sun-film": ["making", "https://www.youtube.com/watch?v=Ef3t06hFCOo&t=25s", "作者逐段动画复盘", "Creator’s shot-by-shot review"],
+  "astra-ravine-express": ["code", "https://github.com/dilemma017/ai-demos/tree/main/demos/ravine-express#inside-the-flight", "原作者源码和渲染流程", "Creator source and render workflow"],
+
   "ada-critterz-island": ["making","https://openai.com/index/next-generation-game-development/#bringing-an-animation-to-life-as-a-game","官方制作拆解","Official production breakdown"],
   "ada-bite-size-town": ["making","https://openai.com/index/next-generation-game-development/#building-an-original-game-in-unreal-engine","官方 Unreal 制作拆解","Official Unreal production notes"],
   "astra-rushline-k2s": ["code","https://github.com/k2s1/rushline","作者源码与模块说明","Creator source and module notes"],

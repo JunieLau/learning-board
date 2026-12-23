@@ -532,3 +532,8 @@ Junie 2026-11-27 提出加一个「高斯泼溅版」，并甩来一条小红书
 - Escapement 的首发帖：根据回复内容判断是这一件，原帖里的短链本轮没有展开。
 - Rourke 的评论数从 11-22 的 45 条降到 28 条，原因不明。
 - apimodels 两张、varg、growthengine、Ayushman 博客：网页没有任何公开数据。
+
+
+### 2026-12-23 OpenAI 日更
+
+仅核查 OpenAI；新收六项。来源、图源、真实日期、模型披露、数据口径详见 records/cycles/2026-12-23-wednesday.json。XCM Ink 去重；Pyramids 封面 403，不凑数。

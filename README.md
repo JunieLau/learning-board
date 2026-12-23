@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-23：周三仅 OpenAI 栏新增 6 张；Sunward、Nightshoal、Moon Whale、The Little Sun、森林动物与 Ravine Express。Ravine 有作者公开源代码、原 brief 与译文；其他没有经核实的可复制原词，制作复盘单列。
+
 2026-12-22：ai-safety 1 张，claude 1 张，gemini 1 张，gsplat 1 张，openai 3 张。可用原始提示词与官方制作说明分列。
 
 2026-12-21：只更新 OpenAI 栏。新增 6 个案例，含 Open House、Fourways、Mirai Bay 和《Truck Boys》；有制作资料的按作者复盘、教程或第三方复做分别标注，未核到原词不补写。
