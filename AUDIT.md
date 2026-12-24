@@ -1,3 +1,80 @@
+# 本轮 · 2026-12-24 晚（`2026-12-24-72h-round`，72 小时例行更新）
+
+基线：从当天 origin/main（25b44ab，#67 合并）新建分支。当天稍早 #67 的周四日常更新已在板上，保留不动，不算本轮例行新增。旧卡不删除、不改写卡面正文、日期、ID 与已学 localStorage 键，只按原发布日期重排。
+
+官方型号核对：2026-12-24（亚洲/上海）。Anthropic 模型总览列 Claude Fable 5.2、Claude Opus 5.6、Claude Sonnet 5.6、Claude Haiku 5.5。OpenAI 模型索引旗舰为 GPT-6.3 Astra，并列 GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna（另仍列此前 GPT-6.2 Astra）。
+
+检索与核验：互动数据按任务给定快照，核验时间 2026-12-24 23:05–23:07（亚洲/上海）。预览均从指定封面转为本地 `preview.webp`，非空、可解码、画面有效。
+
+新收 6 张：Claude 板 98→101，OpenAI 板 131→134。Gemini、高斯泼溅、PICO、Seedance、AI 安全不变。
+
+## 1. 《The World Through the Eyes of a Squirrel》纯代码松鼠第一人称 3D 短片
+- 卡片：`opus56-squirrel-pov` · Daniel Zambrini · @DanielZambrini · Claude 板
+- 原发时间：2026-12-22 20:31（Asia/Shanghai） / 2026-12-22T12:31:36Z。X 原帖 https://x.com/DanielZambrini/status/2135352552531108343
+- 作者原话做法与工具分工：作者称单提示词驱动 Claude Opus 5.6 写出 2,479 行 Python（28 个 Blender 脚本），无 AI 视频生成、无下载 3D 素材、无照片、无预录音频，在 MacBook Pro 本地渲染 900 帧 1080p 30FPS。
+- 当日数据及核验时间：794,228 浏览、8,419 赞、507 转发、158 引用、406 回复、5,576 收藏（核验于 2026-12-24 23:07 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @Jackaback123 受启发复现蜂鸟 POV、大量网友赞叹纯代码毛发与视角；质疑与批评包括部分网友怀疑并非纯代码（作者后续开源回应）、@Shakey_Ape 质疑不可能仅凭一句极简提示词零迭代完成，以及成本耗时偏高（作者回复称约 10 小时、估算约 $200 API 等值）。
+- 推广/付费/利益关系：独立创作者实测，原帖无商业推广（作者次日测试云渲染时曾向 Voyager 申请额度，与本原帖独立）。
+- 仍成立的旧限度：未在本机复跑 28 个 Blender 脚本，未核对单次提示词是否包含隐含系统指令或人工纠错。
+- 结论：通过收录（高传播、强开源价值、导演视角镜头语言极具参考性）。
+
+## 2. Claude 3D Builds（可物理仿真的 3D 机械玩具与实体制作）
+- 卡片：`claude-3d-builds-beta` · Anthropic / Claude · @claudeai · Claude 板 · **官方发布**
+- 原发时间：2026-12-23 06:08（Asia/Shanghai） / 2026-12-22T22:08:44Z。X 原帖 https://x.com/claudeai/status/2135497794446372898
+- 作者原话做法与工具分工：Anthropic 官方称在 Claude 3D Builds（Beta）中用文字描述物件、在仿真中试运行，再 3D 打印或手工拼装；底层具体模型版本未披露。
+- 当日数据及核验时间：2,757,078 浏览、21,622 赞、1,396 转发、918 引用、703 回复、9,999 收藏（核验于 2026-12-24 23:05 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @Remember5151 称“生成→仿真→打印”大幅降低小发明门槛；批评与局限包括 @ShenBo00298668 希望放宽付费充值限制，部分用户反馈无独显浏览器渲染复杂场景易卡顿。
+- 推广/付费/利益关系：Anthropic 官方产品发布与宣传，面向 Pro/Max/Ultra 付费订阅。
+- 仍成立的旧限度：未独立实测打印公差与机械卡顿率；具体模型版本未披露；暂未找到公开教程或底层源码。
+- 结论：通过收录（标明官方发布，对实体美术道具与互动装置打样具备直接学习价值）。
+
+## 3. 《Cathedral of Ice》四模型同题纯代码冰川短片横评
+- 卡片：`claude-cathedral-of-ice-quad` · Tony · @EnvolDev · Claude 板（跨模型横评，仅在 Claude 板保留单一规范记录）
+- 原发时间：2026-12-22 16:06（Asia/Shanghai） / 2026-12-22T08:06:38Z。X 原帖 https://x.com/EnvolDev/status/2135285873713533202
+- 作者原话做法与工具分工：同一《Cathedral of Ice》提示词、one-shot、extra high 推理、零外部素材纯代码生成；Sonnet 5.6 ($13.44 / 3h42m05s)、Opus 5.6 ($16.29 / 4h17m58s)、GPT-6.3 Astra ($10.95 / 1h01m39s)、Fable 5.2 ($64.03 / 6h36m34s)。
+- 当日数据及核验时间：200,141 浏览、502 赞、31 转发、9 引用、45 回复、264 收藏（核验于 2026-12-24 23:05 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @AugusteHelios 认同 Sonnet 5.6 最佳、@alvinguagua 受启发做出零 CDN 原生 WebGL 复现；批评与分歧包括 @IceCooola 认为 Astra 6.3 胜过 Opus 5.6、@RickSanche30498 指出四宫格画面标注易混淆（作者回复澄清右上为 Sonnet 5.6、左下为 Astra 6.3），作者亦坦言 Sonnet 耗时太长日常仍选 Astra。
+- 推广/付费/利益关系：独立创作者自费对比，无推广/付费关系。
+- 仍成立的旧限度：原帖未完整贴出本次《Cathedral of Ice》全文提示词与源码，未在本机复跑验证费用与耗时。
+- 结论：通过收录（独立实测、透明成本耗时、跨模型视觉选型参考价值高）。
+
+## 4. OpenAI ChatGPT & Codex 立体声音效/环境音/配乐分层生成
+- 卡片：`openai-sound-gen-worlds` · OpenAI Developers · @OpenAIDevs · OpenAI 板 · **官方发布**
+- 原发时间：2026-12-24 08:21（Asia/Shanghai） / 2026-12-24T00:21:15Z。X 原帖 https://x.com/OpenAIDevs/status/2135893530501685493
+- 作者原话做法与工具分工：OpenAI 官方称 ChatGPT 与 Codex 现可调用专用声音生成模型，支持为游戏、视频与世界分层生成高保真立体声音效、环境音、器乐与语音，搭配 GPT-6.3 Astra 效果尤佳。
+- 当日数据及核验时间：2,882,865 浏览、15,667 赞、1,286 转发、1,253 引用、689 回复、6,663 收藏（核验于 2026-12-24 23:05 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @TheAgenticVoice、@nokazoodev、@iF3_97 称“分层立体声解决了 AI 视频和独立游戏 Demo 声音死板或混音打架的最大痛点”；批评与局限包括仅限付费订阅、小语种（如阿拉伯语）表现尚待实测、另有评论期待进一步开放实时 3D 世界仿真。
+- 推广/付费/利益关系：OpenAI 官方产品发布，面向所有 ChatGPT 付费计划。
+- 仍成立的旧限度：官方案例参考，尚未在本机实测多轨分轨导出格式与声音伪影；暂未找到公开独立教程。
+- 结论：通过收录（标明官方发布，对影像与互动世界声音管线具直接导演价值）。
+
+## 5. GPT-6.3 Astra + 新音频模型翼装飞行 3D 游戏
+- 卡片：`astra63-wingsuit-audio-game` · Justin Ankrom · @jankrom123 · OpenAI 板 · **OpenAI 员工实测**
+- 原发时间：2026-12-24 08:31（Asia/Shanghai） / 2026-12-24T00:31:32Z。X 原帖 https://x.com/jankrom123/status/2135896120991654164
+- 作者原话做法与工具分工：作者在原帖及回复中确认使用 GPT-6.3 Astra 与新声音生成模型（均为公开版本），视觉与音频全部由该工作流生成，并经数轮迭代打磨呼吸声情绪细节。
+- 当日数据及核验时间：80,742 浏览、1,237 赞、67 转发、16 引用、49 回复、387 收藏（核验于 2026-12-24 23:05 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @thiagoazevedo 称“自带真实音效的翼装原型远胜常见静音浏览器 Demo”；批评包括 @Kilada_ManaFold 认为实录音效仍胜过 AI 音频、@belowthebramble 吐槽缺少撞击收尾反馈。
+- 推广/付费/利益关系：作者为 OpenAI Emerging Products 员工（非独立社区创作者），属官方生态员工实测，卡片清晰标明来源性质。
+- 仍成立的旧限度：未公开在线试玩地址、源码与提示词，无法独立复跑；仅能依据原帖视频片段与作者自述评估。
+- 结论：通过收录（标明 OpenAI 员工实测，高传播且直击实时交互声画联动痛点）。
+
+## 6. GPT-6.3 Astra vs GPT-6.2 Astra Blender Cycles 机械手建模动画实测
+- 卡片：`astra63-vs-62-robotic-hand-blender` · Amir Mušić · @AmirMushich · OpenAI 板
+- 原发时间：2026-12-12 05:38（Asia/Shanghai） / 2026-12-11T21:38:48Z。X 原帖 https://x.com/AmirMushich/status/2131503993704816766
+- 作者原话做法与工具分工：同题提示词与略有差异的参考图裁切，分别单次运行 GPT-6.3 Astra 与 GPT-6.2 Astra 在本地 RTX 4070 上通过 Blender Cycles 完成建模、绑定、动画、验证与渲染（6.3：21m10s / 5s 动画 / 28.6K 输出 token；6.2：23m30s / 4s 动画 / 27.7K 输出 token）。
+- 当日数据及核验时间：56,806 浏览、228 赞、13 转发、5 引用、26 回复、146 收藏（核验于 2026-12-24 23:05 Asia/Shanghai）。
+- 含批评的回复抽样：正面如 @astierun 与 @andylucasak 称赞测试极具实用价值（“6.3 赢角度与材质，6.2 赢绑定，精准标出人类介入点”）；批评与追问包括 @petrovicsrb 指出模型仍难做出可用的人形手部动画、@kudzucrew 追问绑定曲线与源文件。
+- 推广/付费/利益关系：独立创作者自测，无商业推广或付费关系。
+- 仍成立的旧限度：两模型输入的参考图裁切略有不同（作者主动说明），且未公开 .blend 工程文件与提示词，暂未找到公开教程，未在本机复跑。
+- 结论：通过收录（独立设计师专业实测，高传播且对 Blender 3D 美术与绑定流程具高度导演参考价值）。
+
+说明：
+
+- Claude 与 OpenAI 板静态源码按原发布日期新到旧重排；只有日期、没有钟点的条目排在同一天已有钟点的条目之后；日期未核实的放最后。
+- 「本轮新增」在 Claude 与 OpenAI 板指向 `2026-12-24-72h-round`。
+- `revision.json` 的 `revision` 与页面资源版本改为 `2026-12-24-72h-round`；`catalogRevision` 与 `fundingRevision` 保持 main 上的 `2026-12-24-thursday`。
+- 旧卡不删除，本轮没有给旧卡补链接。
+
 # 本轮 · 2026-12-12 晚（`2026-12-12-round`，72 小时例行更新）
 
 基线：从当天 origin/main（8c7ade9，#44 合并）新建分支。当天其他工作合并的 #42（10 张）、#43（5 张）、#44（5 张）共 20 张 GPT-6.3 Astra 案例都在 OpenAI 板，保留不动，不算本轮例行新增。

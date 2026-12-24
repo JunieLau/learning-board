@@ -1837,94 +1837,72 @@
     "adopted": "2026-11-25"
   },
   "latest_routine_round": {
-    "cycle": "2026-12-12-round",
-    "base_sha": "8c7ade9",
+    "cycle": "2026-12-24-72h-round",
+    "base_sha": "25b44ab",
     "board_counts_after_round": {
-      "claude": 84,
-      "openai": 54,
-      "gemini": 12,
-      "gsplat": 14,
-      "pico": 14,
-      "seedance": 9,
-      "ai-safety": 7
+      "claude": 101,
+      "openai": 134
     },
     "added_this_round": [
       {
-        "id": "bodycam-fumikiri",
+        "id": "opus56-squirrel-pov",
         "board": "claude",
-        "title": "踏切ボディカメラ",
-        "author": "MizuGame @mizugame_22",
-        "original_published_at": "2026-12-11T20:30:00+08:00",
-        "source": "https://x.com/mizugame_22/status/2131365884534886462",
-        "model": "Claude Fable 5.2（代码）+ Claude Opus 5.5（脚本与复核），作者自述"
+        "title": "《The World Through the Eyes of a Squirrel》纯代码松鼠第一人称 3D 短片",
+        "author": "Daniel Zambrini · @DanielZambrini · 独立创作者",
+        "original_published_at": "2026-12-22T20:31:36+08:00",
+        "source": "https://x.com/DanielZambrini/status/2135352552531108343",
+        "model": "Claude Opus 5.6（编写 28 个 Python 脚本共 2,479 行）+ Blender（本地 MacBook Pro 渲染 900 帧 1080p 30FPS）。"
       },
       {
-        "id": "stefan-metahuman-photo",
+        "id": "claude-3d-builds-beta",
         "board": "claude",
-        "title": "一张照片到绑定 MetaHuman",
-        "author": "Stefan 3D AI @Stefan_3D_AI",
-        "original_published_at": "2026-12-11T16:15:27+08:00",
-        "source": "https://x.com/Stefan_3D_AI/status/2131301826431705456",
-        "model": "Claude Fable 5.2 Max + Nano Banana 3 + Meshy 7.5 + Blender MCP + UE 5.8.4，作者自述"
+        "title": "Claude 3D Builds（可物理仿真的 3D 机械玩具与实体制作）",
+        "author": "Anthropic / Claude · @claudeai · 官方发布（含合作创作者 @0xaneri、@TylerNishida、@_re_pete）",
+        "original_published_at": "2026-12-23T06:08:44+08:00",
+        "source": "https://x.com/claudeai/status/2135497794446372898",
+        "model": "Claude 3D Builds（Beta，Pro/Max/Ultra；具体底层模型版本未披露）。"
       },
       {
-        "id": "astra63-xikhar-unreal-preview",
-        "board": "openai",
-        "title": "Something ends. Something begins.（Unreal 城市场景早期预览）",
-        "author": "Shikhar @xikhar",
-        "original_published_at": "2026-12-12T19:18:05+08:00",
-        "source": "https://x.com/xikhar/status/2131710174582960467",
-        "model": "GPT 6.3 Astra，作者自述；Unreal × fal × Blender，角色 Tripo"
+        "id": "claude-cathedral-of-ice-quad",
+        "board": "claude",
+        "title": "《Cathedral of Ice》四模型同题纯代码冰川短片横评",
+        "author": "Tony · @EnvolDev · 独立创作者",
+        "original_published_at": "2026-12-22T16:06:38+08:00",
+        "source": "https://x.com/EnvolDev/status/2135285873713533202",
+        "model": "Claude Sonnet 5.6（$13.44 / 3h42m）vs Claude Opus 5.6（$16.29 / 4h17m）vs GPT-6.3 Astra（$10.95 / 1h01m）vs Claude Fable 5.2（$64.03 / 6h36m）· 同题零素材纯代码渲染。"
       },
       {
-        "id": "astra63-blacktide-pirates",
+        "id": "openai-sound-gen-worlds",
         "board": "openai",
-        "title": "Blacktide 海盗船海战",
-        "author": "あかくま屋 @akakuma0219",
-        "original_published_at": "2026-12-12T09:29:03+08:00",
-        "source": "https://x.com/akakuma0219/status/2131561938668945746",
-        "model": "GPT 6.3 Astra，作者自述；Three.js"
+        "title": "OpenAI ChatGPT & Codex 立体声音效/环境音/配乐分层生成",
+        "author": "OpenAI Developers · @OpenAIDevs · 官方发布",
+        "original_published_at": "2026-12-24T08:21:15+08:00",
+        "source": "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "model": "GPT-6.3 Astra + OpenAI 专用声音生成模型（ChatGPT 桌面/网页付费版 & Codex）。"
       },
       {
-        "id": "astra63-skirano-film-camera",
+        "id": "astra63-wingsuit-audio-game",
         "board": "openai",
-        "title": "模拟胶片相机街景",
-        "author": "Pietro Schirano @skirano",
-        "original_published_at": "2026-12-12T07:14:13+08:00",
-        "source": "https://x.com/skirano/status/2131528006225084892",
-        "model": "Astra 6.3，作者自述；Blender 无界面模式"
+        "title": "GPT-6.3 Astra + 新音频模型翼装飞行 3D 游戏",
+        "author": "Justin Ankrom · @jankrom123 · OpenAI 员工实测案例（Emerging Products @OpenAI）",
+        "original_published_at": "2026-12-24T08:31:32+08:00",
+        "source": "https://x.com/jankrom123/status/2135896120991654164",
+        "model": "GPT-6.3 Astra（3D 视觉、物理与游戏代码）+ OpenAI 新一代声音生成模型（风声与情绪呼吸音效）。"
       },
       {
-        "id": "astra63-twelve-steps-sea",
+        "id": "astra63-vs-62-robotic-hand-blender",
         "board": "openai",
-        "title": "Twelve Steps from the Sea",
-        "author": "Peter Gostev @petergostev",
-        "original_published_at": "2026-12-12T07:08:26+08:00",
-        "source": "https://x.com/petergostev/status/2131526550495588660",
-        "model": "GPT-6.3-Astra，作者自述；C++ 代码渲染"
+        "title": "GPT-6.3 Astra vs GPT-6.2 Astra Blender Cycles 机械手建模动画实测",
+        "author": "Amir Mušić · @AmirMushich · 独立创作者（前 Warner Music / Spotify / PepsiCo 设计师）",
+        "original_published_at": "2026-12-12T05:38:48+08:00",
+        "source": "https://x.com/AmirMushich/status/2131503993704816766",
+        "model": "GPT-6.3 Astra vs GPT-6.2 Astra + Blender Cycles（本地 RTX 4070 端到端建模、绑定、动画与渲染）。"
       }
     ],
-    "added_today_by_other_prs": {
-      "#42": 10,
-      "#43": 5,
-      "#44": 5,
-      "board": "openai"
-    },
-    "pending_this_round": [
-      "cagy @cagyjan1 温馨农场 MMO（GPT-6.3 Astra，Blender Python + Three.js）：46221 曝光 / 909 赞 / 694 收藏；作者是 Ronin 增长负责人，回复里引导关注 @AxieInfinity 并预注册，推广性质明显，继续候选",
-      "Dark Factor @DarkFactorr 一图生成 Blender 街区（Nano Banana 3 + Claude，未写型号）：180382 曝光 / 852 赞；制作过程未公开，回复要求公开过程与文件，Claude 具体型号未说明，继续候选",
-      "Chase AI《Forget Blender. ThreeJS + Claude Is The NEW AI Video Meta》（YouTube，2026-12-10）：127351 播放；简介写明 Higgsfield 赞助并附折扣码，评论有人称是 Higgsfield 广告，型号未写明，继续候选",
-      "theo Bellmore 铃铛游戏（Astra）：88586 曝光 / 1535 赞；回复多为玩笑，学习价值偏弱，候选",
-      "MizuGame 以外的日文线索：tapehead_Lab MV ポーレンバスケット 20125 曝光 / 215 赞；@sawablo 的街区帖是对 Dark Factor 的转述",
-      "@chetanankola Dune Oasis 3D kit、Murmuration of Stone（仍主要是 @notjazii 转述帖）、@kevin_t_ngo 森林打斗、synthwavedd Horizon Drive、ofilipeflores Rio、scottstts Exponential、rubzem Getting There：本轮未见足以过线的新证据，继续候选",
-      "@0xDeliriumm 太阳朋克城市、@defimeron 流星锤、@teddyaisi/@rewind02：原作者或原创性存疑，不收",
-      "Dimillian 的 Afterlight 与像素 RPG：作者简介为 OpenAI Codex 开发者体验，属官方员工展示，不算独立创作者"
-    ],
     "official_model_check": {
-      "checked_at": "2026-12-12 约 23:00 亚洲/上海",
-      "anthropic": "模型总览列 Claude Fable 5.2（claude-fable-5-2）、Opus 5.5、Sonnet 5.5、Haiku 5.5、限量 Mythos 5.2；没有 Opus 5.6 / Sonnet 5.6",
-      "openai": "模型索引已把 GPT-6.3 Astra 列为旗舰；模型页确认 API id gpt-6.3-astra；官方公告 introducing-gpt-6-3-astra 可访问。另列 GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna",
-      "note": "推理强度 max 是参数，不是型号"
+      "checked_at": "2026-12-24 亚洲/上海",
+      "anthropic": "Claude Fable 5.2、Claude Opus 5.6、Claude Sonnet 5.6、Claude Haiku 5.5",
+      "openai": "旗舰 GPT-6.3 Astra；GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna"
     },
     "note": "cards 列表仍是 2026-11-25 的快照，未逐张补全；本轮及之后的变化以 records/cycles/ 各轮记录为准。"
   }
