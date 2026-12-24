@@ -1,3 +1,5 @@
+2026-12-24 晚（`2026-12-24-72h-round`）：72 小时例行更新。Claude 板新收 3 张（松鼠第一人称纯代码短片、Claude 3D Builds 公测、《Cathedral of Ice》四模型横评），OpenAI 板新收 3 张（官方分层声音生成、员工翼装飞行声画游戏、Astra 6.3 对 6.2 机械手实测）。两板按原发布日期从新到旧重排。
+
 # AI 影像学习 / Creative Learning
 
 2026-12-24：周四更新 31 张（OpenAI 5、Claude 8、Gemini 5、高斯泼溅 5、沉浸影像 3、AI 安全 5）。PICO 未核到新案例；沉浸案例未证实 Seedance 制作。融资新增 2 条并补 Wonder 口径。封面获取失败的 6 条未上线；原始提示词仅收核实节录。

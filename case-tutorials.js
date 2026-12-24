@@ -2,6 +2,12 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+"opus56-squirrel-pov":["code", "https://x.com/DanielZambrini/status/2135395558596493812", "作者开源说明帖", "Creator open-source follow-up"],
+"claude-3d-builds-beta":["related", "https://x.com/claudeai/status/2135497814029594905", "官方线程案例，非教程", "Official thread examples, not a tutorial"],
+"claude-cathedral-of-ice-quad":["replica", "https://guagua-alvin.top/cathedral-of-ice", "社区原生 WebGL 复现参考", "Community native WebGL recreation"],
+"openai-sound-gen-worlds":["related", "https://x.com/OpenAIDevs/status/2135893542556123305", "官方线程技术说明，非独立教程", "Official thread notes, not an independent tutorial"],
+"astra63-wingsuit-audio-game":["missing", null, "未公开试玩、源码与提示词", "No public playable build, source or prompt"],
+"astra63-vs-62-robotic-hand-blender":["missing", null, "未公开工程与提示词", "No public project file or prompt"],
 "ada-east-reach":["tutorial","https://higgsfield.ai/guides/east-reach","官方逐步制作复盘","Official step-by-step production breakdown"],
 "ada-tokyo-night":["tutorial","https://higgsfield.ai/guides/tokyo-night","官方制作与同时间对照","Official production workflow and comparison"],
 "ada-riptide-higgsfield":["tutorial","https://higgsfield.ai/guides/riptide","官方分阶段制作","Official stage-by-stage build"],
