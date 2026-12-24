@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-24：周四更新 31 张（OpenAI 5、Claude 8、Gemini 5、高斯泼溅 5、沉浸影像 3、AI 安全 5）。PICO 未核到新案例；沉浸案例未证实 Seedance 制作。融资新增 2 条并补 Wonder 口径。封面获取失败的 6 条未上线；原始提示词仅收核实节录。
+
 2026-12-23：周三仅 OpenAI 栏新增 6 张；Sunward、Nightshoal、Moon Whale、The Little Sun、森林动物与 Ravine Express。Ravine 有作者公开源代码、原 brief 与译文；其他没有经核实的可复制原词，制作复盘单列。
 
 2026-12-22：ai-safety 1 张，claude 1 张，gemini 1 张，gsplat 1 张，openai 3 张。可用原始提示词与官方制作说明分列。
