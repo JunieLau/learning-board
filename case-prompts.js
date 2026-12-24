@@ -1135,6 +1135,7 @@ Object.assign(window.learningPrompts, {"astra-jeep-pass":{"kind":"original","ite
 
 Object.assign(window.learningPrompts, {"astra-ravine-express": {"kind": "original", "items": [{"name": "作者匈牙利语原 brief 及英文译文 / Creator brief and English translation", "url": "https://github.com/dilemma017/ai-demos/blob/main/demos/ravine-express/prompt.txt"}], "note": ["作者公开版本已删去私人资料和本地工作流信息；英文是译文，不是完整原始对话。", "The creator omitted personal and local workflow details; English is a translation, not a complete session transcript."]}});
 
+Object.assign(window.learningPrompts,{"ada-tokyo-night":{"kind":"original","items":[{"name":"Original production prompt (re-render)","url":"https://higgsfield.ai/guides/tokyo-night","quote":"Content, order, animation, camera and timing stay as in the edit. Only the picture changes."}],"note":["官方指南明确标注的原制作指令节录；完整指令及独立练习见页面。","Excerpt of the guide’s explicitly labelled original production prompt; exercises are separate."]}});
 (() => {
   'use strict';
   const data=window.learningPrompts, cards=[...document.querySelectorAll('.catalog-grid > .card[data-id]')];
