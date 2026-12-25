@@ -1,0 +1,467 @@
+{
+  "cycle": "2026-12-25-friday",
+  "asOf": "2026-12-25",
+  "counts": {
+    "openai": 10
+  },
+  "models": {
+    "GPT-Ada": "Voyager limited preview announced Dec 21",
+    "GPT-6.3 Astra": "public flagship Dec 11",
+    "Sound": "public paid ChatGPT Work/Codex generation Dec 24",
+    "Voyager": "program, not model"
+  },
+  "sources": [
+    "https://openai.com/index/voyager/",
+    "https://openai.com/index/animating-worlds/",
+    "https://help.openai.com/en/articles/9624314-model-release-notes",
+    "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+  ],
+  "cards": [
+    {
+      "id": "astra-sulat-goat-recreation",
+      "board": "openai",
+      "date": "2026-12-24",
+      "by": "JP Caparas / Sulat",
+      "model": "GPT-6.3 Astra · Codex / Blender",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra · Codex / Blender",
+      "title": "Astra 围巾复做｜现有模型也能交出可编辑工程",
+      "en": "Astra scarf recreation | Editable Blender scene",
+      "summary": "作者用公开 Astra 复做 Ada 示例，并手动替换围巾颜色。",
+      "enSummary": "An independent recreation and manual scarf recolor with public Astra.",
+      "notes": "作者称18分钟、192帧、137个命名物件，CPU 环境一次实验；原输入、Blender工程及脚本下载入口公开。作者是 OpenAI ambassador；不是 Ada、也不是同画质对比。",
+      "enNotes": "Creator reports an 18-minute CPU run, 192 frames, 137 named objects. Original brief and files linked by author; single run by an OpenAI ambassador, not Ada parity.",
+      "source": "https://news.sulat.com/2026/12/24/gpt-ada-animation/#test",
+      "img": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-blender-goat-blue-scarf.jpg",
+      "imageSource": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-blender-goat-blue-scarf.jpg",
+      "track": "model animation edit",
+      "tutorial": [
+        "replica",
+        "https://news.sulat.com/2026/12/24/gpt-ada-animation/#test",
+        "独立复做及可编辑工程入口",
+        "Independent recreation and project files"
+      ],
+      "prompt": {
+        "kind": "original",
+        "items": [
+          {
+            "name": "JP Caparas 复做的原始输入 / Original recreation brief",
+            "url": "https://news.sulat.com/2026/12/24/gpt-ada-animation/#test"
+          }
+        ],
+        "note": [
+          "作者的复做输入，不是 OpenAI 实际生成 Ada 成片的完整原词。",
+          "Recreator’s actual brief, not the original Ada production transcript."
+        ]
+      },
+      "links": [
+        [
+          "https://news.sulat.com/2026/12/24/gpt-ada-animation/#hand-edit",
+          "手动改色实验",
+          "Manual recolor"
+        ],
+        [
+          "https://news.sulat.com/2026/12/24/gpt-ada-animation/#dinosaur-test",
+          "六秒恐龙复做及版本对照",
+          "Dinosaur variations"
+        ]
+      ],
+      "credit": "JP Caparas / Sulat 作者静帧",
+      "creditEn": "Creator still · JP Caparas / Sulat",
+      "width": 760,
+      "height": 428
+    },
+    {
+      "id": "astra-night-ferry-sound",
+      "board": "openai",
+      "date": "2026-12-24",
+      "by": "JP Caparas / Sulat",
+      "model": "GPT-6.3 Astra + Sound · Codex",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra + Sound · Codex",
+      "title": "Night Ferry｜把声音变成游戏机制",
+      "en": "Night Ferry | Sound as gameplay",
+      "summary": "在雾里依据信号的方向和海浪判断航线。",
+      "enSummary": "Navigate fog using directional sound and surf cues.",
+      "notes": "学习点：让声音提供空间信息而非背景装饰，并有无立体声的视觉辅助。作者称六段生成录音和7分30秒制作；一次实验，提供原词和项目入口。未独立试听或试玩；作者为 OpenAI ambassador。",
+      "enNotes": "Make audio spatial information, with visual accessibility. Creator reports six recordings and 7m30s build; one run, not independently played or heard. OpenAI ambassador.",
+      "source": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/#ferry",
+      "img": "https://news.sulat.com/wp-content/uploads/2026/12/night-ferry-fog-buoy-rocks.jpg",
+      "imageSource": "https://news.sulat.com/wp-content/uploads/2026/12/night-ferry-fog-buoy-rocks.jpg",
+      "track": "game interactive av",
+      "tutorial": [
+        "making",
+        "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/#ferry",
+        "作者机制、原始输入与制作说明",
+        "Creator mechanics, prompt and build notes"
+      ],
+      "prompt": {
+        "kind": "original",
+        "items": [
+          {
+            "name": "作者游戏原始任务 / Original game brief",
+            "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/#ferry"
+          }
+        ],
+        "note": [
+          "原文见作者文章；非重构提示。",
+          "Actual creator brief, not a reconstruction."
+        ]
+      },
+      "links": [
+        [
+          "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/#download",
+          "作者项目入口",
+          "Creator project files"
+        ],
+        [
+          "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "Sound 官方说明",
+          "Official Sound guide"
+        ]
+      ],
+      "credit": "JP Caparas / Sulat 作者静帧",
+      "creditEn": "Creator still · JP Caparas / Sulat",
+      "width": 760,
+      "height": 428
+    },
+    {
+      "id": "ada-scarf-study",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "红围巾｜用连续物理连接动作与道具",
+      "en": "Scarf study | Continuous physics for prop choreography",
+      "summary": "从摊位到羊角，布料飞行是同一次模拟。",
+      "enSummary": "A scarf travels from market stall to goat horns in one simulation.",
+      "notes": "学习点：用力、碰撞、材质和运镜组织一段道具表演，而不是每帧重生。官方公开代码节录；未提供完整工程，无独立热度。",
+      "enNotes": "Direct the forces and collisions, then compose the camera around the prop. Partial code shown; no full project or independent reach data.",
+      "source": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Carry%20a%20red%20scarf",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/8f12a07c-6c81-4a96-8cd7-44ce49e0be62.webp",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/8f12a07c-6c81-4a96-8cd7-44ce49e0be62.webp",
+      "track": "model animation",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Carry%20a%20red%20scarf",
+        "官方代码与场景拆解（非完整工程）",
+        "Official code and scene breakdown (not full project)"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "官方示例方向（原文见源页） / Published example direction",
+            "url": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Carry%20a%20red%20scarf"
+          }
+        ],
+        "note": [
+          "官网标 Example direction，不是完整会话或工程。",
+          "Official example direction, not the complete production transcript."
+        ]
+      },
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 704,
+      "height": 396
+    },
+    {
+      "id": "ada-ice-city-study",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "冰下之城｜从扶手穿入巨型空间",
+      "en": "City beneath ice | Use a rail as a spatial guide",
+      "summary": "镜头沿空间结构进入水下城市；物理计算气泡和玻璃光线。",
+      "enSummary": "The camera descends through a structure into a submerged city.",
+      "notes": "学习点：用近景扶手引出远景建筑；官方称水流在900万网格单元中模拟，窗玻璃考虑两面光线。不是可玩场景；无完整工程。",
+      "enNotes": "Use a near-field railing to reveal architecture. Reported 9M-cell fluid simulation; not a playable world or downloadable project.",
+      "source": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Follow%20a%20handrail",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/42e61e1b-9fe5-4525-85a8-70744d173024.webp",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/42e61e1b-9fe5-4525-85a8-70744d173024.webp",
+      "track": "model animation",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Follow%20a%20handrail",
+        "官方代码与场景拆解（非完整工程）",
+        "Official code and scene breakdown (not full project)"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "官方示例方向（原文见源页） / Published example direction",
+            "url": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Follow%20a%20handrail"
+          }
+        ],
+        "note": [
+          "官网标 Example direction，不是完整会话或工程。",
+          "Official example direction, not the complete production transcript."
+        ]
+      },
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 720,
+      "height": 360
+    },
+    {
+      "id": "ada-dew-city-study",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "露珠到云城｜微距与世界尺度连续转换",
+      "en": "Dew to cloud city | Scale change in one shot",
+      "summary": "从叶脉、露滴到云端城市，由景深与镜头路径串起。",
+      "enSummary": "A macro droplet opens onto a cloud city.",
+      "notes": "学习点：先锁微距主体，再用同一世界镜头揭示尺度。官方称模拟精度0.14毫米，同时考虑叶片随风弯曲；未放出完整工程。",
+      "enNotes": "Plan focus and scale together. Officially reported 0.14 mm simulation resolution; full scene not released.",
+      "source": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Start%20with%20a%20drop%20of%20dew",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/ddf27b4f-1453-423f-8fef-6bd9f8524c35.webp",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/ddf27b4f-1453-423f-8fef-6bd9f8524c35.webp",
+      "track": "model animation",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Start%20with%20a%20drop%20of%20dew",
+        "官方代码与场景拆解（非完整工程）",
+        "Official code and scene breakdown (not full project)"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "官方示例方向（原文见源页） / Published example direction",
+            "url": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Start%20with%20a%20drop%20of%20dew"
+          }
+        ],
+        "note": [
+          "官网标 Example direction，不是完整会话或工程。",
+          "Official example direction, not the complete production transcript."
+        ]
+      },
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 720,
+      "height": 360
+    },
+    {
+      "id": "ada-jupiter-study",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "木星空间站｜让破碎、旋转与布光有因果",
+      "en": "Jupiter station | Connect destruction, motion and light",
+      "summary": "空间站穿过木星云层，结构脱离后继续翻滚。",
+      "enSummary": "A station falls through Jupiter’s clouds and sheds a sail.",
+      "notes": "学习点：先定义结构失效及脱落后惯性，再做闪电照明；官网称光线路径超过1200万条。不是逐镜提示词生成的实证；无可下载工程。",
+      "enNotes": "Plan failure and residual motion before lighting. OpenAI reports over 12M simulated light paths; no downloadable scene.",
+      "source": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Send%20a%20space%20station",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/12935239-69c4-4285-b2c2-b4bb0df56cbd.webp",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/12935239-69c4-4285-b2c2-b4bb0df56cbd.webp",
+      "track": "model animation",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Send%20a%20space%20station",
+        "官方代码与场景拆解（非完整工程）",
+        "Official code and scene breakdown (not full project)"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "官方示例方向（原文见源页） / Published example direction",
+            "url": "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Send%20a%20space%20station"
+          }
+        ],
+        "note": [
+          "官网标 Example direction，不是完整会话或工程。",
+          "Official example direction, not the complete production transcript."
+        ]
+      },
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 720,
+      "height": 384
+    },
+    {
+      "id": "ada-the-carry",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "The Carry｜同一场景的十一轮导演调整",
+      "en": "The Carry | Eleven rounds of scene direction",
+      "summary": "通过连续反馈调整环境、角色形态和眼睛特写。",
+      "enSummary": "Iterative changes to environment, character design and close-up.",
+      "notes": "学习点：逐项改变光线、天气、角色配饰与构图，保留底层场景。官网列出11个方向；未公开完整聊天或工程。",
+      "enNotes": "Change one creative variable at a time rather than regenerate the shot. Eleven directions are published, not the full session or project.",
+      "source": "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/6195aced-556f-43ec-b9b6-3909b30f5320.avif",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/6195aced-556f-43ec-b9b6-3909b30f5320.avif",
+      "track": "model animation edit",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#making-a-scene-your-own",
+        "官方迭代示范",
+        "Official iterative direction"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "11条官方示例方向 / Eleven published directions",
+            "url": "https://openai.com/index/animating-worlds/#making-a-scene-your-own"
+          }
+        ],
+        "note": [
+          "官方示例方向；不是完整对话。",
+          "Official example directions, not a full session."
+        ]
+      },
+      "links": [
+        [
+          "https://news.sulat.com/2026/12/24/gpt-ada-animation/#dinosaur-test",
+          "Astra 独立复做",
+          "Independent Astra recreation"
+        ]
+      ],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 760,
+      "height": 400
+    },
+    {
+      "id": "voyager-manta-express",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "OpenAI Voyager 动画预览 · 具体型号未单列",
+      "status": "unspecified",
+      "badge": "OpenAI Voyager 动画预览 · 具体型号未单列",
+      "title": "The Manta Express｜水下电车的分层声音设计",
+      "en": "The Manta Express | Layered sound design",
+      "summary": "官方展示30秒动画的逐项音效时间线。",
+      "enSummary": "A 30-second animation with an individual sound timeline.",
+      "notes": "学习点：按空间、机械、角色动作分层，画面确定后定位每个声音事件。官方页面未为此片单独标明型号或公开工程，不能推定使用公开 Sound 模型。仅研究公开时间线。",
+      "enNotes": "Separate spatial, mechanical and character cues. Exact model and editable source are not specified for this film; do not infer public Sound usage.",
+      "source": "https://openai.com/index/animating-worlds/#manta-express",
+      "img": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/4107dbe2-26a2-481b-aab0-06c7022a0d59.webp",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/4107dbe2-26a2-481b-aab0-06c7022a0d59.webp",
+      "track": "animation av edit",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#manta-express",
+        "官方分轨时间线演示",
+        "Official layer timeline demo"
+      ],
+      "prompt": null,
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 760,
+      "height": 428
+    },
+    {
+      "id": "astra-kanto-hoops",
+      "board": "openai",
+      "date": "2026-12-23",
+      "by": "JP Caparas / Sulat",
+      "model": "GPT-6.3 Astra + Claude Opus 5.6 · T3 Code",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra + Claude Opus 5.6 · T3 Code",
+      "title": "Kanto Hoops｜一个导演指挥七个制作智能体",
+      "en": "Kanto Hoops | One director, seven builders",
+      "summary": "菲律宾街头篮球，Astra 定美术并审合并，Opus 负责独立模块。",
+      "enSummary": "Astra leads art direction and review; Opus agents build separate modules.",
+      "notes": "学习点：先给团队共同的美术规则；明确退回阈值，再把物理和摄像机交给主控。作者称3小时18分、86次提交，低配切换背景；提供源码与任务日志。公开试玩入口，未独立试玩；作者为 OpenAI ambassador。",
+      "enNotes": "Set shared art rules and review gates. Author reports 3h18m, 86 commits and graphics fallback; source and team log offered. Creator-reported test; no independent playthrough; OpenAI ambassador.",
+      "source": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/",
+      "img": "https://news.sulat.com/wp-content/uploads/2026/12/kanto-hoops-shootout-neighbours-cheering.jpg",
+      "imageSource": "https://news.sulat.com/wp-content/uploads/2026/12/kanto-hoops-shootout-neighbours-cheering.jpg",
+      "track": "game model interactive",
+      "tutorial": [
+        "tutorial",
+        "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#set-up",
+        "作者多智能体复盘与原任务",
+        "Creator orchestration walkthrough"
+      ],
+      "prompt": {
+        "kind": "original",
+        "items": [
+          {
+            "name": "作者原始任务与收尾指令 / Original and finishing briefs",
+            "url": "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#prompt"
+          }
+        ],
+        "note": [
+          "作者公开实际输入；收尾指令另见同一文章。",
+          "Published actual input; finishing brief appears later in the same article."
+        ]
+      },
+      "links": [
+        [
+          "https://kanto-hoops.gpt-6-3-astra.demos.sulat.com/",
+          "作者试玩入口",
+          "Creator demo"
+        ],
+        [
+          "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#download",
+          "源码和团队日志入口",
+          "Source and team log"
+        ]
+      ],
+      "credit": "JP Caparas / Sulat 作者静帧",
+      "creditEn": "Creator still · JP Caparas / Sulat",
+      "width": 760,
+      "height": 428
+    },
+    {
+      "id": "voyager-rally-rain",
+      "board": "openai",
+      "date": "2026-12-21",
+      "by": "OpenAI",
+      "model": "Voyager candidate · 具体型号未公开",
+      "status": "unspecified",
+      "badge": "Voyager candidate · 具体型号未公开",
+      "title": "雨中拉力赛｜用车轮物理驱动摄影机",
+      "en": "Rally car in rain | Drive the camera from wheel physics",
+      "summary": "Blender 驾驶舱的网格与成片对照。",
+      "enSummary": "A Blender cockpit mesh/render comparison.",
+      "notes": "学习点：让悬挂、人物和机位共享运动起因；官方称每秒480次检查轮下路面。原始描述未全文公开。官方写 candidate model，不能归为 GPT-Ada；不是已公开可玩游戏。",
+      "enNotes": "Tie suspension, driver and camera vibration to the same cause. Reported 480 road checks per tire each second. Candidate model, not confirmed Ada; no playable release.",
+      "source": "https://openai.com/index/voyager/#animation-and-game-development",
+      "img": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/d95d9ac4-b2ef-48e3-91ef-7f071bcd1df8.397d6584.webp",
+      "imageSource": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/d95d9ac4-b2ef-48e3-91ef-7f071bcd1df8.397d6584.webp",
+      "track": "model animation",
+      "tutorial": [
+        "making",
+        "https://openai.com/index/voyager/#animation-and-game-development",
+        "官方网格与成片对照及物理说明",
+        "Official mesh/render and physics notes"
+      ],
+      "prompt": null,
+      "links": [],
+      "credit": "OpenAI 官方静帧",
+      "creditEn": "Official OpenAI still",
+      "width": 760,
+      "height": 428
+    }
+  ],
+  "limits": "No original media/audio fetched, author/project links not independently run. No verified comparable metrics. Official animation studies distinct, two omitted for next run (nesting birds, independent dinosaur)."
+}

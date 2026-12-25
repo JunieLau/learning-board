@@ -2,6 +2,17 @@
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
   const entries={
+"astra-sulat-goat-recreation":["replica", "https://news.sulat.com/2026/12/24/gpt-ada-animation/#test", "独立复做及可编辑工程入口", "Independent recreation and project files"],
+"astra-night-ferry-sound":["making", "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/#ferry", "作者机制、原始输入与制作说明", "Creator mechanics, prompt and build notes"],
+"ada-scarf-study":["making", "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Carry%20a%20red%20scarf", "官方代码与场景拆解（非完整工程）", "Official code and scene breakdown (not full project)"],
+"ada-ice-city-study":["making", "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Follow%20a%20handrail", "官方代码与场景拆解（非完整工程）", "Official code and scene breakdown (not full project)"],
+"ada-dew-city-study":["making", "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Start%20with%20a%20drop%20of%20dew", "官方代码与场景拆解（非完整工程）", "Official code and scene breakdown (not full project)"],
+"ada-jupiter-study":["making", "https://openai.com/index/animating-worlds/#from-code-to-screen:~:text=Send%20a%20space%20station", "官方代码与场景拆解（非完整工程）", "Official code and scene breakdown (not full project)"],
+"ada-the-carry":["making", "https://openai.com/index/animating-worlds/#making-a-scene-your-own", "官方迭代示范", "Official iterative direction"],
+"voyager-manta-express":["making", "https://openai.com/index/animating-worlds/#manta-express", "官方分轨时间线演示", "Official layer timeline demo"],
+"astra-kanto-hoops":["tutorial", "https://news.sulat.com/2026/12/23/kanto-hoops-agent-team/#set-up", "作者多智能体复盘与原任务", "Creator orchestration walkthrough"],
+"voyager-rally-rain":["making", "https://openai.com/index/voyager/#animation-and-game-development", "官方网格与成片对照及物理说明", "Official mesh/render and physics notes"],
+
 "ada-east-reach":["tutorial","https://higgsfield.ai/guides/east-reach","官方逐步制作复盘","Official step-by-step production breakdown"],
 "ada-tokyo-night":["tutorial","https://higgsfield.ai/guides/tokyo-night","官方制作与同时间对照","Official production workflow and comparison"],
 "ada-riptide-higgsfield":["tutorial","https://higgsfield.ai/guides/riptide","官方分阶段制作","Official stage-by-stage build"],
