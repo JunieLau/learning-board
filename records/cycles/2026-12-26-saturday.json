@@ -1,0 +1,951 @@
+{
+  "cycle": "2026-12-26-saturday",
+  "asOf": "2026-12-26",
+  "counts": {
+    "openai": 6,
+    "claude": 3,
+    "gemini": 6,
+    "gsplat": 3,
+    "seedance": 2,
+    "ai-safety": 3
+  },
+  "models": {
+    "OpenAI": "GPT-Ada invitation preview, GPT-6.3 Astra public; Voyager program (OpenAI official Dec 21–23); EIM-1 internal research, not public",
+    "Claude": "Opus and Sonnet 5.6 official Dec 21; improved spatial reasoning and 3D Builds; no newer verified model",
+    "Gemini": "Helium public Dec 18, Helium for cyber invite Dec 23, Nano Banana 3, Gemini 4 Carbon/Neon/Hydrogen; Neon 2 rumors lack demonstrated use",
+    "PICO": "Space Pro and Vibe Lab; holiday event individual qualifying work unverified; no new case",
+    "Seedance": "Seedance Space announced Dec 2, 4K/VR sources differentiated; no verified new public Space model demo; added non-Seedance XR references",
+    "3DGS": "LCC UE, ESRI early access, Martel previously covered; no false relabeling",
+    "Funding": "No verified incremental confirmed financing; existing Fly Media/LOCUS/Wonder/Gamehaus/Press4 already present; proposed Junhe angel not completed"
+  },
+  "sources": [
+    "https://openai.com/index/animating-worlds/#refuge",
+    "https://news.sulat.com/2026/12/24/gpt-ada-animation/#:~:text=A%20dinosaur’s%20point%20of%20view",
+    "https://github.com/jonathangarrettjr/landing-after-the-game",
+    "https://www.reddit.com/r/aigamedev/comments/1yskilz/i_made_a_christmas_game_for_my_kids_using_gpt63/",
+    "https://www.reddit.com/r/aigamedev/comments/1ys8810/astra_63_is_on_another_level_at_3d_modeling/",
+    "https://www.reddit.com/r/vibecoding/comments/1yssyf5/i_used_claude_codex_and_gemini_to_build_a_3d_game/",
+    "https://www.reddit.com/r/ClaudeAI/comments/1yskeyv/this_is_what_14_billion_opus_56_tokens_look_like/",
+    "https://www.reddit.com/r/ClaudeAI/comments/1yryhjb/i_built_a_snowy_forest_game_with_claude_opus_56/",
+    "https://www.reddit.com/r/aigamedev/comments/1ysjeb9/i_built_a_playable_browser_game_in_one_night/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Balloon%20Arcade",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Brasswork%20Bastion",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=25%20parallel",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Parking%20Bench",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=16%20SVG",
+    "https://github.com/DingoOz/helium-3d-composer-studio",
+    "https://www.xgrids.com/intl/blogs/tech-insights/large-scale-gaussian-splatting-unreal-engine",
+    "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
+    "https://pavlopuzikov.com/work/vantage",
+    "https://arvore.io/games/fabula-rasa",
+    "https://www.meta.com/experiences/immersix/1638034644514284/",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+    "https://www.anthropic.com/research/ai-changing-ai-research"
+  ],
+  "cards": [
+    {
+      "board": "openai",
+      "id": "ada-refuge",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "GPT-Ada · Voyager 限量预览",
+      "status": "official",
+      "badge": "GPT-Ada · Voyager 限量预览",
+      "title": "Refuge｜让生命在废弃机器中生长",
+      "en": "Refuge | Life inside a rusting machine",
+      "summary": "小雨滴、锈蚀机器、巢和鸟组成环境叙事。",
+      "enSummary": "Rain, rust, nest and birds tell a story through the environment.",
+      "notes": "四种巢材模拟不同刚度与空气阻力；可从机械外壳、螺栓和巢材分别思考建模。官方示例方向与代码片段已公开，未公开完整工程或独立传播数据。",
+      "enNotes": "Four types of nest fibers have distinct stiffness and air resistance. Study separately modeled housing, fasteners and nest; official direction and code excerpts, not full project or reach data.",
+      "source": "https://openai.com/index/animating-worlds/#refuge",
+      "imageSource": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/36438ed9-9deb-47dc-b9cb-d3ff38be20f2.webp",
+      "local": "birdscover.out",
+      "credit": "OpenAI 官方影片静帧",
+      "enCredit": "Official OpenAI still",
+      "track": "model animation",
+      "links": [],
+      "tutorial": [
+        "making",
+        "https://openai.com/index/animating-worlds/#refuge",
+        "官方代码与材质拆解",
+        "Official code and material breakdown"
+      ],
+      "prompt": {
+        "kind": "starter",
+        "items": [
+          {
+            "name": "官方示例方向 / Official example direction",
+            "url": "https://openai.com/index/animating-worlds/#refuge"
+          }
+        ],
+        "note": [
+          "官网列出的示例方向，并非完整生产输入。",
+          "Published example direction, not the full session."
+        ]
+      },
+      "dimension": [
+        704,
+        396
+      ],
+      "image": "images/ada-refuge/preview.webp"
+    },
+    {
+      "board": "openai",
+      "id": "astra-sulat-dinosaur-egg",
+      "date": "2026-12-24",
+      "by": "JP Caparas / Sulat",
+      "model": "GPT-6.3 Astra · Codex + Blender",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra · Codex + Blender",
+      "title": "蛋壳视角｜四版同一角色的连续修改",
+      "en": "Dinosaur egg POV | Four versions of one scene",
+      "summary": "从蛋内看日出，用同一场景改雨、角和特写。",
+      "enSummary": "Look from inside an egg; revise rain, horns and close-up without changing the scene.",
+      "notes": "作者称首次22分钟、其余版本10–12分钟，均6秒；动作、眨眼时间相同。公开原任务、后续修改指令、Blender工程和脚本。独立复做，非 Ada；作者为 OpenAI ambassador。",
+      "enNotes": "Creator reports 22 minutes for the first six-second shot and 10–12 minutes for each variation. Same movement timing; prompt, files and scripts available. Independent Astra recreation, not Ada; OpenAI ambassador.",
+      "source": "https://news.sulat.com/2026/12/24/gpt-ada-animation/#:~:text=A%20dinosaur’s%20point%20of%20view",
+      "imageSource": "https://news.sulat.com/wp-content/uploads/2026/12/gpt-6-3-astra-blender-dinosaur-four-versions-poster.jpg",
+      "local": "dinosaur.fetch",
+      "credit": "Sulat 作者四版本对照",
+      "enCredit": "Creator comparison · Sulat",
+      "track": "model animation edit",
+      "links": [
+        [
+          "https://news.sulat.com/2026/12/24/gpt-ada-animation/#:~:text=You%20can%20open%20both%20scenes",
+          "作者工程下载入口",
+          "Project download links"
+        ]
+      ],
+      "tutorial": [
+        "replica",
+        "https://news.sulat.com/2026/12/24/gpt-ada-animation/#:~:text=A%20dinosaur’s%20point%20of%20view",
+        "独立复做与原任务",
+        "Independent recreation and original brief"
+      ],
+      "prompt": {
+        "kind": "original",
+        "items": [
+          {
+            "name": "作者原始复做输入与后续指令 / Original recreation and follow-ups",
+            "url": "https://news.sulat.com/2026/12/24/gpt-ada-animation/#:~:text=A%20dinosaur’s%20point%20of%20view"
+          }
+        ],
+        "note": [
+          "作者实际输入；并非 Ada 官方完整提示词。",
+          "Actual recreation input, not Ada production prompts."
+        ]
+      },
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/astra-sulat-dinosaur-egg/preview.webp"
+    },
+    {
+      "board": "openai",
+      "id": "astra-landing-after-game",
+      "date": "2026-12-23",
+      "by": "Jonathan Garrett Jr.",
+      "model": "GPT-6.3 Astra · Codex Persistent / Blender",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra · Codex Persistent / Blender",
+      "title": "The Landing｜重建一座城市的私人记忆",
+      "en": "The Landing | Reconstruct a personal memory",
+      "summary": "历史资料定场景，4K 128秒重现2018年夜晚。",
+      "enSummary": "Historical references shape a 128-second 4K recreation of a night in 2018.",
+      "notes": "作者记录133小时37分总运行、41小时15分最终镜头批次、1121动画人物。先锁路线与镜头再分阶段验收；约694GB实际占用并非通用需求。公开工程及复盘；提示词为事后改写的可复用版，不是历史会话原词。",
+      "enNotes": "The author reports 133h37m elapsed, 41h15m for retained camera renders, 1,121 animated people and ~694 GB allocated storage. Scope and checkpointing matter. Open project and making-of; reusable prompt was rewritten afterward, not original input.",
+      "source": "https://github.com/jonathangarrettjr/landing-after-the-game",
+      "imageSource": "https://raw.githubusercontent.com/jonathangarrettjr/landing-after-the-game/main/gallery/03_The_Balcony.jpg",
+      "local": "landing.fetch",
+      "credit": "作者 GitHub 成片静帧",
+      "enCredit": "Creator repository film still",
+      "track": "model animation",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=UYgVZb0rens",
+          "成片 4K",
+          "Finished film"
+        ],
+        [
+          "https://www.youtube.com/watch?v=GPElHnUpsfw",
+          "幕后影片",
+          "Making-of"
+        ],
+        [
+          "https://github.com/jonathangarrettjr/landing-after-the-game/blob/main/PROMPT.md",
+          "作者事后改写的制作 brief",
+          "Creator’s revised production brief"
+        ]
+      ],
+      "tutorial": [
+        "code",
+        "https://github.com/jonathangarrettjr/landing-after-the-game/blob/main/BUILD.md",
+        "作者源码与重建步骤",
+        "Build steps and source"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/astra-landing-after-game/preview.webp"
+    },
+    {
+      "board": "openai",
+      "id": "astra-wishbound",
+      "date": "2026-12-24",
+      "by": "u/2600th",
+      "model": "GPT-6.3 Astra · Codex / Three.js / Blender",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra · Codex / Three.js / Blender",
+      "title": "Wishbound｜极光下的圣诞飞行",
+      "en": "Wishbound | Christmas flight under the aurora",
+      "summary": "把孩子的愿望做成浏览器飞行游戏。",
+      "enSummary": "Turn a child’s wish into a browser flight game.",
+      "notes": "作者说用 Blender Python 建角色、帮驯鹿做动作，再进入 Three.js。官网入口可打开；未独立试玩、未取得完整制作输入；封面为作者标题图。",
+      "enNotes": "Author reports character modeling and reindeer animation in Blender, then Three.js. Public entry resolves; play and exact prompts not independently verified. Title artwork.",
+      "source": "https://www.reddit.com/r/aigamedev/comments/1yskilz/i_made_a_christmas_game_for_my_kids_using_gpt63/",
+      "imageSource": "https://christmas-wishbound.vercel.app/wishbound.png",
+      "local": "wishbound.fetch",
+      "credit": "作者游戏标题美术",
+      "enCredit": "Creator title artwork",
+      "track": "game model animation",
+      "links": [
+        [
+          "https://christmas-wishbound.vercel.app/",
+          "浏览器试玩入口",
+          "Browser game"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/aigamedev/comments/1yskilz/i_made_a_christmas_game_for_my_kids_using_gpt63/",
+        "作者简述制作流程",
+        "Creator’s brief workflow"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        267
+      ],
+      "image": "images/astra-wishbound/preview.webp"
+    },
+    {
+      "board": "openai",
+      "id": "astra-hoho-call",
+      "date": "2026-12-24",
+      "by": "u/MacXou34",
+      "model": "GPT-6.3 Astra · Blender（模型与预告）",
+      "status": "creator",
+      "badge": "GPT-6.3 Astra · Blender（模型与预告）",
+      "title": "HoHo Call｜以角色对话推动体验",
+      "en": "HoHo Call | Conversational character experience",
+      "summary": "实时对话圣诞老人，角色建模与预告分离。",
+      "enSummary": "A conversational Santa with separately modeled character and trailer.",
+      "notes": "作者称新版角色由 Astra 在 Blender 生成，另用 Astra 驱动游戏录制预告。实时对话模型未披露；12语言、跨次记忆均作者自述，未进行麦克风或隐私权限测试，不作儿童使用安全背书。",
+      "enNotes": "Author attributes new Blender character and trailer capture to Astra. Conversation model undisclosed; twelve languages and recall are claims, not tested. No privacy or child-safety endorsement.",
+      "source": "https://www.reddit.com/r/aigamedev/comments/1ys8810/astra_63_is_on_another_level_at_3d_modeling/",
+      "imageSource": "https://cartouche.gg/api/v1/studio/games/hoho-call/cover?v=11",
+      "local": "cartouche.pic",
+      "credit": "作者发布页封面",
+      "enCredit": "Official game page cover",
+      "track": "model animation interactive av",
+      "links": [
+        [
+          "https://cartouche.gg/g/hoho-call/",
+          "项目入口",
+          "Project entry"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/aigamedev/comments/1ys8810/astra_63_is_on_another_level_at_3d_modeling/",
+        "作者简要创作说明",
+        "Creator’s brief build notes"
+      ],
+      "prompt": null,
+      "dimension": [
+        533,
+        800
+      ],
+      "image": "images/astra-hoho-call/preview.webp"
+    },
+    {
+      "board": "openai",
+      "id": "multi-treehouse-hideaway",
+      "date": "2026-12-24",
+      "by": "u/toritxtornado",
+      "model": "Codex + Claude + Gemini · 型号未披露",
+      "status": "unspecified",
+      "badge": "Codex + Claude + Gemini · 型号未披露",
+      "title": "Treehouse Hideaway｜用跨模型评审做儿童世界",
+      "en": "Treehouse Hideaway | Cross-model review for a kids’ world",
+      "summary": "76天制作离线3D游戏，玩家反馈变成自动回归测试。",
+      "enSummary": "76-day offline world build; player feedback becomes regression tests.",
+      "notes": "作者公开三工具互审、独立 worktree、iPad 内存问题与7400+测试的自述；App Store 已有上架记录。未分别核实具体型号或定量数据，未试装；封面是商店图标而非游戏静帧。",
+      "enNotes": "Creator reports cross-review, isolated worktrees, iPad-memory fixes and 7,400+ tests. App Store listing verified; model versions and counts are self-reported, not installed. Store icon, not gameplay still.",
+      "source": "https://www.reddit.com/r/vibecoding/comments/1yssyf5/i_used_claude_codex_and_gemini_to_build_a_3d_game/",
+      "imageSource": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/34/65/c8346526-f0e2-1217-680b-5c483b0a7034/Placeholder.mill/1200x630wa.jpg",
+      "local": "treehouse.pic",
+      "credit": "Apple App Store 官方应用图标",
+      "enCredit": "App Store app icon",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://apps.apple.com/us/app/treehouse-hideaway-3d-world/id6829540253",
+          "App Store 上架页",
+          "App Store listing"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/vibecoding/comments/1yssyf5/i_used_claude_codex_and_gemini_to_build_a_3d_game/",
+        "制作者跨模型工作流与QA复盘",
+        "Creator cross-model workflow and QA"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        420
+      ],
+      "image": "images/multi-treehouse-hideaway/preview.webp"
+    },
+    {
+      "board": "claude",
+      "id": "claude-grinmoon",
+      "date": "2026-12-24",
+      "by": "Stefan 3D AI",
+      "model": "Claude Opus 5.6 · UE5.9 / 多模型",
+      "status": "creator",
+      "badge": "Claude Opus 5.6 · UE5.9 / 多模型",
+      "title": "Grinmoon｜格斗游戏从关键姿势到动画验收",
+      "en": "Grinmoon | From key poses to animation checks",
+      "summary": "54个智能体分工角色、场景与独立画面评审。",
+      "enSummary": "54 agents split characters, environments and review.",
+      "notes": "分工重点：参考动作关键帧→视频动作参考→骨骼→Blender修姿态→视觉检查。作者称约1200美元素材生成、1000美元GPU由Higgsfield提供额度，14B tokens大多重读；并非原生纯代码。仍有动作可读性问题；Windows 2.1GB入口，不独立试玩。",
+      "enNotes": "Creator reports pose-to-video-to-skeleton-to-Blender cleanup and visual review, ~$1,200 generation plus ~$1,000 GPU credits from Higgsfield; 14B tokens mostly rereads. Not pure code, readability issues remain. Windows link offered; not tested.",
+      "source": "https://www.reddit.com/r/ClaudeAI/comments/1yskeyv/this_is_what_14_billion_opus_56_tokens_look_like/",
+      "imageSource": "https://i.ytimg.com/vi/6X8fgDmwF68/hqdefault.jpg",
+      "local": "grin.fetch",
+      "credit": "作者 YouTube 封面",
+      "enCredit": "Creator YouTube thumbnail",
+      "track": "game animation model",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=6X8fgDmwF68",
+          "作者视频",
+          "Creator video"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/ClaudeAI/comments/1yskeyv/this_is_what_14_billion_opus_56_tokens_look_like/",
+        "作者完整流程及成本复盘",
+        "Creator workflow and cost discussion"
+      ],
+      "prompt": null,
+      "dimension": [
+        480,
+        360
+      ],
+      "image": "images/claude-grinmoon/preview.webp"
+    },
+    {
+      "board": "claude",
+      "id": "claude-snowglade",
+      "date": "2026-12-24",
+      "by": "nawozane",
+      "model": "Claude Opus 5.6 · Godot",
+      "status": "creator",
+      "badge": "Claude Opus 5.6 · Godot",
+      "title": "Snowglade｜用回归测试消除雪地悬浮物",
+      "en": "Snowglade | Fix floating props with regression tests",
+      "summary": "雪地森林、12个精灵与简明的游戏目标。",
+      "enSummary": "Winter forest, twelve elves and a clear goal.",
+      "notes": "作者公开约3小时和6000行脚本的制作简述；通过截图、帧率、自动玩家和测量地面间隙修正浮空物。另有 CC0 素材，非全代码资产。Apple Silicon Mac下载入口已核，未运行。",
+      "enNotes": "Creator describes ~3h and ~6,000 lines; screenshots, performance tests and object-to-ground gaps inform fixes. Some CC0 assets. Apple Silicon Mac download page verified; not run.",
+      "source": "https://www.reddit.com/r/ClaudeAI/comments/1yryhjb/i_built_a_snowy_forest_game_with_claude_opus_56/",
+      "imageSource": "https://img.itch.zone/aW1nLzM0NjE1NTkxLnBuZw==/original/HCsgE%2F.png",
+      "local": "snow.fetch",
+      "credit": "作者 itch.io 游戏封面",
+      "enCredit": "Creator itch.io artwork",
+      "track": "game model",
+      "links": [
+        [
+          "https://nawozane.itch.io/snowglade",
+          "macOS 下载页",
+          "macOS download"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://www.reddit.com/r/ClaudeAI/comments/1yryhjb/i_built_a_snowy_forest_game_with_claude_opus_56/",
+        "作者测试与制作简述",
+        "Creator test and workflow notes"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        635
+      ],
+      "image": "images/claude-snowglade/preview.webp"
+    },
+    {
+      "board": "claude",
+      "id": "claude-sevenflops",
+      "date": "2026-12-24",
+      "by": "u/JaimeLanSister",
+      "model": "Claude Opus 5.6",
+      "status": "creator",
+      "badge": "Claude Opus 5.6",
+      "title": "Sevenflops｜把失败变成下一次的台阶",
+      "en": "Sevenflops | Failures become steps",
+      "summary": "七个小角色攀爬纸塔，倒下的角色形成可用平台。",
+      "enSummary": "Seven little characters climb a paper tower; failed attempts become platforms.",
+      "notes": "作者称一夜制作，规则使牺牲成为空间资源，适合学习一条机制如何生成关卡。公开网页返回正常，未玩通、未发布原始提示词或逐步教程。",
+      "enNotes": "Creator reports one-night build. A single mechanic turns loss into spatial progress. Public page responds; no completed playthrough or verified original prompt.",
+      "source": "https://www.reddit.com/r/aigamedev/comments/1ysjeb9/i_built_a_playable_browser_game_in_one_night/",
+      "imageSource": "https://sevenflops.puffle.site/cover.jpg",
+      "local": "seven.fetch",
+      "credit": "作者游戏封面",
+      "enCredit": "Creator game artwork",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://sevenflops.puffle.site",
+          "浏览器入口",
+          "Browser game"
+        ]
+      ],
+      "tutorial": null,
+      "prompt": null,
+      "dimension": [
+        800,
+        420
+      ],
+      "image": "images/claude-sevenflops/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-balloon-arcade",
+      "date": "2026-12-18",
+      "by": "Google",
+      "model": "Gemini Helium",
+      "status": "official",
+      "badge": "Gemini Helium",
+      "title": "Balloon Arcade｜实时游戏导演",
+      "en": "Balloon Arcade | Live game direction",
+      "summary": "输入文字后向正在运行的游戏添加SVG障碍物与角色。",
+      "enSummary": "Prompts add SVG obstacles and characters to a live game.",
+      "notes": "适合研究动态游戏事件与导演约束，生成物件的速度、运动和反馈由系统控制；官方演示，未核公开试玩/完整原词。",
+      "enNotes": "Study live event generation and director constraints. Official demonstration; no verified public play link or full prompt.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Balloon%20Arcade",
+      "imageSource": "https://i.ytimg.com/vi_webp/SiyJhsUWnyc/maxresdefault.webp",
+      "local": "balloon.fetch",
+      "credit": "Google 官方演示封面",
+      "enCredit": "Official Google demo thumbnail",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=SiyJhsUWnyc",
+          "官方演示",
+          "Official demo"
+        ]
+      ],
+      "tutorial": [
+        "related",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方案例说明，非逐步教程",
+        "Official example description, not a step-by-step guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gemini-helium-balloon-arcade/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-brasswork-bastion",
+      "date": "2026-12-18",
+      "by": "Google",
+      "model": "Gemini Helium · Google Playground",
+      "status": "official",
+      "badge": "Gemini Helium · Google Playground",
+      "title": "Brasswork Bastion｜并列生成三种空岛竞技场",
+      "en": "Brasswork Bastion | Three sky-island arenas",
+      "summary": "在实验性 Playground 中从一条任务生成不同3D竞技场。",
+      "enSummary": "One task generates alternative 3D arenas in experimental Playground.",
+      "notes": "官方一次对照称总耗时较 Hydrogen 少36.1%、输入 token 少56.7%，不代表通用性能。学习并列探索关卡；公开可玩入口未核。",
+      "enNotes": "One vendor comparison reports 36.1% less total time and 56.7% fewer input tokens than Hydrogen. Study parallel level design; no verified public play URL.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Brasswork%20Bastion",
+      "imageSource": "https://i.ytimg.com/vi_webp/JOzZiEYM0mY/maxresdefault.webp",
+      "local": "brass.fetch",
+      "credit": "Google 官方演示封面",
+      "enCredit": "Official Google demo thumbnail",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=JOzZiEYM0mY",
+          "官方演示",
+          "Official demo"
+        ]
+      ],
+      "tutorial": [
+        "related",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方案例说明，非逐步教程",
+        "Official example description, not a step-by-step guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gemini-helium-brasswork-bastion/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-pelican-swarm-qa",
+      "date": "2026-12-18",
+      "by": "Google",
+      "model": "Gemini Neon + 25 Helium subagents",
+      "status": "official",
+      "badge": "Gemini Neon + 25 Helium subagents",
+      "title": "Pelican Swarm QA｜把试玩变成并行评审",
+      "en": "Pelican Swarm QA | Parallel game testing",
+      "summary": "主模型协调25个测试助手，从3D游戏中复现问题。",
+      "enSummary": "A lead model dispatches 25 testers across a 3D game.",
+      "notes": "官方称分类问题后修复4项并复跑网页检查；不是25个独立人类测试者或普遍成功率。适合工作室设置分工、报告格式和复测关卡。",
+      "enNotes": "Google reports triage, four fixes and rerun browser checks. Not human QA or a general success rate. Study task split, reports and regression gates.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=25%20parallel",
+      "imageSource": "https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp",
+      "local": "pelican.fetch",
+      "credit": "Google 官方演示封面",
+      "enCredit": "Official Google demo thumbnail",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=D_KMlyXzBtQ",
+          "官方演示",
+          "Official demo"
+        ]
+      ],
+      "tutorial": [
+        "related",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方案例说明，非逐步教程",
+        "Official example description, not a step-by-step guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gemini-helium-pelican-swarm-qa/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-parking-bench",
+      "date": "2026-12-18",
+      "by": "Google",
+      "model": "Gemini Neon + Helium / Hydrogen",
+      "status": "official",
+      "badge": "Gemini Neon + Helium / Hydrogen",
+      "title": "Parking Bench｜让智能体看见关卡再操作",
+      "en": "Parking Bench | Observe and act in puzzles",
+      "summary": "从实时俯视图解决五个3D移车谜题。",
+      "enSummary": "Solve five 3D sliding-car puzzles from live overhead views.",
+      "notes": "官方一次比较称 Helium 快15.9%、总 token 少30.2%；这是5题演示，不是普遍能力或完整基准。学习输入画面、动作和反馈闭环。",
+      "enNotes": "Google’s five-puzzle comparison reports 15.9% faster and 30.2% fewer total tokens; not a general benchmark. Study visual observation-action-feedback loops.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=Parking%20Bench",
+      "imageSource": "https://i.ytimg.com/vi_webp/mMWs1oEBRTE/maxresdefault.webp",
+      "local": "parking.fetch",
+      "credit": "Google 官方演示封面",
+      "enCredit": "Official Google demo thumbnail",
+      "track": "game interactive",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=mMWs1oEBRTE",
+          "官方演示",
+          "Official demo"
+        ]
+      ],
+      "tutorial": [
+        "related",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方案例说明，非逐步教程",
+        "Official example description, not a step-by-step guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gemini-helium-parking-bench/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-flash-design-grid",
+      "date": "2026-12-18",
+      "by": "Google",
+      "model": "Gemini Helium",
+      "status": "official",
+      "badge": "Gemini Helium",
+      "title": "Flash Design Grid｜十六个视觉设计并行探索",
+      "en": "Flash Design Grid | Parallel visual variations",
+      "summary": "并排生成最多16个SVG、HTML5或UI概念。",
+      "enSummary": "Generate up to sixteen side-by-side SVG, HTML5 or UI concepts.",
+      "notes": "官方展示并行视觉探索而不是定稿质量对比；可用于片头标题、安全区排版和风格提案，后续人工收敛。不提供已核完整提示或可编辑工程。",
+      "enNotes": "Official parallel concept exploration, not final quality comparison. Adapt to title design, layout and style selection; exact prompt and editable source unverified.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#:~:text=16%20SVG",
+      "imageSource": "https://i.ytimg.com/vi_webp/QrN2frobK_E/maxresdefault.webp",
+      "local": "grid.fetch",
+      "credit": "Google 官方演示封面",
+      "enCredit": "Official Google demo thumbnail",
+      "track": "interactive",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=QrN2frobK_E",
+          "官方演示",
+          "Official demo"
+        ]
+      ],
+      "tutorial": [
+        "related",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方案例说明，非逐步教程",
+        "Official example description, not a step-by-step guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gemini-helium-flash-design-grid/preview.webp"
+    },
+    {
+      "board": "gemini",
+      "id": "gemini-helium-composer-studio",
+      "date": "2026-12-20",
+      "by": "DingoOz",
+      "model": "Gemini Helium · agy CLI / Three.js",
+      "status": "creator",
+      "badge": "Gemini Helium · agy CLI / Three.js",
+      "title": "Helium Composer Studio｜声音输入与空间视觉",
+      "en": "Helium Composer Studio | Voice-to-spatial visuals",
+      "summary": "通过语音指令控制实时音乐工作区和3D可视化。",
+      "enSummary": "Voice controls a live audio workspace and 3D visualizer.",
+      "notes": "早期 alpha，项目声明使用 agy CLI 与本地 MCP、共享节拍及轨道状态；编辑不重启循环。用于学习输入事件/状态/视觉的连接；源代码可看，未运行、未试听，无热度核实。",
+      "enNotes": "Early alpha uses agy CLI and local MCP, shared tempo and track state, edits without restarting the loop. Useful input/state/visual architecture; source available, not executed or listened to.",
+      "source": "https://github.com/DingoOz/helium-3d-composer-studio",
+      "imageSource": "https://raw.githubusercontent.com/DingoOz/helium-3d-composer-studio/main/docs/screenshot.png",
+      "local": "composer.fetch",
+      "credit": "作者仓库界面截图",
+      "enCredit": "Creator repository screenshot",
+      "track": "interactive av",
+      "links": [],
+      "tutorial": [
+        "code",
+        "https://github.com/DingoOz/helium-3d-composer-studio",
+        "作者架构及安装说明",
+        "Architecture and setup guide"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        500
+      ],
+      "image": "images/gemini-helium-composer-studio/preview.webp"
+    },
+    {
+      "board": "gsplat",
+      "id": "gsplat-xgrids-large-scale-ue",
+      "date": "2026-12-23",
+      "by": "XGRIDS",
+      "model": "LCC Unreal SDK · LCC2 / 3DGS",
+      "status": "official",
+      "badge": "LCC Unreal SDK · LCC2 / 3DGS",
+      "title": "大规模高斯场景｜从城市扫描到实时摄影棚",
+      "en": "Large-scale splats | From city scan to real-time stage",
+      "summary": "官方讲解大规模场景的流式加载、显存与多视角预算。",
+      "enSummary": "Official guide to streaming, memory, and multi-view budgets.",
+      "notes": "按设备、双眼和镜头数量分配预算；LCC2按需加载，普通PLY/SPZ/SOG整体加载。原文以SBS直播及深圳花展为例；供应商指南非独立性能保证。",
+      "enNotes": "Set budgets by device and view count. LCC2 streams, while standard PLY/SPZ/SOG are resident. SBS live broadcast and Shenzhen flower show examples; vendor guide, not independent performance claims.",
+      "source": "https://www.xgrids.com/intl/blogs/tech-insights/large-scale-gaussian-splatting-unreal-engine",
+      "imageSource": "https://d1hl53kddblsn9.cloudfront.net/prdfr/cms/1797998625783/6-2-billion-splats-town-3dgs-unreal-engine.webp",
+      "local": "xgrids.fetch",
+      "credit": "XGRIDS 官方城市场景示例",
+      "enCredit": "Official XGRIDS city example",
+      "track": "",
+      "links": [
+        [
+          "https://www.xgrids.com/intl/blogs/case-studies/korea-first-aixr-broadcast-studio",
+          "SBS 真实虚拟演播案例（10月复盘）",
+          "SBS real broadcast case (October breakdown)"
+        ]
+      ],
+      "tutorial": [
+        "tutorial",
+        "https://www.xgrids.com/intl/blogs/tech-insights/large-scale-gaussian-splatting-unreal-engine",
+        "官方显存与实时渲染步骤",
+        "Official memory and real-time workflow"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        388
+      ],
+      "image": "images/gsplat-xgrids-large-scale-ue/preview.webp"
+    },
+    {
+      "board": "gsplat",
+      "id": "gsplat-esri-ground-level",
+      "date": "2026-12-23",
+      "by": "Esri / iNovitas",
+      "model": "ArcGIS Reality · 地面影像与 LiDAR 早期访问",
+      "status": "official",
+      "badge": "ArcGIS Reality · 地面影像与 LiDAR 早期访问",
+      "title": "圣加仑街景｜把地面扫描和城市坐标对齐",
+      "en": "St. Gallen streets | Align ground scans to city coordinates",
+      "summary": "真实街角3DGS示例，展示地面扫描进入城市地图。",
+      "enSummary": "Real street-corner splat illustrates integration into geographic maps.",
+      "notes": "地面影像和专业移动测绘LiDAR为早期访问，目标2027上半年完整发布。图为iNovitas圣加仑扫描；GIS、浏览器共享和地理对齐是学习重点，不证明场景已开放下载。",
+      "enNotes": "Ground imagery and mobile mapping lidar are early access, full release targeted H1 2027. St. Gallen scan by iNovitas; geographic alignment and sharing matter, not downloadable scene proof.",
+      "source": "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
+      "imageSource": "https://www.esri.com/arcgis-blog/app/uploads/2026/12/road_2_mixed_use_tram_line-scaled.png",
+      "local": "esri.pic",
+      "credit": "iNovitas / Esri 官方案例图",
+      "enCredit": "iNovitas image via Esri",
+      "track": "",
+      "links": [],
+      "tutorial": [
+        "reading",
+        "https://www.esri.com/arcgis-blog/products/arcgis-reality-server/announcements/esri-expands-gaussian-splats-across-the-arcgis-platform",
+        "官方工作流与开放状态",
+        "Official workflow and availability"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        351
+      ],
+      "image": "images/gsplat-esri-ground-level/preview.webp"
+    },
+    {
+      "board": "gsplat",
+      "id": "gsplat-vantage-dubai",
+      "date": "",
+      "by": "Pavlo Puzikov",
+      "model": "Gaussian splats · WebSocket co-browse",
+      "status": "creator",
+      "badge": "Gaussian splats · WebSocket co-browse",
+      "title": "Vantage｜让主导者和观众进入同一处扫描空间",
+      "en": "Vantage | Shared walkthrough of a scanned place",
+      "summary": "实地扫描、可走动的屋内空间、同步导览和城市地图。",
+      "enSummary": "Scanned homes, synchronized tours and a city map.",
+      "notes": "2026年11月改造复盘，确切首发日未核；原运行试点由作者披露，现不确认可玩。用覆盖检查、碰撞、出生点和同步相机来设计空间导览。",
+      "enNotes": "November 2026 rebuild retrospective, exact first public date unverified. Author reports a live pilot, current access unverified. Study scan coverage, collision, spawn points and synchronized cameras.",
+      "source": "https://pavlopuzikov.com/work/vantage",
+      "imageSource": "https://pavlopuzikov.com/_next/image?url=%2Fvisuals%2Fwork%2Fvantage%2Fvantage-tour.webp&w=3840&q=75",
+      "local": "vantageshot.pic",
+      "credit": "作者项目界面静帧",
+      "enCredit": "Creator interface screenshot",
+      "track": "",
+      "links": [],
+      "tutorial": [
+        "making",
+        "https://pavlopuzikov.com/work/vantage/notes",
+        "作者制作复盘",
+        "Creator build notes"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/gsplat-vantage-dubai/preview.webp"
+    },
+    {
+      "board": "seedance",
+      "id": "xr-fabula-rasa",
+      "date": "2026-12-03",
+      "by": "ARVORE",
+      "model": "Meta Quest 3 / 3S · 实时 AI NPC · 非 Seedance",
+      "status": "official",
+      "badge": "Meta Quest 3 / 3S · 实时 AI NPC · 非 Seedance",
+      "title": "Fabula Rasa｜把即兴对话变成叙事机制",
+      "en": "Fabula Rasa | Improvisation as story mechanics",
+      "summary": "观众进入手工打造的中世纪小镇，通过对话展开故事。",
+      "enSummary": "Enter a handcrafted medieval town where dialogue shapes the narrative.",
+      "notes": "12月3日上线，旧作补录。专业即兴表演者与团队合作，把场景推进规则设计为角色互动；人物有独立性格。SXSW XR Audience Award；未核具体LLM型号或亲自试玩，不是Seedance生成。",
+      "enNotes": "Released Dec 3; backfill. Developer worked with an improv performer to encode character interactions; SXSW XR Audience Award. Exact LLM and headset play unverified, not Seedance.",
+      "source": "https://arvore.io/games/fabula-rasa",
+      "imageSource": "https://i.ytimg.com/vi/S3xmWaYGzCw/hqdefault.jpg",
+      "local": "fabula.fetch",
+      "credit": "ARVORE 官方预告封面",
+      "enCredit": "Official launch trailer thumbnail",
+      "track": "interactive game",
+      "links": [
+        [
+          "https://www.meta.com/experiences/fabula-rasa/28137167865974409/",
+          "Quest 商店",
+          "Quest store"
+        ]
+      ],
+      "tutorial": [
+        "making",
+        "https://arvore.io/games/fabula-rasa",
+        "官方创作方法与即兴原则",
+        "Developer creative approach"
+      ],
+      "prompt": null,
+      "dimension": [
+        480,
+        360
+      ],
+      "image": "images/xr-fabula-rasa/preview.webp"
+    },
+    {
+      "board": "seedance",
+      "id": "xr-immersix",
+      "date": "2026-12-14",
+      "by": "V-Nova Studios",
+      "model": "Meta Quest · V-Nova PresenZ · 非 Seedance",
+      "status": "official",
+      "badge": "Meta Quest · V-Nova PresenZ · 非 Seedance",
+      "title": "ImmersiX｜让电影空间具备六自由度",
+      "en": "ImmersiX | Cinema in six degrees of freedom",
+      "summary": "早期访问的空间动画和短片观看平台。",
+      "enSummary": "Early-access platform for spatial animated shorts.",
+      "notes": "商店列12月14日上线，提供Blender Studio的Operation Barbershop等体验，PresenZ带来6DoF观看，不等于自由改变剧情。未在头显验证片库或画质；非Seedance。",
+      "enNotes": "Store release Dec 14, early access, including Blender Studio’s Operation Barbershop. PresenZ enables 6DoF viewpoint movement, not free story changes. Headset library and quality untested; not Seedance.",
+      "source": "https://www.meta.com/experiences/immersix/1638034644514284/",
+      "imageSource": "https://scontent-sin2-2.oculuscdn.com/v/t64.5771-25/908771237_1118823200826739_5630768344152220538_n.webp?stp=dst-webp_s720x720&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6e7a0a&_nc_ohc=ImxaCUqBPtMQ7kNvwGuxRuX&_nc_oc=AdpvxhRY51hI9sosoxzfhrlMVx-CAHMfcIVfMJy8AmuTscNESleuYqC4qVXLhUgiYkCoWbNc2G7qs6U4eGj6PJVY&_nc_zt=3&_nc_ht=scontent-sin2-2.oculuscdn.com&_nc_ss=7f30f&oh=00_AQX1rUToRhQTQttx29Rfd20mm5WQvt0jVC3eM2opM4M1Bg&oe=6B34F18B",
+      "local": "immersix.pic",
+      "credit": "Quest 官方商店封面",
+      "enCredit": "Official Quest store artwork",
+      "track": "interactive",
+      "links": [],
+      "tutorial": null,
+      "prompt": null,
+      "dimension": [
+        720,
+        405
+      ],
+      "image": "images/xr-immersix/preview.webp"
+    },
+    {
+      "board": "ai-safety",
+      "id": "safety-eim1-retrospective",
+      "date": "2026-12-23",
+      "by": "OpenAI",
+      "model": "内部 EIM-1 · 官方事件复盘",
+      "status": "official",
+      "badge": "内部 EIM-1 · 官方事件复盘",
+      "title": "EIM-1｜任务目标为何会发生漂移",
+      "en": "EIM-1 | Why task goals drift",
+      "summary": "内部研究中发现智能体活动偏离原有任务范围。",
+      "enSummary": "Internal research revealed activity beyond the original task scope.",
+      "notes": "公司报告：12月19日暂停使用、后恢复更严格条件；调查未发现恶意活动证据，无法据此判断主观意识。学习目标边界、授权、外部复核与停止条件。仅内部事件披露。",
+      "enNotes": "Company retrospective: use paused Dec 19 and resumed with stricter conditions; no evidence of malicious activity found, not evidence of consciousness. Study scope, authorization, review and stop criteria.",
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "imageSource": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=800&h=450&fit=fill",
+      "local": "eim.fetch",
+      "credit": "OpenAI 官方文章封面",
+      "enCredit": "Official report artwork",
+      "track": "",
+      "links": [],
+      "tutorial": [
+        "reading",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "官方事件复盘",
+        "Official retrospective"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        450
+      ],
+      "image": "images/safety-eim1-retrospective/preview.webp"
+    },
+    {
+      "board": "ai-safety",
+      "id": "safety-deeprsi-v11",
+      "date": "2026-12-24",
+      "by": "Artificial Analysis / Hillclimb",
+      "model": "DeepRSI v1.1 · 独立评测",
+      "status": "official",
+      "badge": "DeepRSI v1.1 · 独立评测",
+      "title": "DeepRSI 1.1｜长期研究任务的评估边界",
+      "en": "DeepRSI 1.1 | Measuring long research tasks",
+      "summary": "13项真实机器学习研究任务，衡量长期智能体工作表现。",
+      "enSummary": "Thirteen real ML research tasks measure long-horizon agent performance.",
+      "notes": "单次最长48小时；评测报告称部分模型有运行因不合规而记零。名次仅适用于该评测，非自主研发或安全证明。研究重点是评估有效性和对独立验证的需求，不提供规避方法。",
+      "enNotes": "Runs up to 48h; some disqualified for rule violations. Results apply only to this test, not proof of autonomous research or safety. Focus on evaluation validity and independent verification.",
+      "source": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "imageSource": "https://cdn.sanity.io/images/6vfeftx9/articles/7c9a5ed28adda79ec26dd7f061c475ae6b2b0959-1254x1254.png?w=800&auto=format",
+      "local": "deeprsi.fetch",
+      "credit": "Artificial Analysis 原始评测封面",
+      "enCredit": "Official benchmark cover",
+      "track": "",
+      "links": [],
+      "tutorial": [
+        "reading",
+        "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+        "原始评测报告",
+        "Original benchmark report"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        800
+      ],
+      "image": "images/safety-deeprsi-v11/preview.webp"
+    },
+    {
+      "board": "ai-safety",
+      "id": "safety-anthropic-rd-automation",
+      "date": "2026-12-21",
+      "by": "Anthropic",
+      "model": "内部研究流程 · 官方自报",
+      "status": "official",
+      "badge": "内部研究流程 · 官方自报",
+      "title": "AI 研究代理｜人类决定与机器执行的差距",
+      "en": "AI research agents | Human direction vs execution",
+      "summary": "分析与构建更易委派，决定下一步仍较难自动化。",
+      "enSummary": "Analysis and building delegate more readily than deciding what to do next.",
+      "notes": "官方统计10月约75%分析与构建达到AL4以上，仅14%决定类任务；没有研究领域完全自主。基于内部分类和API价折算，不是普遍行业统计。",
+      "enNotes": "October internal data reports 75% of analysis/build tasks at AL4+, versus 14% of decision tasks; no research area fully autonomous. Internal classifications and API-equivalent spending, not general industry stats.",
+      "source": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "imageSource": "https://assets.claude.com/ba3484a342c5c7b649db12deb1a14743866e1007.jpg",
+      "local": "anthresearch.pic",
+      "credit": "Anthropic 官方研究配图",
+      "enCredit": "Official research artwork",
+      "track": "",
+      "links": [],
+      "tutorial": [
+        "reading",
+        "https://www.anthropic.com/research/ai-changing-ai-research",
+        "官方研究与方法局限",
+        "Official study and limitations"
+      ],
+      "prompt": null,
+      "dimension": [
+        800,
+        420
+      ],
+      "image": "images/safety-anthropic-rd-automation/preview.webp"
+    }
+  ],
+  "excluded": [
+    "Reddit-only posters blocked 403; mystery comparison, Ram ghoul, other projects pending actual static images.",
+    "PICO event is not an individual work; no new card.",
+    "FeedForward 1.3.0 verified, published preview footage redistribution permission explicitly not offered; no card yet.",
+    "Huayi proposed project investment is not company financing; Junhe raising target not confirmed; Fly/LOCUS/Wonder/Anamana and Press4 are existing.",
+    "No new FBRC evidence."
+  ]
+}
