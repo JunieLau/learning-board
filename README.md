@@ -1,5 +1,7 @@
 # AI 影像学习 / Creative Learning
 
+2026-12-27：仅 OpenAI 栏新增 6 张：Ben Mildenhall 的人物特写对照及五个 Animating worlds 独立官方研究短片（成片与网格链接）。单片 Voyager 型号未公布，不误标 Ada；Ben 封面明确 Astra 6.3，原帖热度非播放量。
+
 2026-12-26：周六更新 23 张（OpenAI 6、Claude 3、Gemini 6、高斯泼溅 3、沉浸影像 2、AI 安全 3）。PICO 无核实新作品，融资/FBRC 无合格增量。官方示例、独立复做、改写 brief 和已核原词区分。热度未核不编造。
 
 2026-12-25：周五仅 OpenAI 新增 10 张。GPT-Ada / Voyager 官方独立动画、候选型号拉力赛及公开 Astra 复做、跨模型智能体街球和声音驱动游戏。原始提示词按官方示例方向与作者实际输入区分；没有独立热度及试玩验证不编造。
