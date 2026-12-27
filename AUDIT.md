@@ -537,3 +537,14 @@ Junie 2026-11-27 提出加一个「高斯泼溅版」，并甩来一条小红书
 ### 2026-12-23 OpenAI 日更
 
 仅核查 OpenAI；新收六项。来源、图源、真实日期、模型披露、数据口径详见 records/cycles/2026-12-23-wednesday.json。XCM Ink 去重；Pyramids 封面 403，不凑数。
+
+## 2026-12-27 72 小时例行更新
+
+官方型号查于 2026-12-27（亚洲/上海）：Anthropic 型号表列出 Claude Fable 5.2、Opus 5.6、Sonnet 5.6、Haiku 5.5；OpenAI 模型页旗舰为 GPT-6.3 Astra。
+
+本轮新增 6 张，均未在更新前的线上板出现：
+
+- Claude：Ember《Holy Bible anime》（2026-12-26 03:22，独立创作者，Claude Opus 5.6 + Higgsfield）；Meng To 等距 ARPG 实验（2026-12-25 23:04，Opus 5.6 + Seedream 5.0 Pro + Muse Video 2 + Tripo3D）；Daniel Zambrini 松鼠第一人称纯代码短片（2026-12-22 20:31）；Tony / @EnvolDev《Cathedral of Ice》四模型横评（2026-12-22 16:06，规范记录只在 Claude 板）。
+- OpenAI：Arav Srinivas《The Life of a Bee》（2026-12-26 23:59，Perplexity 产品方展示，Astra 6.3 与 Opus 5.6，规范记录只在 OpenAI 板）；Justin Ankrom 翼装飞行游戏（2026-12-24 08:31，OpenAI 员工实测，GPT-6.3 Astra + 声音模型）。
+
+指标来自 X API，核验于 2026-12-27 约 23:02 亚洲/上海。逐卡依据与限度写在卡片详情。未合并旧的未合并 PR #57、#61、#68。

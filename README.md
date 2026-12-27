@@ -1,3 +1,5 @@
+2026-12-27 晚 72 小时例行更新：Claude 板新增 4 张（Ember 圣经动画、Meng To 等距 ARPG、松鼠第一人称短片、Cathedral of Ice 横评），OpenAI 板新增 2 张（The Life of a Bee、翼装飞行游戏）。
+
 # AI 影像学习 / Creative Learning
 
 2026-12-27：仅 OpenAI 栏新增 6 张：Ben Mildenhall 的人物特写对照及五个 Animating worlds 独立官方研究短片（成片与网格链接）。单片 Voyager 型号未公布，不误标 Ada；Ben 封面明确 Astra 6.3，原帖热度非播放量。

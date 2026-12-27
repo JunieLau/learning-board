@@ -1,0 +1,93 @@
+{
+  "cycle": "2026-12-27-72h-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-27 23:02 Asia/Shanghai",
+  "official_models": {
+    "anthropic": "https://docs.anthropic.com/en/docs/about-claude/models/overview 列出 Claude Fable 5.2、Claude Opus 5.6（claude-opus-5-6）、Claude Sonnet 5.6、Claude Haiku 5.5",
+    "openai": "https://developers.openai.com/api/docs/models 旗舰为 GPT-6.3 Astra；并列 GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna。本轮新增 OpenAI 卡按作者原话标 GPT-6.3 Astra / Astra 6.3，不写成 GPT-6.2 Astra。"
+  },
+  "added": [
+    {
+      "id": "claude-ember-bible-anime",
+      "board": "claude",
+      "title": "Holy Bible anime",
+      "source": "https://x.com/emberclips_ai/status/2136543010812997968",
+      "published": "2026-12-26T03:22:03+08:00",
+      "views": 13575994,
+      "likes": 118690,
+      "quotes": 2064,
+      "replies": 2639,
+      "bookmarks": 117069
+    },
+    {
+      "id": "claude-mengto-brinehallow",
+      "board": "claude",
+      "title": "Brinehallow isometric ARPG",
+      "source": "https://x.com/MengTo/status/2136478194568188283",
+      "published": "2026-12-25T23:04:30+08:00",
+      "views": 797742,
+      "likes": 5942,
+      "quotes": 101,
+      "replies": 427,
+      "bookmarks": 3682
+    },
+    {
+      "id": "opus56-squirrel-pov",
+      "board": "claude",
+      "title": "The World Through the Eyes of a Squirrel",
+      "source": "https://x.com/DanielZambrini/status/2135352552531108343",
+      "published": "2026-12-22T20:31:36+08:00",
+      "views": 978540,
+      "likes": 9074,
+      "quotes": 188,
+      "replies": 452,
+      "bookmarks": 6058
+    },
+    {
+      "id": "claude-cathedral-of-ice-quad",
+      "board": "claude",
+      "title": "Cathedral of Ice",
+      "source": "https://x.com/EnvolDev/status/2135285873713533202",
+      "published": "2026-12-22T16:06:38+08:00",
+      "views": 214642,
+      "likes": 520,
+      "quotes": 13,
+      "replies": 47,
+      "bookmarks": 270
+    },
+    {
+      "id": "astra63-bee-life",
+      "board": "openai",
+      "title": "The Life of a Bee",
+      "source": "https://x.com/AravSrinivas/status/2136854512023507365",
+      "published": "2026-12-26T23:59:51+08:00",
+      "views": 160727,
+      "likes": 1536,
+      "quotes": 60,
+      "replies": 157,
+      "bookmarks": 584
+    },
+    {
+      "id": "astra63-wingsuit-audio-game",
+      "board": "openai",
+      "title": "Wingsuit audio game",
+      "source": "https://x.com/jankrom123/status/2135896120991654164",
+      "published": "2026-12-24T08:31:32+08:00",
+      "views": 140821,
+      "likes": 1617,
+      "quotes": 24,
+      "replies": 65,
+      "bookmarks": 523
+    }
+  ],
+  "not_added": [
+    "PR #57、#61、#68 仍未合并；本轮不合并这些旧分支，只把其中仍未上线且本轮复核仍达标的松鼠、Cathedral of Ice、翼装游戏重新写入当前 main。",
+    "Claude 3D Builds 与 OpenAI 声音生成是官方产品发布，本轮优先作品本身，未作为新增。",
+    "Amir Mušić 12 月 12 日机械手对照超出近 7 天窗口，未回补。",
+    "独立创作者的 GPT-6.3 Astra 新作里，−34° 驾驶游戏约 2.1 万浏览、99 赞，圣诞树纯代码短片约 1.2 万浏览、69 赞，未达到本轮已收录作品的明显传播，保留为候选。"
+  ],
+  "counts_after": {
+    "claude": 105,
+    "openai": 155
+  }
+}
