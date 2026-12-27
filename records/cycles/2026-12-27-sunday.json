@@ -1,0 +1,179 @@
+{
+  "cycle": "2026-12-27-sunday",
+  "asOf": "2026-12-27",
+  "counts": {
+    "openai": 6
+  },
+  "models": {
+    "OpenAI": "GPT-Ada limited invitation preview; GPT-6.3 Astra public flagship; GPT-Image-2.6 Sunburst and Flare listed in public catalog; EIM-1 internal research only; no newer creative model verified."
+  },
+  "sources": [
+    "https://developers.openai.com/api/docs/models",
+    "https://openai.com/index/voyager/",
+    "https://openai.com/index/animating-worlds/",
+    "https://openai.com/research/index/",
+    "https://x.com/BenMildenhall/status/2136197002346263020"
+  ],
+  "cards": [
+    {
+      "id": "astra-ben-orange-comparison",
+      "date": "2026-12-24",
+      "by": "Ben Mildenhall (@BenMildenhall)",
+      "model": "GPT-6.3 Astra（Codex） / Muse Video 2",
+      "status": "creator",
+      "title": "剥橙子对照｜真实人物、手部与有机材质",
+      "en": "Peeling an orange | Diffusion versus editable 3D",
+      "summary": "上：Muse Video 2；下：Astra 6.3、Blender / Cycles。作者特意要求其它视角也成立。",
+      "enSummary": "Top: Muse Video 2. Bottom: Astra 6.3 in Codex, Blender/Cycles. The creator asked for consistency from other angles.",
+      "notes": "作者原帖及视频封面：Muse 54.6 秒、每段 $0.80；Codex 开始渲染前 8 小时24分、API 等价 $315.37，并非实际扣费或完成渲染时间。作者称从视频取了部分贴图，手指、眼球和侧脸存在缺陷；不应把匹配单一机位当作真实三维一致。测试用了 Astra 6.3（封面明确标注），不是 Ada；未公开完整逐字原提示词。",
+      "enNotes": "Creator’s comparison: Muse 54.6 s and $0.80 per clip; Codex 8h24m to start rendering and $315.37 API equivalent, not a billed amount or end-to-end render time. Some textures were extracted from the reference. Hands, eyes and alternative angles remain imperfect. The cover identifies Astra 6.3, not Ada. The full verbatim prompt is not released.",
+      "source": "https://x.com/BenMildenhall/status/2136197002346263020",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136190503020625920/img/-v3R8TT0OLWsbdom.jpg",
+      "tutorial": [
+        "making",
+        "https://x.com/BenMildenhall/status/2136197002346263020",
+        "作者对通宵复做、参考视频取纹理、多机位检查和渲染成本的复盘",
+        "Creator’s account of overnight reconstruction, texture extraction, multi-angle review and render cost"
+      ],
+      "track": "model animation",
+      "metrics": {
+        "views": 303453,
+        "likes": 2398,
+        "replies": 146,
+        "retweets": 161
+      },
+      "width": 800,
+      "height": 800
+    },
+    {
+      "id": "voyager-study-summer-turn",
+      "date": "2026-12-23",
+      "by": "OpenAI · Animating worlds",
+      "model": "Voyager 预览 · 单片型号未公布",
+      "status": "unspecified",
+      "title": "A Summer in One Turn｜一件道具连接两人",
+      "en": "Two-character blocking around a shared prop",
+      "summary": "两位人物共同托住餐盘：把手部接触和视线纳入调度。",
+      "enSummary": "Two figures share a tray: study contact points and eye lines.",
+      "notes": "从渲染与网格对照检查两个人物、手部接触、餐盘与光照分别如何呈现；不要只审最终构图。 2026-12-23 为官方合集发布日期；原提示词、单片模型、作者姓名和独立热度未公布。",
+      "enNotes": "Compare render and mesh for the two figures, hand contact, shared tray and lighting rather than judging only composition. Date is the official collection publication; individual model, artist, prompt and independent reach are not disclosed.",
+      "source": "https://openai.com/index/animating-worlds/#animation-studies",
+      "render": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/a9a6b207-58c1-4ccb-8ed5-4f7398ee16d8.mp4",
+      "mesh": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/a96b60c7-a351-4b2f-ae7b-f496e88a1f75.mp4",
+      "image": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/3a1e2178-5f82-4a1b-98ce-776c5028645c.webp",
+      "tutorial": [
+        "related",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen",
+        "同一官方发布的代码到画面拆解；本片具体制作步骤未公开",
+        "Related official code-to-screen breakdown, not a tutorial for this film."
+      ],
+      "track": "model animation",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "voyager-study-glassworks",
+      "date": "2026-12-23",
+      "by": "OpenAI · Animating worlds",
+      "model": "Voyager 预览 · 单片型号未公布",
+      "status": "unspecified",
+      "title": "Glassworks｜热材料与工人手势",
+      "en": "Glassworks | Hot materials and hand gestures",
+      "summary": "玻璃匠与发光熔融材质同框，适合研究透光材质及手部动作。",
+      "enSummary": "A glassworker and glowing molten material share the frame; study translucency and gestures.",
+      "notes": "比较玻璃形体、工作台、人物网格与高温发光效果。材质参数、物理模拟细节未逐片公开，不把画面推断当做制作事实。 2026-12-23 为官方合集发布日期；原提示词、单片模型、作者姓名和独立热度未公布。",
+      "enNotes": "Compare glass geometry, table, character mesh and emissive appearance. Per-film material and simulation settings are not disclosed. Date is the official collection publication; individual model, artist, prompt and independent reach are not disclosed.",
+      "source": "https://openai.com/index/animating-worlds/#animation-studies",
+      "render": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/ff629f5f-9728-43fa-a1bb-6b8fc0fb8c33.mp4",
+      "mesh": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/32eb5c9a-ac06-47f4-9ae1-f1585867015d.mp4",
+      "image": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/e1c49bff-5459-4458-bef1-0030dea8b927.webp",
+      "tutorial": [
+        "related",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen",
+        "同一官方发布的代码到画面拆解；本片具体制作步骤未公开",
+        "Related official code-to-screen breakdown, not a tutorial for this film."
+      ],
+      "track": "model animation",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "voyager-study-jointed-rail",
+      "date": "2026-12-23",
+      "by": "OpenAI · Animating worlds",
+      "model": "Voyager 预览 · 单片型号未公布",
+      "status": "unspecified",
+      "title": "Nocturne for Jointed Rail｜桥拱、雾气和车窗的层次",
+      "en": "Nocturne for Jointed Rail | Scale, fog and lit windows",
+      "summary": "列车穿过石拱桥的画面，适合研究重复结构与远景氛围。",
+      "enSummary": "A train on a stone viaduct: study repeating geometry and atmospheric depth.",
+      "notes": "可将桥拱、车厢、车窗光、远山与雾分别作为可控的层；参考渲染／网格对照验证场景结构，而不是假定某种具体软件或模拟方式。 2026-12-23 为官方合集发布日期；原提示词、单片模型、作者姓名和独立热度未公布。",
+      "enNotes": "Use the render/mesh comparison to study bridges, carriages, lit windows, distant landscape and fog as controllable layers. No specific software or simulation is confirmed. Date is the official collection publication; individual model, artist, prompt and independent reach are not disclosed.",
+      "source": "https://openai.com/index/animating-worlds/#animation-studies",
+      "render": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/eeb06178-c478-4129-b761-bc98234951a3.mp4",
+      "mesh": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/7cc16765-3e79-4bf9-9503-e8c1580087ce.mp4",
+      "image": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/2055af83-12a9-4ac8-992a-32138e8e2c46.webp",
+      "tutorial": [
+        "related",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen",
+        "同一官方发布的代码到画面拆解；本片具体制作步骤未公开",
+        "Related official code-to-screen breakdown, not a tutorial for this film."
+      ],
+      "track": "model animation",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "voyager-study-birthday-machine",
+      "date": "2026-12-23",
+      "by": "OpenAI · Animating worlds",
+      "model": "Voyager 预览 · 单片型号未公布",
+      "status": "unspecified",
+      "title": "The Birthday Machine｜用机关道具做视觉叙事",
+      "en": "The Birthday Machine | Storytelling through a mechanical prop",
+      "summary": "绿色小盒、滑轮与绳索组成场景，适合研究机构、绳与物件之间的关系。",
+      "enSummary": "A green box, pulley and cord invites study of props, pulleys and strings.",
+      "notes": "用网格对照辨认连接点、悬挂构件和空间位置，再看渲染效果；制作学习点是道具关系与动作逻辑，不是宣称已公开驱动代码。 2026-12-23 为官方合集发布日期；原提示词、单片模型、作者姓名和独立热度未公布。",
+      "enNotes": "Use the mesh to inspect connection points, suspended parts and spatial layout before judging the render. This is a study suggestion, not a released rig or code. Date is the official collection publication; individual model, artist, prompt and independent reach are not disclosed.",
+      "source": "https://openai.com/index/animating-worlds/#animation-studies",
+      "render": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/26423ea7-a953-4622-827b-a72571b92547.mp4",
+      "mesh": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/64ac2066-3eb6-47fa-ba7f-1540568ddec2.mp4",
+      "image": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/2e169dbb-77d2-4c48-9b43-ca79f858f134.webp",
+      "tutorial": [
+        "related",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen",
+        "同一官方发布的代码到画面拆解；本片具体制作步骤未公开",
+        "Related official code-to-screen breakdown, not a tutorial for this film."
+      ],
+      "track": "model animation",
+      "width": 480,
+      "height": 270
+    },
+    {
+      "id": "voyager-study-moon-fisher",
+      "date": "2026-12-23",
+      "by": "OpenAI · Animating worlds",
+      "model": "Voyager 预览 · 单片型号未公布",
+      "status": "unspecified",
+      "title": "The Moon Fisher｜把日常尺度变成奇幻空间",
+      "en": "The Moon Fisher | Everyday scale becomes fantasy",
+      "summary": "小人坐在巨大蓝色杯沿，水面映出弯月，适合研究尺度与物件转义。",
+      "enSummary": "A tiny figure sits on the rim of an oversized blue cup with a crescent in the water; study scale and visual metaphor.",
+      "notes": "渲染／网格对照可用于审视杯子、人物、钓竿与水面之间的空间关系；将颜色、材质及构图独立分析。 2026-12-23 为官方合集发布日期；原提示词、单片模型、作者姓名和独立热度未公布。",
+      "enNotes": "Compare the render and mesh to examine the relationship of cup, figure, fishing rod and water, then analyse colour, material and composition separately. Date is the official collection publication; individual model, artist, prompt and independent reach are not disclosed.",
+      "source": "https://openai.com/index/animating-worlds/#animation-studies",
+      "render": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/3bc49559-b79b-45db-b9b7-2e68ba15c899.mp4",
+      "mesh": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/73123fff-327d-4748-8e41-fe621d7dd507.mp4",
+      "image": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/08d4469a-b44d-4fcf-8758-0071958f772b.webp",
+      "tutorial": [
+        "related",
+        "https://openai.com/index/animating-worlds/#from-code-to-screen",
+        "同一官方发布的代码到画面拆解；本片具体制作步骤未公开",
+        "Related official code-to-screen breakdown, not a tutorial for this film."
+      ],
+      "track": "model animation",
+      "width": 480,
+      "height": 270
+    }
+  ]
+}
