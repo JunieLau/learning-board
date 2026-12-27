@@ -1,7 +1,7 @@
 // Card-level tutorial destinations. A bare project or video link is not a tutorial.
 (() => {
   const labels={"tutorial":["教程","Tutorial"],"making":["制作过程","Making-of"],"code":["源码与说明","Source & notes"],"notes":["提示词来源","Prompt source"],"related":["相关教程","Related guide"],"reading":["研究资料","Research"],"replica":["复做拆解","Recreation"],"missing":["暂无教程","No guide yet"]};
-  const entries={
+  const entries={"claude-ember-bible-anime":["making","https://x.com/emberclips_ai/status/2136582945460953103","作者制作说明，不是逐步教程","Creator making-of note, not a step-by-step tutorial"],"claude-mengto-brinehallow":["missing",null,"暂未找到公开教程","No public tutorial found"],"opus56-squirrel-pov":["making","https://x.com/DanielZambrini/status/2135395558596493812","作者开源说明帖","Creator open-source follow-up"],"claude-cathedral-of-ice-quad":["missing",null,"暂未找到公开教程","No public tutorial found"],"astra63-bee-life":["code","https://github.com/trenbolone1122/the-life-of-a-bee","公开源码与构建说明","Public source and build notes"],"astra63-wingsuit-audio-game":["missing",null,"暂未找到公开教程","No public tutorial found"],
 "astra-ben-orange-comparison": ["making", "https://x.com/BenMildenhall/status/2136197002346263020", "作者对通宵复做、参考视频取纹理、多机位检查和渲染成本的复盘", "Creator’s account of overnight reconstruction, texture extraction, multi-angle review and render cost"],
 "voyager-study-summer-turn": ["related", "https://openai.com/index/animating-worlds/#from-code-to-screen", "同一官方发布的代码到画面拆解；本片具体制作步骤未公开", "Related official code-to-screen breakdown, not a tutorial for this film."],
 "voyager-study-glassworks": ["related", "https://openai.com/index/animating-worlds/#from-code-to-screen", "同一官方发布的代码到画面拆解；本片具体制作步骤未公开", "Related official code-to-screen breakdown, not a tutorial for this film."],
