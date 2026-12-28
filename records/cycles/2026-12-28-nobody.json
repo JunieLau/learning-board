@@ -1,0 +1,34 @@
+{
+  "cycle": "2026-12-28-nobody",
+  "asOf": "2026-12-28",
+  "counts": {
+    "claude": 1
+  },
+  "cards": [
+    {
+      "id": "claude-nobody",
+      "title": "Nobody｜可以触碰、衰老的实时数字人",
+      "en": "Nobody | A real-time digital human you can touch and age",
+      "model": "Claude Opus 5.6 (creator-reported) · WebGPU · Gemini reference portraits",
+      "date": "2026-12-28T01:56:37+08:00",
+      "source": "https://x.com/ediz_mercan/status/2137246287665782863",
+      "play": "https://lab.edizegemercan.com/play/nobody/?lang=zh",
+      "project": "https://lab.edizegemercan.com/posts/nobody/",
+      "tutorial": "https://github.com/EddizEge/nobody#how-it-works",
+      "image": "https://lab.edizegemercan.com/media/nobody/card.jpg",
+      "summary": "Ediz Ege Mercan 指导 Claude Opus 5.6 在浏览器中实时绘制虚构人物；捏脸、泼水、冷热变化、8 至 90 岁的衰老都由交互与物理计算驱动。",
+      "notes": "作者于 12 月 23–27 日用 Claude Code 反复观察、触碰与修正；12 月 28 日 01:56（上海时间）首发 X。TypeScript、WebGPU、Web Audio 生成单一 HTML；约 16.5 万顶点、51,855 个软组织单元和逐根计算的头发，皮肤、表情、光照、液体都实时计算。原作者 README 说明：用 Gemini 生成 8、24、58、90 岁肖像并量取数据，数字表写入源码，并非凭空无参考。原肖像和测量脚本未公开；已开源 MIT 代码与技术拆解，未见完整原提示词。作者称需独立显卡，首次载入较重；入口已核，未实机交互测试。对导演的启发：把肌肉、环境反应和年龄定义为持续变化的角色规则，而不是固定镜头。",
+      "metrics": {
+        "source": "https://x.com/ediz_mercan/status/2137246287665782863",
+        "date": "2026-12-28",
+        "views": 357949,
+        "likes": 4605,
+        "comments": 263,
+        "shares": 366,
+        "sample": "FxTwitter 2026-12-28 ~23:32 Asia/Shanghai"
+      }
+    }
+  ],
+  "model_check": "Anthropic formally announced Claude Opus 5.6 on Dec 21, 2026; https://platform.claude.com/docs/en/models/opus-5-6/overview. Project attribution is creator-reported.",
+  "limits": "User-nominated; only Nobody added, two related works linked. Full original prompt and portrait measurement scripts not released. No live interaction test."
+}

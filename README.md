@@ -1,3 +1,5 @@
+2026-12-28：Junie 点名补入 Claude 栏《Nobody》：原作者网站、X 原帖、MIT 源码、官方封面和中英说明；Gemini 肖像测量及原提示词缺失明确标注。
+
 2026-12-28：Junie 点名补入 Claude 栏 Dave Clark 的 ASYLUM ZERO 一张（同一作品两条 X，首发和制作复盘分列；非公开试玩）。
 
 2026-12-28：周一，仅 OpenAI 新增 6 张；Drag & Dragon、Lend Me the Wind、Real Glass、Mentat、冬铃庄园、After Hours。参赛页日期与作者原帖区分；两项核实原始输入，其余资料按源码、作者制作简述或暂无教程标识。
