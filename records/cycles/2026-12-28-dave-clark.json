@@ -1,0 +1,31 @@
+{
+  "cycle": "2026-12-28-dave-clark",
+  "asOf": "2026-12-28",
+  "counts": {
+    "claude": 1
+  },
+  "cards": [
+    {
+      "id": "claude-dave-asylum-zero",
+      "title": "ASYLUM ZERO｜把电影世界变成可玩的恐怖游戏",
+      "en": "ASYLUM ZERO | From film world to playable horror game",
+      "model": "Claude Opus 5.6 · Blender / Cycles · Unreal Engine 5.9 · NVIDIA Kimodo",
+      "date": "2026-12-27T06:00:23+08:00",
+      "source": "https://x.com/Diesol/status/2136945243694203264",
+      "tutorial": "https://x.com/Diesol/status/2137353291067711871",
+      "archive": "https://teapaw.org/Diesol/status/2137353291067711871",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136943001402560512/img/AJcz2hCoJXJ1_9kQ.jpg",
+      "summary": "Dave Clark 用 Claude Opus 5.6 的 11 个智能体，将参考图和故事构想分别制作成科幻恐怖电影镜头及实时游戏关卡。",
+      "notes": "作者 12月27日上海时间首发；12月28日发布八步复盘：参考图与场景说明进入 Blender 构建真实三维；导演批准云端 Cycles 渲染任务（其中598帧约15美元，注册额度抵扣，非项目总成本）；Unreal 5.9 中实现实时关卡；11个智能体分工传递文件；场景设计以每间病房的辨识特征与窗外地球为线索；反复评审角色造型、动作和声音，导演亲自用PS5手柄测试关卡并反馈。电影镜头采用NVIDIA Kimodo角色动作、布料模拟等，非视频模型直接生成。原帖附59.6秒演示，后续95.1秒实机/复盘。作者称免费试玩将发布，尚无经核实公开试玩或完整工程。仅公开部分反馈原话，非完整生成提示词。",
+      "metrics": {
+        "views": 36347,
+        "likes": 322,
+        "replies": 46,
+        "retweets": 32,
+        "bookmarks": 243,
+        "sample": "FxTwitter Dec 28 ~14:02 Shanghai"
+      }
+    }
+  ],
+  "limits": "User-nominated. Free demo announced but no public playable link verified. No duplicate with Mirai Bay."
+}
