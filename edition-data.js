@@ -94,3 +94,7 @@ Object.assign(window.learningTranslations, {"astra-drag-and-dragon": {"title": "
 Object.assign(window.learningTranslations, {"claude-dave-asylum-zero": {"title": "ASYLUM ZERO | From film world to playable horror game", "summary": "Dave Clark directed 11 Claude agents to turn visual references and a story concept into rendered sci-fi horror scenes and a playable Unreal level.", "badge": "Claude Opus 5.6 · Blender / Cycles · Unreal Engine 5.9 · NVIDIA Kimodo"}});
 
 Object.assign(window.learningMetrics, {"claude-dave-asylum-zero": {"source": "https://x.com/Diesol/status/2136945243694203264", "date": "2026-12-28", "views": 36347, "likes": 322, "comments": 46, "shares": 32}});
+
+Object.assign(window.learningTranslations, {"claude-nobody": {"title": "Nobody | A real-time digital human you can touch and age", "summary": "Ediz Ege Mercan directed Claude Opus 5.6 to render a fictional face live in the browser. Touch, water, temperature and a slider for ages 8–90 drive real-time reactions.", "badge": "Claude Opus 5.6 (creator-reported) · WebGPU · Digital human · Interactive"}});
+
+Object.assign(window.learningMetrics, {"claude-nobody": {"source": "https://x.com/ediz_mercan/status/2137246287665782863", "date": "2026-12-28", "views": 357949, "likes": 4605, "comments": 263, "shares": 366}});

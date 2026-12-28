@@ -55,3 +55,5 @@ Object.assign(window.learningModels,{"astra-ben-orange-comparison":{"label":"GPT
 Object.assign(window.learningModels, {"astra-drag-and-dragon": {"label": "GPT-6.3 Astra · Three.js · Sound", "status": "creator"}, "astra-lend-me-wind": {"label": "GPT-6.3 Astra（参赛归因）", "status": "creator"}, "astra-real-glass": {"label": "GPT-6.3 Astra（代码）+ Claude（brief、评审）· WebGL 2", "status": "creator"}, "astra-mentat": {"label": "GPT-6.3 Astra（参赛归因）", "status": "creator"}, "astra-winterbell-manor": {"label": "Astra · Three.js（作者自述；参赛页为 6.3）", "status": "creator"}, "astra-museum-afterhours": {"label": "GPT-6.3 Astra · Codex · Sound", "status": "creator"}});
 
 Object.assign(window.learningModels, {"claude-dave-asylum-zero": {"label": "Claude Opus 5.6 · Blender / Cycles · Unreal Engine 5.9 · NVIDIA Kimodo", "status": "creator"}});
+
+Object.assign(window.learningModels, {"claude-nobody": {"label": "Claude Opus 5.6（作者归因）· WebGPU · Gemini 肖像参考", "status": "creator"}});
