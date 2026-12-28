@@ -1,0 +1,248 @@
+{
+  "cycle": "2026-12-28-monday",
+  "asOf": "2026-12-28",
+  "counts": {
+    "openai": 6
+  },
+  "models": {
+    "OpenAI": "GPT-6.3 Astra public flagship; GPT-Ada limited Voyager preview; Sound new text-to-audio model Dec 23 paid web/desktop no API; no new independently verified Ada project."
+  },
+  "sources": [
+    "https://developers.openai.com/api/docs/models",
+    "https://openai.com/index/voyager/",
+    "https://openai.com/index/animating-worlds/",
+    "https://openai.com/index/next-generation-game-development/",
+    "https://deploymentsafety.openai.com/sound/introduction",
+    "https://astra-games.ycombinator.com/?sort=new"
+  ],
+  "cards": [
+    {
+      "id": "astra-drag-and-dragon",
+      "slug": "astra-6-3-dragon-film-263",
+      "date": "2026-12-27T23:11:23+08:00",
+      "title": "Drag & Dragon｜一部随时可以进入的电影",
+      "en": "Drag & Dragon | Enter the film at any frame",
+      "by": "RezAIT00 (@RezAIT00)",
+      "model": "GPT-6.3 Astra · Three.js · Sound",
+      "track": "game model animation interactive",
+      "summary": "4分24秒的三维影片与实时世界共享时间线；观众可以接管飞龙再从同一时刻回到电影。",
+      "enSummary": "A 4:24 3D film shares a clock with an interactive world: take control of the dragon and return to the same instant.",
+      "notes": "作者仓库公开逐镜帧数、电影/实时场景切换、原始资产提示词与声音制作记录。其核心是时间码映射到实时世界状态，切入时恢复动作、光线和空间关系，而非让生成视频直接变成游戏。12月27日 X 原帖链接由作者仓库确认，时间据帖 ID；未核原帖互动，参赛页展示不等于播放。完整影片及离线工程可从作者仓库取得，未本地编译。",
+      "enNotes": "The creator publishes frame ranges, the film-to-live-state mapping, asset prompts and production notes. The key is restoring time, action, light and spatial relationships in a live scene rather than magically making a video playable. Original X URL is corroborated by the repository; time derived from its ID. No verified X reach or independent build.",
+      "links": [
+        [
+          "原帖",
+          "Original post",
+          "https://x.com/RezAIT00/status/2137204705721770339"
+        ],
+        [
+          "作者源码/电影",
+          "Source and film",
+          "https://github.com/RezAIT00/drag-and-dragon-astra"
+        ],
+        [
+          "原始资产提示词与改写版",
+          "Asset prompts and condensed remix brief",
+          "https://github.com/RezAIT00/drag-and-dragon-astra/blob/main/docs/PROMPTS.md"
+        ]
+      ],
+      "tut": [
+        "making",
+        "https://github.com/RezAIT00/drag-and-dragon-astra/blob/main/docs/PRODUCTION.md",
+        "作者时间线、交互切换和制作复盘",
+        "Creator timeline, interaction and production notes"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/astra-6-3-dragon-film-263",
+      "width": 640,
+      "height": 360,
+      "imageSource": "https://astra-games.ycombinator.com/g/astra-6-3-dragon-film-263 (creator-submitted video poster)"
+    },
+    {
+      "id": "astra-lend-me-wind",
+      "slug": "lend-me-the-wind-261",
+      "date": "2026-12-27",
+      "title": "Lend Me the Wind｜把离别写成可玩的世界",
+      "en": "Lend Me the Wind | A playable farewell",
+      "by": "Efraín Carreón-Ortiz / Transgenia",
+      "model": "GPT-6.3 Astra（参赛归因）",
+      "track": "game model interactive",
+      "summary": "墨西哥特皮克的兄妹离别故事，以纸船、风、纪念物和探索推动叙事。",
+      "enSummary": "A farewell in Tepic, Mexico, told through a paper boat, wind, keepsakes and exploration.",
+      "notes": "12月27日为 Astra Games 收录日期，不声称是第一次发布。作者开放软件源码，支持 WebGPU/WebGL 2 与插画模式，同一动作跨镜头保留；公开试玩复盘、测试、设计任务节录与后写练习。软件 Apache 2.0，故事人物与美术保留权利。学习点：记录玩家选择，只在后续场景回响实际发生的选择。未跑测试，未核独立播放数据。",
+      "enNotes": "Dec 27 is the gallery listing date, not confirmed first publication. The code supports WebGPU/WebGL 2 and an illustrated fallback. Study action continuity and later callbacks to actual player choices. The software is Apache 2.0; story, characters and art are reserved. Public playtest notes, translated request excerpts and later exercises are distinct; not independently tested.",
+      "links": [
+        [
+          "试玩 alpha",
+          "Play alpha",
+          "https://transgenia.org/lend-me-the-wind/"
+        ],
+        [
+          "源码",
+          "Source code",
+          "https://github.com/Transgenia/lend-me-the-wind-open"
+        ],
+        [
+          "作者设计任务与练习",
+          "Design briefs and exercises",
+          "https://github.com/Transgenia/lend-me-the-wind-open/blob/main/docs/prompts/README.md"
+        ]
+      ],
+      "tut": [
+        "making",
+        "https://github.com/Transgenia/lend-me-the-wind-open/blob/main/docs/field-notes.md",
+        "作者试玩笔记与流程",
+        "Creator playtest and workflow notes"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/lend-me-the-wind-261",
+      "width": 640,
+      "height": 360,
+      "imageSource": "https://astra-games.ycombinator.com/g/lend-me-the-wind-261 (creator-submitted video poster)"
+    },
+    {
+      "id": "astra-real-glass",
+      "slug": "real-glass-26c",
+      "date": "2026-12-27",
+      "title": "Real Glass｜真的用光线追踪来模拟镜头",
+      "en": "Real Glass | Build a lens, not a filter",
+      "by": "Ihor Kolosov",
+      "model": "GPT-6.3 Astra（代码）+ Claude（brief、评审）· WebGL 2",
+      "track": "model interactive",
+      "summary": "在线拆解五款经典光学设计，调整焦点与光圈，观察玻璃表面折射如何改变棋盘影像。",
+      "enSummary": "Explore five lens designs, adjust focus and aperture, and watch refraction reshape a rendered chess scene.",
+      "notes": "12月27日为参赛页日期。作者 README 明确 Astra 编写大部分代码、Claude 写分步 brief 和审查。静止时逐像素追踪镜片，运动时用近似方案提升速度；镜头数据来源、色散缺失、部分孔径估计等局限均公开。两套计算一致不代表实物镜头测试。导演可把镜头语言作为可交互参数而非后加滤镜。源码与原始分步提示公开，未亲自运行物理测试。",
+      "enNotes": "Gallery date Dec 27. Astra wrote most code from Claude-authored step briefs and reviews. At rest, rays are traced through the lens; moving previews use approximations. Data and physical limits are documented; agreement between two calculations does not validate a physical lens. Use this to study optical controls, not just filters. Source and actual step briefs are available.",
+      "links": [
+        [
+          "在线光学台",
+          "Interactive optical bench",
+          "https://glass-brz83da5.ihor.work/"
+        ],
+        [
+          "源码与说明",
+          "Source & README",
+          "https://github.com/iphoter-kolosov/real-glass"
+        ],
+        [
+          "分步原始 brief",
+          "Original step briefs",
+          "https://github.com/iphoter-kolosov/real-glass/tree/main/prompts"
+        ]
+      ],
+      "tut": [
+        "code",
+        "https://github.com/iphoter-kolosov/real-glass#how-it-was-built",
+        "源码、模型分工、验证说明",
+        "Source, model roles and validation notes"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/real-glass-26c",
+      "width": 800,
+      "height": 500,
+      "imageSource": "https://astra-games.ycombinator.com/g/real-glass-26c (creator-submitted video poster)"
+    },
+    {
+      "id": "astra-mentat",
+      "slug": "mentat-26f",
+      "date": "2026-12-27",
+      "title": "Mentat｜当AI替所有人做选择",
+      "en": "Mentat | What if AI made our choices?",
+      "by": "Gautam Jajoo",
+      "model": "GPT-6.3 Astra（参赛归因）",
+      "track": "game interactive",
+      "summary": "以暴风雨中的旧金山为背景，通过八个任务探索AI接管选择权的科幻惊悚故事。",
+      "enSummary": "An eight-mission sci-fi thriller in a storm-hit San Francisco explores the loss of agency to AI.",
+      "notes": "12月27日为 Astra Games 收录日期。作者提交页描述其世界设定与玩法：Sunday 代替城市居民回答；主题设计可启发用任务而非旁白表现自由意志。公开试玩入口可打开，但未完整试玩，未获制作教程或原始提示词；具体模型分工和独立播放量未核。",
+      "enNotes": "Dec 27 is the submission listing date. The creator describes Sunday answering on behalf of the city; the learning point is expressing agency through missions rather than exposition. Public game link resolves; not played through. Specific model roles, original prompt and tutorial remain unverified.",
+      "links": [
+        [
+          "试玩入口",
+          "Game entry",
+          "https://mentat.kairosity.ai/"
+        ]
+      ],
+      "tut": [
+        "missing",
+        null,
+        "暂无可核原作教程",
+        "No verified creator guide"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/mentat-26f",
+      "width": 640,
+      "height": 360,
+      "imageSource": "https://astra-games.ycombinator.com/g/mentat-26f (creator-submitted video poster)"
+    },
+    {
+      "id": "astra-winterbell-manor",
+      "slug": "winterbell-manor-26u",
+      "date": "2026-12-27",
+      "title": "冬铃庄园｜四个礼物通往四个世界",
+      "en": "Winterbell Manor | Four gifts, four worlds",
+      "by": "Kira Yang",
+      "model": "Astra · Three.js（作者自述；参赛页为 6.3）",
+      "track": "game model interactive",
+      "summary": "以客厅为入口，礼物连接午夜列车、送礼、极光滑雪与冰城堡四个可返回的空间。",
+      "enSummary": "A living room connects four returnable worlds: a midnight train, gift delivery, aurora skiing and an ice castle.",
+      "notes": "12月27日为参赛页收录日期。作者说明反复调整景物与路径，让码头台阶上的观众无需转镜头就看到船，并控制雪狐只发出一次邀请。适合研究非文字引导与空间转场。试玩网站可打开，未亲自通关；作者提供制作简述，未核完整原始提示词、独立播放量。",
+      "enNotes": "Gallery listing on Dec 27. The creator adjusted boat placement to be visible without turning and limited a fox invitation to once. Study spatial signposting and world transitions. Website resolves; not played through. Creator making notes, no verified complete original prompt or independent view count.",
+      "links": [
+        [
+          "浏览器试玩",
+          "Browser game",
+          "https://www.zhihenglab.cn/"
+        ]
+      ],
+      "tut": [
+        "making",
+        "https://astra-games.ycombinator.com/g/winterbell-manor-26u",
+        "作者路线与场景制作简述（非逐步）",
+        "Creator’s brief scene and route notes, not step-by-step"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/winterbell-manor-26u",
+      "width": 640,
+      "height": 360,
+      "imageSource": "https://astra-games.ycombinator.com/g/winterbell-manor-26u (creator-submitted video poster)"
+    },
+    {
+      "id": "astra-museum-afterhours",
+      "slug": "after-hours-at-the-museum-1za",
+      "date": "2026-12-26T18:13:48+08:00",
+      "title": "After Hours｜博物馆闭馆后的迪斯科",
+      "en": "After Hours | A museum disco at night",
+      "by": "Vladimir Arustamov (@v_arustamov)",
+      "model": "GPT-6.3 Astra · Codex · Sound",
+      "track": "model animation edit",
+      "summary": "三维博物馆中恐龙、摩艾石像、蓝鲸在闭馆后活过来；修改结尾时尽量保留原有镜头。",
+      "enSummary": "A T. rex, moai and blue whale come alive in a 3D museum; the finale is revised without replacing the whole film.",
+      "notes": "作者报告三次指令、17分09秒记录工作时间，30秒 1080p/30fps，迪斯科修改保留660/900帧；这些是作者自述，不代表完整制作成本或独立测评。模型编排灯光、相机、动作并由 Sound 生成原配乐，未审听完整音轨。三维对象独立艺术重建，非博物馆官方复制。X 原帖时间据作者提交链接，未核原帖热度。原提示词未取得。",
+      "enNotes": "Creator reports three prompts and 17m09s logged work for a 30s 1080p/30fps film; the revised disco retains 660/900 frames. Not a measured full production cost. Sound generated the original soundtrack; not independently auditioned. Independent artistic reconstruction, not official museum replicas; post time from linked X ID, reach and full original prompt unverified.",
+      "links": [
+        [
+          "原帖",
+          "Original post",
+          "https://x.com/v_arustamov/status/2136767427774136808"
+        ],
+        [
+          "作者制作记录",
+          "Creator build notes",
+          "https://community.openai.com/t/12-days-of-astra-build-something-awesome-in-3d-and-compete-for-8-5k-in-openai-api-credits/1448277/15"
+        ]
+      ],
+      "tut": [
+        "making",
+        "https://astra-games.ycombinator.com/g/after-hours-at-the-museum-1za",
+        "作者说明三次指令、镜头与修改保留帧",
+        "Creator notes on three prompts, shots and retained frames"
+      ],
+      "source": "https://astra-games.ycombinator.com/g/after-hours-at-the-museum-1za",
+      "width": 800,
+      "height": 450,
+      "imageSource": "https://astra-games.ycombinator.com/g/after-hours-at-the-museum-1za (creator-submitted video poster)"
+    }
+  ],
+  "excluded": [
+    "Agency of Stars: poster inaccessible, not published.",
+    "Nightshoal: already listed.",
+    "Blackthorn Hall and Vesperit: gallery requires sign-in; no verified project cover.",
+    "Prior official studies, CRITTERZ, Bite Size Town and Higgsfield GPT-Ada examples: duplicate.",
+    "No verified new emotion-responsive interaction; not filled."
+  ]
+}
