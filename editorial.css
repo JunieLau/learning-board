@@ -114,3 +114,6 @@ body .card .meta .case-teaser p.edition-en.summary-en { display:none !important;
 .prompt-excerpt{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4em 0 .8em;padding:12px;border-radius:6px;background:#110d15;color:#f6e9f0;line-height:1.5}
 .prompt-source .case-primary{display:inline-block}
 @media(max-width:460px){.prompt-sheet-body,.prompt-sheet-bar{padding-inline:13px}}
+
+/* Stack the OpenAI update notes rather than overlapping fixed grid cells. */
+#openai .topic-head .topic-notes { grid-column:1/-1; grid-row:auto; margin-top:6px; }
