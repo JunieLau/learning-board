@@ -1,3 +1,5 @@
+2026-12-28：周一，仅 OpenAI 新增 6 张；Drag & Dragon、Lend Me the Wind、Real Glass、Mentat、冬铃庄园、After Hours。参赛页日期与作者原帖区分；两项核实原始输入，其余资料按源码、作者制作简述或暂无教程标识。
+
 2026-12-27 晚 72 小时例行更新：Claude 板新增 4 张（Ember 圣经动画、Meng To 等距 ARPG、松鼠第一人称短片、Cathedral of Ice 横评），OpenAI 板新增 2 张（The Life of a Bee、翼装飞行游戏）。
 
 # AI 影像学习 / Creative Learning
