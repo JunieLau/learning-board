@@ -1,3 +1,5 @@
+2026-12-29：周二例行更新。openai 10 张、claude 6 张、gemini 8 张、gsplat 6 张、ai-safety 6 张；其余无核实增量。实际模型归因、封面、原始来源与制作资料均按证据标注。
+
 2026-12-28：Junie 点名补入 Claude 栏《Nobody》：原作者网站、X 原帖、MIT 源码、官方封面和中英说明；Gemini 肖像测量及原提示词缺失明确标注。
 
 2026-12-28：Junie 点名补入 Claude 栏 Dave Clark 的 ASYLUM ZERO 一张（同一作品两条 X，首发和制作复盘分列；非公开试玩）。
