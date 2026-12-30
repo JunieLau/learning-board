@@ -1,0 +1,79 @@
+{
+  "cycle": "2026-12-30-72h-round",
+  "timezone": "Asia/Shanghai",
+  "checked_at": "2026-12-30 23:05 Asia/Shanghai",
+  "official_models": {
+    "anthropic": "https://docs.anthropic.com/en/docs/about-claude/models/overview 列出 Claude Fable 5.2、Claude Opus 5.6（claude-opus-5-6）、Claude Sonnet 5.6、Claude Haiku 5.5",
+    "openai": "https://developers.openai.com/api/docs/models 旗舰为 GPT-6.3 Astra；并列 GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna。本轮 OpenAI 新卡按作者原话标 GPT-6.3 Astra，不写成 GPT-6.2 Astra。"
+  },
+  "added": [
+    {
+      "id": "claude-avenox-tebesir",
+      "board": "claude",
+      "title": "Tebeşir｜粉笔自己在黑板上写字的奇点短片",
+      "source": "https://x.com/Avenoxai/status/2135303038168686971",
+      "published": "2026-12-22T17:14:50+08:00"
+    },
+    {
+      "id": "claude-muterin-jakarta",
+      "board": "claude",
+      "title": "Muterin Jakarta｜在浏览器里开车绕雅加达",
+      "source": "https://x.com/rsngprad/status/2135526312873980234",
+      "published": "2026-12-23T08:02:03+08:00"
+    },
+    {
+      "id": "claude-jiangnan-hometown",
+      "board": "claude",
+      "title": "江南老家｜46 秒一镜到底的老屋",
+      "source": "https://x.com/GaryAIytb/status/2135698097284194445",
+      "published": "2026-12-23T19:24:40+08:00"
+    },
+    {
+      "id": "claude-liminal-bowling",
+      "board": "claude",
+      "title": "Liminal Bowling｜积水的保龄球馆",
+      "source": "https://x.com/ARTiV3RSE/status/2135631281547558982",
+      "published": "2026-12-23T14:59:10+08:00"
+    },
+    {
+      "id": "claude-glaneuses-2",
+      "board": "claude",
+      "title": "落穂拾い２｜让《拾穗者》里的人走出画框",
+      "source": "https://x.com/nishiibe/status/2136394997557776848",
+      "published": "2026-12-25T17:33:54+08:00"
+    },
+    {
+      "id": "claude-grito-sagrado",
+      "board": "claude",
+      "title": "El Grito Sagrado｜四个世纪阿根廷历史的浏览器策略游戏",
+      "source": "https://x.com/teslanacho/status/2137217180597100916",
+      "published": "2026-12-28T00:00:58+08:00"
+    },
+    {
+      "id": "astra-light-4ms",
+      "board": "openai",
+      "title": "光速只有 4 米/秒的世界｜让慢光改变生物的样子",
+      "source": "https://x.com/gshota666/status/2137509616846049748",
+      "published": "2026-12-28T19:23:00+08:00"
+    }
+  ],
+  "not_added": [
+    "El Grito 原帖未写型号，作者跟帖写明 opus 5.6 high，因此收录。",
+    "Muterin Jakarta 更新帖只写 AI，首发和作者回复写明 Opus 5.6，因此收录，日期用首发。",
+    "Diego Cabezas 的 Titanic 3D：233,437 浏览、1,646 赞，但高赞回复指出细节不准、隔舱缺失，正面认可不足，不作为本轮推荐。",
+    "chetaslua 单文件 3D Super Mario：约 382 万浏览、3,309 赞，抽样回复有明显负面评价，保留候选。",
+    "disco_tig 西柏林出租车：约 47 万浏览、4,772 赞，抽样回复多次说它不是游戏或称为 slop，保留候选。",
+    "Ember《The Iliad》动画：约 145 万浏览、14,295 赞，与已收录的 Holy Bible anime 同作者同流程，本轮未再加，避免系列重复占新增。",
+    "alin_zone《小王子》动画：55,521 浏览、811 赞，传播低于本轮收录作品，保留候选。",
+    "未合并旧 PR #57、#61、#68。"
+  ],
+  "counts_after": {
+    "claude": 119,
+    "openai": 181,
+    "gemini": 36,
+    "gsplat": 35,
+    "pico": 15,
+    "seedance": 14,
+    "ai-safety": 23
+  }
+}
