@@ -36,7 +36,7 @@
       },
       "tutorial": "https://github.com/ashp15205/ash-in-shibuya",
       "prompt_source": "https://astra-games.ycombinator.com/prompts/3255",
-      "prompt_kind": "starter",
+      "prompt_kind": "original",
       "note": "作者源码说明从涩谷延伸到神泉和驹场；手机端减少地图内存占用。适合研究步行、铁路和驾驶共享空间坐标的做法。投稿目标是 1.5km 半径，不代表已逐米还原。 日期为参赛库添加日（2026-12-29），不冒充首发。12月30日核查投稿卡片站内赞数 15，不是视频播放。作者作品入口返回200，未完整试玩。"
     },
     {
@@ -59,7 +59,7 @@
       },
       "tutorial": "https://astra-games.ycombinator.com/prompts/3259",
       "prompt_source": "https://astra-games.ycombinator.com/prompts/3259",
-      "prompt_kind": "starter",
+      "prompt_kind": "original",
       "note": "学习同一地点在不同时间层中的空间锚点：街道、广场和交通不必每次重建。历史与未来场景是创作演绎，不作历史准确性保证。作者只公开一条起始提问，制作过程未公开。 日期为参赛库添加日（2026-12-29），不冒充首发。12月30日核查投稿卡片站内赞数 18，不是视频播放。作者作品入口返回200，未完整试玩。"
     },
     {
@@ -128,7 +128,7 @@
       },
       "tutorial": "https://github.com/Zkrausman/hogwarts-the-last-owl/blob/main/TRANSCRIPT.md",
       "prompt_source": "https://astra-games.ycombinator.com/prompts/3098",
-      "prompt_kind": "starter",
+      "prompt_kind": "original",
       "note": "同一三维场景以深度与法线驱动材质风格变换，不是把三段视频拼接起来。作者开源276条工作对话，列明8名Astra智能体的专业分工和独立审核；同人概念，不是正式授权游戏。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 21，不是视频播放。作者作品入口返回200，未完整试玩。"
     },
     {
@@ -151,7 +151,7 @@
       },
       "tutorial": "https://github.com/Zkrausman/omega-speedmaster-gravity/blob/main/TRANSCRIPT.md",
       "prompt_source": "https://astra-games.ycombinator.com/prompts/3182",
-      "prompt_kind": "starter",
+      "prompt_kind": "original",
       "note": "作者8名智能体协作，建模表壳、表盘、表链与风格化机芯；滑动检视6到8.5秒的网格揭示镜头与材质。对话记录188条。非OMEGA委托或品牌正式广告，非真实机械精度验证。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 19，不是视频播放。作者作品入口返回200，未完整试玩。"
     },
     {
@@ -174,7 +174,7 @@
       },
       "tutorial": "https://github.com/Zkrausman/the-37th-view/blob/main/TRANSCRIPT.md",
       "prompt_source": "https://astra-games.ycombinator.com/prompts/2863",
-      "prompt_kind": "starter",
+      "prompt_kind": "original",
       "note": "学习动作和视觉反馈共用一条轨迹：120Hz模拟记录鱼尾位置，生成墨和金箔效果并导出自己的版画。作者仓库有1871条多智能体工作对话，包含审片和QA，模型归因明确。 日期为参赛库添加日（2026-12-27），不冒充首发。12月30日核查投稿卡片站内赞数 42，不是视频播放。作者作品入口返回200，未完整试玩。"
     },
     {
@@ -245,5 +245,6 @@
       "reason": "作者明确无单一提示词，公开多计划文件，非逐字原词。"
     }
   ],
-  "scope": "仅 OpenAI；其他栏目无主动核查或修改。"
+  "scope": "仅 OpenAI；其他栏目无主动核查或修改。",
+  "prompt_ui_fix": "Initialize OpenAI prompt data before prompt buttons render; preserve other columns. Existing OpenAI records corrected, no change to work dates."
 }
