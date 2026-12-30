@@ -1,0 +1,249 @@
+{
+  "cycle": "2026-12-30-wednesday",
+  "date": "2026-12-30",
+  "checked": "2026-12-30 Asia/Shanghai",
+  "model_check": [
+    {
+      "board": "openai",
+      "status": "GPT-6.3 Astra为公开旗舰；GPT-Ada为Voyager计划的合作伙伴限量访问模型，候选拉力车与已有官方动画不重复归为Ada。模型发布清单没有发现更晚公开创作旗舰；Voyager新模型未有独立可核实案例。",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://openai.com/index/voyager/",
+        "https://openai.com/index/animating-worlds/",
+        "https://openai.com/index/next-generation-game-development/",
+        "https://help.openai.com/en/articles/9624314-model-release-notes"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "ash-in-shibuya",
+      "board": "openai",
+      "date": "2026-12-29",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra（参赛归因）· Three.js · TypeScript",
+      "model_status": "unspecified",
+      "source": "https://astra-games.ycombinator.com/g/ash-in-shibuya-2if",
+      "work": "https://ash-in-shibuya.vercel.app/",
+      "cover": "images/ash-in-shibuya/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/ash-in-shibuya-2if",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/ash-in-shibuya-2if",
+        "date": "2026-12-30",
+        "likes": 15,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/ashp15205/ash-in-shibuya",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/3255",
+      "prompt_kind": "starter",
+      "note": "作者源码说明从涩谷延伸到神泉和驹场；手机端减少地图内存占用。适合研究步行、铁路和驾驶共享空间坐标的做法。投稿目标是 1.5km 半径，不代表已逐米还原。 日期为参赛库添加日（2026-12-29），不冒充首发。12月30日核查投稿卡片站内赞数 15，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-anywhere-lux",
+      "board": "openai",
+      "date": "2026-12-29",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "Astra Games 投稿；具体型号未单独核实",
+      "model_status": "unspecified",
+      "source": "https://astra-games.ycombinator.com/g/anywhere-lu-luxembourg-city-through-time-2ij",
+      "work": "https://anywhere.lu/?lieu=guillaume&lang=en",
+      "cover": "images/astra-anywhere-lux/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/anywhere-lu-luxembourg-city-through-time-2ij",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/anywhere-lu-luxembourg-city-through-time-2ij",
+        "date": "2026-12-30",
+        "likes": 18,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://astra-games.ycombinator.com/prompts/3259",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/3259",
+      "prompt_kind": "starter",
+      "note": "学习同一地点在不同时间层中的空间锚点：街道、广场和交通不必每次重建。历史与未来场景是创作演绎，不作历史准确性保证。作者只公开一条起始提问，制作过程未公开。 日期为参赛库添加日（2026-12-29），不冒充首发。12月30日核查投稿卡片站内赞数 18，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-alaya",
+      "board": "openai",
+      "date": "2026-12-28",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra · 作者自述",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/alaya-singapore-2g8",
+      "work": "https://alaya.town/",
+      "cover": "images/astra-alaya/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/alaya-singapore-2g8",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/alaya-singapore-2g8",
+        "date": "2026-12-30",
+        "likes": 18,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/abird-ai/alaya-world",
+      "prompt_source": null,
+      "prompt_kind": null,
+      "note": "作者12月29日说明使用 Astra 6.3；公开仓库以稳定地点ID、坐标框架、区域源文件、场景编译和版本化发布分离编辑与上线。SDK为MIT；并非所有城市资产和实时应用均开源。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 18，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-midnight-astor",
+      "board": "openai",
+      "date": "2026-12-28",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "Astra / Codex · Claude（前期）· Blender Cycles",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/midnight-at-the-astor-2ds",
+      "work": "https://lab-timessquare.brettr7388.workers.dev/",
+      "cover": "images/astra-midnight-astor/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/midnight-at-the-astor-2ds",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/midnight-at-the-astor-2ds",
+        "date": "2026-12-30",
+        "likes": 24,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://astra-games.ycombinator.com/prompts/3088",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/3088",
+      "prompt_kind": "original",
+      "note": "五个360度渲染站点加淡入淡出，并非自由走遍整座城市的实时三维游戏。作者将人物距离与渲染深度关联来筛选可见人群，再按距离驱动反应。天气和庆典细节是想象的；不将音效当作模型音乐成果。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 24，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-last-owl",
+      "board": "openai",
+      "date": "2026-12-28",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra · Codex · Blender · Three.js",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/hogwarts-the-last-owl-2e2",
+      "work": "https://zkrausman.github.io/hogwarts-the-last-owl/",
+      "cover": "images/astra-last-owl/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/hogwarts-the-last-owl-2e2",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/hogwarts-the-last-owl-2e2",
+        "date": "2026-12-30",
+        "likes": 21,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/Zkrausman/hogwarts-the-last-owl/blob/main/TRANSCRIPT.md",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/3098",
+      "prompt_kind": "starter",
+      "note": "同一三维场景以深度与法线驱动材质风格变换，不是把三段视频拼接起来。作者开源276条工作对话，列明8名Astra智能体的专业分工和独立审核；同人概念，不是正式授权游戏。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 21，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-omega-gravity",
+      "board": "openai",
+      "date": "2026-12-28",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra · Codex · Blender · WebGL2",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/omega-speedmaster-every-second-has-gravity-2ge",
+      "work": "https://zkrausman.github.io/omega-speedmaster-gravity/",
+      "cover": "images/astra-omega-gravity/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/omega-speedmaster-every-second-has-gravity-2ge",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/omega-speedmaster-every-second-has-gravity-2ge",
+        "date": "2026-12-30",
+        "likes": 19,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/Zkrausman/omega-speedmaster-gravity/blob/main/TRANSCRIPT.md",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/3182",
+      "prompt_kind": "starter",
+      "note": "作者8名智能体协作，建模表壳、表盘、表链与风格化机芯；滑动检视6到8.5秒的网格揭示镜头与材质。对话记录188条。非OMEGA委托或品牌正式广告，非真实机械精度验证。 日期为参赛库添加日（2026-12-28），不冒充首发。12月30日核查投稿卡片站内赞数 19，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-37th-view",
+      "board": "openai",
+      "date": "2026-12-27",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra · 11 agents · Blender · Three.js",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/the-37th-view-27j",
+      "work": "https://zkrausman.github.io/the-37th-view/",
+      "cover": "images/astra-37th-view/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/the-37th-view-27j",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/the-37th-view-27j",
+        "date": "2026-12-30",
+        "likes": 42,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/Zkrausman/the-37th-view/blob/main/TRANSCRIPT.md",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/2863",
+      "prompt_kind": "starter",
+      "note": "学习动作和视觉反馈共用一条轨迹：120Hz模拟记录鱼尾位置，生成墨和金箔效果并导出自己的版画。作者仓库有1871条多智能体工作对话，包含审片和QA，模型归因明确。 日期为参赛库添加日（2026-12-27），不冒充首发。12月30日核查投稿卡片站内赞数 42，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-eternal-summer",
+      "board": "openai",
+      "date": "2026-12-26",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "GPT-6.3 Astra · Codex · Claude · Three.js",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/eternal-summer-213",
+      "work": "https://play-eternal-summer.vercel.app/",
+      "cover": "images/astra-eternal-summer/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/eternal-summer-213",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/eternal-summer-213",
+        "date": "2026-12-30",
+        "likes": 67,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://astra-games.ycombinator.com/prompts/2631",
+      "prompt_source": "https://astra-games.ycombinator.com/prompts/2631",
+      "prompt_kind": "original",
+      "note": "作者12月19日的三条实际Astra指令谈及互动、经济和离线NPC；他用同一组六人模拟30天来比较投票实验。仅经济模块开源，不是全游戏。适合研究世界不再依赖玩家在线的叙事方式。 日期为参赛库添加日（2026-12-26），不冒充首发。12月30日核查投稿卡片站内赞数 67，不是视频播放。作者作品入口返回200，未完整试玩。"
+    },
+    {
+      "id": "astra-bloom-wool",
+      "board": "openai",
+      "date": "2026-12-25",
+      "date_basis": "Astra Games gallery listing date",
+      "model": "Astra（参赛归因为6.3）· Blender · Unreal Engine 5.8",
+      "model_status": "creator",
+      "source": "https://astra-games.ycombinator.com/g/bloom-1xj",
+      "work": "https://github.com/PallavAg/bloom-woolen-world",
+      "cover": "images/astra-bloom-wool/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/bloom-1xj",
+      "cover_description": "Creator-submitted video thumbnail",
+      "metrics": {
+        "source": "https://astra-games.ycombinator.com/g/bloom-1xj",
+        "date": "2026-12-30",
+        "likes": 120,
+        "source_note": "Astra Games gallery likes, not video views"
+      },
+      "tutorial": "https://github.com/PallavAg/bloom-woolen-world",
+      "prompt_source": null,
+      "prompt_kind": null,
+      "note": "作者GitHub给出几何、纤维、烘焙和材质各自可独立重建的流程，并提供离屏录制脚本。源码版面向Apple Silicon，须自行构建，非浏览器试玩；投稿提示词明确为改写的制作对话，不冒充原词。 日期为参赛库添加日（2026-12-25），不冒充首发。12月30日核查投稿卡片站内赞数 120，不是视频播放。源码页已核，未本地构建。"
+    }
+  ],
+  "updated": [
+    {
+      "id": "astra-midnight-meow",
+      "source": "https://github.com/xjack913/jiufen-meow",
+      "change": "确认自动前进的换道和跳跃玩法，不是自由漫游。保留原发布日。"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "voyager-existing",
+      "reason": "官方已收录，未核到新的独立前沿示范。"
+    },
+    {
+      "id": "bloom-prompt",
+      "reason": "纯改写对话，不列原始提示词。"
+    },
+    {
+      "id": "alaya-prompt",
+      "reason": "作者明确无单一提示词，公开多计划文件，非逐字原词。"
+    }
+  ],
+  "scope": "仅 OpenAI；其他栏目无主动核查或修改。"
+}
