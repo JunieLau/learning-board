@@ -1,0 +1,174 @@
+{
+  "cycle": "2026-12-31-thursday",
+  "checked": "2026-12-31 Asia/Shanghai",
+  "model_check": {
+    "status": "公开旗舰 GPT-6.3 Astra；GPT-Ada 是 Voyager 合作伙伴邀请制预览，仍无独立可核实新案例。Lumen Veil Voyager 仅算力支持，并非 Ada 归因。",
+    "sources": [
+      "https://openai.com/news/research/?display=list",
+      "https://openai.com/index/voyager/",
+      "https://openai.com/index/animating-worlds/",
+      "https://openai.com/index/next-generation-game-development/",
+      "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+    ]
+  },
+  "cards": [
+    {
+      "id": "astra-monsoon-the-islands-we-caught",
+      "slug": "monsoon-the-islands-we-caught-2om",
+      "board": "openai",
+      "title": "MONSOON｜从天空钓下整座岛",
+      "date": "2026-12-31T08:45:58+08:00",
+      "source": "https://x.com/GothamSarves/status/2138436467546595400",
+      "submission": "https://astra-games.ycombinator.com/g/monsoon-the-islands-we-caught-2om",
+      "work": "https://gowtham0992.github.io/monsoon/",
+      "http": "200",
+      "model": "Codex · Three.js · Blender · Tripo（具体模型未披露）",
+      "cover": "images/astra-monsoon-the-islands-we-caught/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2138436040990089216/img/ddc1zAwu3RI3XXpf.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 4,
+        "likes": 0
+      },
+      "tutorial": "https://github.com/gowtham0992/monsoon",
+      "note": "作者说明以种子和地址重建岛屿，保留改变；同一组笔触映射到灯笼及484个星光点。用逐帧反馈检查浪花穿透船身。主角和船由参考图、Tripo及Blender制作，不能归为纯代码资产。 原帖于上海时间 2026-12-31 08:45 发布，12月31日 FxTwitter 公共快照：原帖曝光 4、赞 0（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    },
+    {
+      "id": "astra-lumen-veil",
+      "slug": "lumen-veil-2ns",
+      "board": "openai",
+      "title": "Lumen Veil｜有记忆的光波世界",
+      "date": "2026-12-31T02:53:41+08:00",
+      "source": "https://x.com/ntvrlihz/status/2138347810038964414",
+      "submission": "https://astra-games.ycombinator.com/g/lumen-veil-2ns",
+      "work": "https://lumen-veil.taahirbhamjee.workers.dev/",
+      "http": "200",
+      "model": "Astra（作者自述）· WebGL 2；Voyager 仅提供算力",
+      "cover": "images/astra-lumen-veil/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2138347708150661120/img/5JfWKJQaNwg44S07.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 16,
+        "likes": 0
+      },
+      "tutorial": "https://github.com/ntvrli-app/lumen-veil",
+      "note": "作者公开128×128模拟场、交互状态和共享地形机制，影片采用11个编排镜头；Voyager提供L4用于焦散烘焙及影片导出，不等于GPT-Ada制作。 原帖于上海时间 2026-12-31 02:53 发布，12月31日 FxTwitter 公共快照：原帖曝光 16、赞 0（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    },
+    {
+      "id": "astra-the-museum-is-leaking",
+      "slug": "the-museum-is-leaking-2gw",
+      "board": "openai",
+      "title": "The Museum Is Leaking｜流出画框的海",
+      "date": "2026-12-29T18:24:54+08:00",
+      "source": "https://x.com/gameofbitcoin/status/2137857384911622338",
+      "submission": "https://astra-games.ycombinator.com/g/the-museum-is-leaking-2gw",
+      "work": "https://the-museum-is-leaking.pages.dev/",
+      "http": "200",
+      "model": "GPT-6.3 Astra · 作者自述",
+      "cover": "images/astra-the-museum-is-leaking/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2137857112512339968/img/aH0PVE_dgOdjmoyJ.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 2478,
+        "likes": 6
+      },
+      "tutorial": "https://github.com/gameofbitcoins/the-museum-is-leaking/blob/main/Competition/physics-test.mjs",
+      "note": "四幅画共享128×128水体模拟，船体采样5个表面位置，液体反作用和材质构成玩法；作者发布实验代码，比较黄金与水流的时序差异。 原帖于上海时间 2026-12-29 18:24 发布，12月31日 FxTwitter 公共快照：原帖曝光 2478、赞 6（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    },
+    {
+      "id": "astra-echoes-the-last-signal",
+      "slug": "echoes-the-last-signal-2ke",
+      "board": "openai",
+      "title": "ECHOES｜以声音照亮恐怖世界",
+      "date": "2026-12-30T12:51:38+08:00",
+      "source": "https://x.com/BuiltByDonny/status/2138135903075717516",
+      "submission": "https://astra-games.ycombinator.com/g/echoes-the-last-signal-2ke",
+      "work": "https://echoes-radio-07.koitos.chatgpt.site/",
+      "http": "200",
+      "model": "GPT-6.3 Astra · 作者自述",
+      "cover": "images/astra-echoes-the-last-signal/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2138135812063596544/img/m9keSh4uOr4I4H5i.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 8,
+        "likes": 0
+      },
+      "tutorial": null,
+      "note": "将声波同时作为感知工具和风险，建立一个可观察的反馈机制；公开制作过程或源码未找到。 原帖于上海时间 2026-12-30 12:51 发布，12月31日 FxTwitter 公共快照：原帖曝光 8、赞 0（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    },
+    {
+      "id": "astra-indus-walk-through-history",
+      "slug": "indus-walk-through-history-2o4",
+      "board": "openai",
+      "title": "INDUS｜步入古印度河文明",
+      "date": "2026-12-31T04:44:43+08:00",
+      "source": "https://x.com/ShivamVora1/status/2138375753540555227",
+      "submission": "https://astra-games.ycombinator.com/g/indus-walk-through-history-2o4",
+      "work": "https://indus.vorashivam24.chatgpt.site/",
+      "http": "200",
+      "model": "Astra Games 作者投稿；具体型号未核实",
+      "cover": "images/astra-indus-walk-through-history/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/indus-walk-through-history-2o4/card.png?v=b6f46ee1121ff9f4",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 35615,
+        "likes": 18
+      },
+      "tutorial": null,
+      "note": "用日常行为把考古资料变成空间叙事；历史准确性尚未独立验证，原作者帖未说明模型或资产管线。 原帖于上海时间 2026-12-31 04:44 发布，12月31日 FxTwitter 公共快照：原帖曝光 35615、赞 18（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    },
+    {
+      "id": "astra-mathis-s-general-store",
+      "slug": "mathis-s-general-store-2ou",
+      "board": "openai",
+      "title": "Mathis’s General Store｜三天室内场景迭代",
+      "date": "2026-12-31T09:03:33+08:00",
+      "source": "https://x.com/VisualConeArt/status/2138440889928417284",
+      "submission": "https://astra-games.ycombinator.com/g/mathis-s-general-store-2ou",
+      "work": null,
+      "http": "not_applicable",
+      "model": "GPT-6.3 Astra · Blender · 作者自述",
+      "cover": "images/astra-mathis-s-general-store/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2138440801277607936/img/WqK1Ggmoao1BEXDf.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 18,
+        "likes": 1
+      },
+      "tutorial": "https://x.com/VisualConeArt/status/2138440889928417284",
+      "note": "原帖说明三天分工：人负责设计、参考与反馈，模型负责建模及修订。视频展示阶段性效果；未发布工程或完整提示词。 原帖于上海时间 2026-12-31 09:03 发布，12月31日 FxTwitter 公共快照：原帖曝光 18、赞 1（并非影片播放量）。"
+    },
+    {
+      "id": "astra-room-for-christmas",
+      "slug": "room-for-christmas-2n8",
+      "board": "openai",
+      "title": "Room for Christmas｜雪夜电力公园",
+      "date": "2026-12-30T21:46:42+08:00",
+      "source": "https://x.com/andreasmacnik/status/2138270556151492929",
+      "submission": "https://astra-games.ycombinator.com/g/room-for-christmas-2n8",
+      "work": "https://voltplot-winterpark-lichtung-26.andreas-macnik.chatgpt.site/?lang=en",
+      "http": "200",
+      "model": "Astra · 作者自述（版本未披露）",
+      "cover": "images/astra-room-for-christmas/preview.webp",
+      "cover_source": "https://pbs.twimg.com/amplify_video_thumb/2138265081884393472/img/lDmqrQiYcOMPoTkW.jpg",
+      "metrics": {
+        "source": "FxTwitter snapshot",
+        "date": "2026-12-31",
+        "views": 30,
+        "likes": 2
+      },
+      "tutorial": null,
+      "note": "用视觉化资源约束和节庆氛围建立规则，能源系统用作游戏隐喻。作者说用Astra制作游戏与视频，未公开详细技术管线。 原帖于上海时间 2026-12-30 21:46 发布，12月31日 FxTwitter 公共快照：原帖曝光 30、赞 2（并非影片播放量）。 体验网址核查 HTTP 200；未完整试玩。"
+    }
+  ],
+  "excluded": [
+    "Meter Down original Dec19 already outside seven-day interval; exact model not individually stated.",
+    "First Light original model or author methodology insufficient; no original creator post."
+  ]
+}

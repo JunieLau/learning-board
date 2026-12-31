@@ -1,0 +1,107 @@
+{
+  "cycle": "2026-12-31-thursday",
+  "checked": "2026-12-31 Asia/Shanghai",
+  "funding_status": "四条历史资料补漏；在11月19日到12月31日六周扫描中未核得新的、完成的合格交易。FBRC 原始九个访谈范围和既有资料保持不变。",
+  "funding_additions": [
+    {
+      "id": "poletech-angel-2026",
+      "name": "珀乐互动｜AI 原创短剧与互动 IP",
+      "date": "2026-03-26 新华网披露已完成",
+      "amount": "数千万元人民币",
+      "source": "https://app.xinhuanet.com/news/article.html?articleId=20260326d8cb9b06cdde45769e59e77c27be66ab",
+      "cover": {
+        "url": "https://junielau.com/learning-board/funding/images/poletech-2026.jpg",
+        "credit": "新华网｜融资报道中的珀乐互动公司标识",
+        "href": "https://app.xinhuanet.com/news/article.html?articleId=20260326d8cb9b06cdde45769e59e77c27be66ab",
+        "fit": "contain",
+        "alt": "新华网｜融资报道中的珀乐互动公司标识",
+        "sourceUrl": "https://www.news.cn/ci/20260326/d8cb9b06cdde45769e59e77c27be66ab/20260326d8cb9b06cdde45769e59e77c27be66ab_202603266ba7c2a491f6479d84bcb6a45e76f999.jpeg"
+      }
+    },
+    {
+      "id": "yoousi-angel-2025",
+      "name": "优时映画 YOOUSI｜原创 AI 漫剧与全球发行",
+      "date": "2025-09-23 投资方确认完成",
+      "amount": "数千万元人民币",
+      "source": "https://media.qimingpian.cn/2025/09/23/35a579ccb15f375fa24eea16dfdc7e20.html",
+      "cover": {
+        "url": "https://junielau.com/learning-board/funding/images/yoousi-2025.jpg",
+        "credit": "云启资本｜融资报道配图 YOOUSI 作品组合",
+        "href": "https://media.qimingpian.cn/2025/09/23/35a579ccb15f375fa24eea16dfdc7e20.html",
+        "fit": "contain",
+        "alt": "云启资本｜融资报道配图 YOOUSI 作品组合",
+        "sourceUrl": "https://qmp.oss-cn-beijing.aliyuncs.com/newsimg/2025/09/23/781b763b0f7b7dddc766bb8db3a71cfb.jpg"
+      }
+    },
+    {
+      "id": "fairground-seed-2025",
+      "name": "Fairground Entertainment｜AI 制作与流媒体分发",
+      "date": "2025-05-15 种子轮公告",
+      "amount": "400 万美元",
+      "source": "https://www.advanced-television.com/2025/05/15/fairground-entertainment-raises-4m-in-seed-round/",
+      "cover": {
+        "url": "https://junielau.com/learning-board/funding/images/fairground-2025.jpg",
+        "credit": "Fairground｜公司官方新闻稿标识",
+        "href": "https://www.prnewswire.com/news-releases/fairground-entertainment-launches-industrys-first-ai-only-fast-channel-302839322.html",
+        "fit": "contain",
+        "alt": "Fairground｜公司官方新闻稿标识",
+        "sourceUrl": "https://mmx.prnewswire.com/media/MS1842627/Fairground-Logo.jpg?id=OA2817874"
+      }
+    },
+    {
+      "id": "wukong-tencent-2026",
+      "name": "悟空文化｜AI 原生科幻影视",
+      "date": "2026-09-02 工商变更据报 · 09-04 披露",
+      "amount": "投资对价未公开",
+      "source": "https://www.stcn.com/article/detail/4174315.html",
+      "cover": {
+        "url": "https://junielau.com/learning-board/funding/images/wukong-2026.png",
+        "sourceUrl": "https://news.cnjiwang.com/dyxw_kx/202504/W020250430479811900360.jpg",
+        "credit": "川网传媒／吉网｜《太阳坠落之时》剧照",
+        "href": "https://news.cnjiwang.com/dyxw_kx/202504/3943323.html",
+        "fit": "cover",
+        "alt": "川网传媒／吉网｜《太阳坠落之时》剧照"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "subject": "灵境万维",
+      "reason": "2025-07-08 天使轮数千万元，柏睿、零以投资；公司与投资方原文可以核实，但本轮未拿到可验证且可保存的官方配图/原片静帧，留待补图。",
+      "source": "https://www.36kr.com/p/3370079564187657"
+    },
+    {
+      "subject": "Korai Flix",
+      "reason": "已签SPAC并购协议，仍未核到交割；35亿美元为股份对价，不是已完成融资。",
+      "source": "https://www.sec.gov/Archives/edgar/data/2085485/000149315226047836/form8-k.htm"
+    },
+    {
+      "subject": "钧和影视",
+      "reason": "300万元天使轮为拟募资目标，未完成。",
+      "source": "https://eu.36kr.com/zh/p/4062111099917440"
+    },
+    {
+      "subject": "Storyshort",
+      "reason": "拟募集100万欧元且主体为当地真人短剧，不列为AI内容已完成融资。",
+      "source": "https://www.c21media.net/news/storyshort-targets-french-language-vertical-content-with-new-1-1m-funding-round/"
+    },
+    {
+      "subject": "ANIPLUS",
+      "reason": "与15家公司签署AI动画制作谅解备忘录，非公司融资。",
+      "source": "https://biz.chosun.com/en/en-it/2026/12/18/N24QYGHKBZA4DNJRZHT6YKKIWI/"
+    },
+    {
+      "subject": "Wonder",
+      "reason": "12月报道累计约1500万美元，与现有旧轮披露一致，Vice及Belly制作合作并非新一轮。",
+      "source": "https://www.cityam.com/ex-uber-and-elevenlabs-duo-build-disrupor-london-ai-film-studio/"
+    },
+    {
+      "subject": "Gamehaus / Press4",
+      "reason": "既有条目已正确区分成交对价及2026年Form C-AR修订金额，未改写。"
+    },
+    {
+      "subject": "Fly Media、No Camera Films、LOCUS、StoReel、星迹互动、Inevitable、KaKa Creation、Mateo AI Studio、Primordial Soup、Promise Disney Accelerator",
+      "reason": "已有同主体或同轮次资料，未发现需新增/更正的证据。"
+    }
+  ]
+}
