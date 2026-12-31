@@ -1,0 +1,40 @@
+{
+  "cycle": "2026-12-31-thursday",
+  "date": "2026-12-31",
+  "board": "gsplat",
+  "model_checks": {
+    "gsplat": "Mundus Dev/Pro, Hy World 3, LichtFeld Studio 0.5.5, QuickZeck 1.3.5 and XGRIDS/Spirula releases checked; no unified model version for 3DGS.",
+    "pico": "PICO Space Pro, PICO CLI latest docs and Vibe Lab release workflow checked; no verified new candidate, existing Alice Garden making-of present.",
+    "seedance": "PICO official Space Pro platform and Seedance Space (based on Seedance 2.5); no verified newly available immersive film, Mayday geography already corrected."
+  },
+  "sources": [
+    "https://github.com/ajtaji/PureMetal-N64-Demo-Cartridges/tree/main/GaussSplats",
+    "https://github.com/speridlabs/mundus-dev",
+    "https://www.xgrids.com/intl/blogs/case-studies/biggest-gaussian-splatting-town-tv-documentary",
+    "https://radiancefields.com/spatial-film-brings-gaussian-splat-playscape-to-meta-quest",
+    "https://toppinappi.gumroad.com/l/quickzeck3dgs",
+    "https://3d-models.hunyuan.tencent.com/world/world3_0/v1/embed.html?lang=en",
+    "https://radiancefields.com/",
+    "https://news.splatman.net/archive/",
+    "https://developer.picoxr.com/document/pico-cli/",
+    "https://developer.picoxr.com/document/pico-cli/release-to-vibe-lab/",
+    "https://www.picoxr.com/cn/products/pico-space-pro/",
+    "https://pico-space-program.devpost.com/project-gallery",
+    "https://news.nweon.com/144691",
+    "https://deovr.com/channel/mineyan1964-jpn"
+  ],
+  "accepted": [
+    "gsplat-n64-gausssplats",
+    "gsplat-mundus-dev",
+    "gsplat-xgrids-minning",
+    "gsplat-spatial-film-playscape",
+    "gsplat-quickzeck-135",
+    "gsplat-hy-world-3"
+  ],
+  "excluded": [
+    "PICO Christmas contest press info: no particular qualifying named demonstrable new work verified; Devpost competition still ongoing.",
+    "DeoVR Osaka 360-vlog found; not selected because no substantial film method or narrative demonstrated.",
+    "Blender Idol product page references November promotion, not established as recently published; not included.",
+    "Spirula generic release is not a distinct creative case; existing record to revisit if substantive case appears."
+  ]
+}
