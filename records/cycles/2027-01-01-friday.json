@@ -1,0 +1,128 @@
+{
+  "cycle": "2027-01-01-friday",
+  "checked": "2027-01-01 Asia/Shanghai",
+  "model_check": {
+    "status": "GPT-6.3 Astra public flagship; GPT-Ada Voyager restricted preview; GPT-Image-2.6 Sunburst/Flare listed. No new independently verified Ada work.",
+    "sources": [
+      "https://developers.openai.com/api/docs/models",
+      "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "https://openai.com/index/voyager/",
+      "https://openai.com/index/animating-worlds/",
+      "https://openai.com/index/next-generation-game-development/"
+    ]
+  },
+  "cards": [
+    {
+      "id": "astra-no-one-here",
+      "title": "《此處無人》｜讓雲霧真正像外星塵埃",
+      "date": "2026-12-31T10:02:27+08:00",
+      "source": "https://astra-games.ycombinator.com/g/no-one-here-2oz",
+      "work": "https://astra-games.ycombinator.com/g/no-one-here-2oz",
+      "cover": "images/astra-no-one-here/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/no-one-here-2oz",
+      "model": "GPT-6.3 Astra · Codex · Metal / CUDA（作者自述）",
+      "metrics": "1月1日核查参赛站内赞数 41，非视频播放量。",
+      "tutorial": "https://astra-games.ycombinator.com/g/no-one-here-2oz",
+      "prompt_status": "not verified original",
+      "notes": "作者称4K/24fps共3060帧；先在Mac写Metal体积渲染器，再移植CUDA并比较同一帧，最后用分割画面表现两种紧迫感。仅发布制作说明和凝练译写指令，非完整原词。"
+    },
+    {
+      "id": "astra-memory-of-wind",
+      "title": "風之記憶｜用羽翼遮住跨時代剪點",
+      "date": "2026-12-30",
+      "source": "https://astra-games.ycombinator.com/g/memory-of-the-wind-2o8",
+      "work": "https://wind.maepace.com/",
+      "cover": "images/astra-memory-of-wind/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/memory-of-the-wind-2o8",
+      "model": "Astra · Codex · Blender / C++ / Python · ImageGen / Wan 2.2（作者自述）",
+      "metrics": "1月1日核查参赛站内赞数 52，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://wind.maepace.com/",
+      "prompt_status": "not verified original",
+      "notes": "作者把0.52秒的转场藏在翼部遮挡，开头43mm和东京66mm共享一个Blender角色；项目页展示32帧及双机位研究。ImageGen及Wan 2.2也参与，不能归为纯代码单模型成果。公开brief为回顾重构。"
+    },
+    {
+      "id": "astra-azra-frames",
+      "title": "AZRA｜走進定格動畫師的工作台",
+      "date": "2026-12-30T11:13:17+08:00",
+      "source": "https://astra-games.ycombinator.com/g/azra-a-universe-between-frames-2kc",
+      "work": "https://gowtham0992.github.io/azra/",
+      "cover": "images/astra-azra-frames/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/azra-a-universe-between-frames-2kc",
+      "model": "Codex · Three.js · Blender · Tripo（参赛作者自述；具体型号未单列）",
+      "metrics": "1月1日核查参赛站内赞数 79，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://github.com/gowtham0992/azra/blob/main/prompts/creative-process.md",
+      "prompt_status": "not verified original",
+      "notes": "作者将码头与工作台放在同一3D场景；头发、围巾与鸟翼分别控制，报告采样1744个姿态查碰撞。保留玩家能重拍一镜的方式。公开仓库有制作brief，未确认逐字原始会话。"
+    },
+    {
+      "id": "astra-inkrush",
+      "title": "INKRUSH!｜把漫畫格變成可玩的道路",
+      "date": "2026-12-30T13:22:13+08:00",
+      "source": "https://astra-games.ycombinator.com/g/inkrush-2kn",
+      "work": "https://gowtham0992.github.io/inkrush/",
+      "cover": "images/astra-inkrush/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/inkrush-2kn",
+      "model": "Codex · Three.js · ImageGen · Tripo / Blender（作者自述；具体型号未单列）",
+      "metrics": "1月1日核查参赛站内赞数 79，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://github.com/gowtham0992/inkrush",
+      "prompt_status": "not verified original",
+      "notes": "道路和轮胎共享曲线，因此纸张折叠会改变跳跃；回放保存定时输入以重建行驶。资产含生成参考图和Tripo，非仅代码建模。公开提示词未注明为逐字原文。"
+    },
+    {
+      "id": "astra-valley-flight",
+      "title": "Valley Flight｜只在無人機附近計算水面",
+      "date": "2026-12-29",
+      "source": "https://astra-games.ycombinator.com/g/valley-flight-2in",
+      "work": "https://tsetsugekka.github.io/valley-flight/",
+      "cover": "images/astra-valley-flight/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/valley-flight-2in",
+      "model": "Codex · Three.js / WebGL 2 · GLSL（作者自述；具体型号未单列）",
+      "metrics": "1月1日核查参赛站内赞数 48，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://github.com/tsetsugekka/valley-flight",
+      "prompt_status": "not verified original",
+      "notes": "作者描述330米飞行廊道，森林实例化；用流向图营造远处水流，只在无人机附近7×7米做PIC/FLIP模拟。偏光镜会改变水底可见性及照片命名。指令为作者整理译文，而非原词。"
+    },
+    {
+      "id": "astra-plandl",
+      "title": "PlanDL｜從平面圖長出可漫遊的房屋",
+      "date": "2026-12-28T02:10:56+08:00",
+      "source": "https://astra-games.ycombinator.com/g/plandl-astra-26e",
+      "work": "https://plandl.org/astra/?demo=build&style=Art+Deco",
+      "cover": "images/astra-plandl/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/plandl-astra-26e",
+      "model": "GPT-6.3 Astra · Codex · PlanDL（作者自述）",
+      "metrics": "1月1日核查参赛站内赞数 39，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://github.com/plandl/astra",
+      "prompt_status": "original excerpt",
+      "notes": "保留PlanDL编译器，由Astra另建渲染器；原有Basic与Astra可同位对照。作者预建10套房屋各8种朝向，检查导览和动线。公开原始会话首句与后续重混词分列。"
+    },
+    {
+      "id": "astra-xisha-tomb",
+      "title": "《盜墓筆記》西沙海底墓｜十六處可探索空間",
+      "date": "2026-12-30T10:02:31+08:00",
+      "source": "https://astra-games.ycombinator.com/g/daomu-biji-the-underwater-tomb-of-xisha-2uv",
+      "work": "https://brain699.github.io/xisha-haidimu/",
+      "cover": "images/astra-xisha-tomb/preview.webp",
+      "cover_source": "https://astra-games.ycombinator.com/g/daomu-biji-the-underwater-tomb-of-xisha-2uv",
+      "model": "GPT-6.3 Astra · Codex · Blender / Three.js（作者自述）",
+      "metrics": "1月1日核查参赛站内赞数 5，非视频播放量。作品入口HTTP 200，未完整试玩。",
+      "tutorial": "https://github.com/Brain699/xisha-haidimu",
+      "prompt_status": "not verified original",
+      "notes": "作者称结合Blender建模和Three.js实时渲染，共16个地点；可研究多房间动线、潮湿材质与声音的空间线索。提交页为同人制作，不是小说官方游戏；brief为回顾重构。"
+    },
+    {
+      "id": "astra-moe-rocket",
+      "title": "火箭與動態字卡｜先預演，再讓影片模型出畫",
+      "date": "2026-12-28",
+      "source": "https://www.youtube.com/watch?v=tIM6olO14jI",
+      "work": "https://www.youtube.com/watch?v=tIM6olO14jI",
+      "cover": "images/astra-moe-rocket/preview.webp",
+      "cover_source": "https://i.ytimg.com/vi/tIM6olO14jI/hqdefault.jpg",
+      "model": "GPT-6.3 Astra · Codex · Blender · Arcads MCP / HappyWan（作者自述）",
+      "metrics": "YouTube 索引于1月1日查得62次观看、1赞；不代表实时数值。",
+      "tutorial": "https://www.youtube.com/watch?v=tIM6olO14jI",
+      "prompt_status": "not verified original",
+      "notes": "视频教学展示连接Arcads MCP、Astra搭建和渲染、生成前比较方案、文字追踪和镜头遮挡。作者报告Blender约19分钟、夜景约1100 Arcads积分，为单次自述非定价；视频由Arcads赞助，可能含佣金。"
+    }
+  ]
+}
