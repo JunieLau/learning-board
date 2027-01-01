@@ -6,7 +6,7 @@
   const tabs = [...document.querySelectorAll('[data-tab]')];
   let current = '';
   const prefKey = 'learning-web-study-v1';
-  const cycles = {"openai":"2026-12-31-thursday","claude":"2026-12-31-thursday","gemini":"2026-12-31-thursday","gsplat":"2026-12-31-thursday","pico":"2026-12-19-saturday","seedance":"2026-12-26-saturday","ai-safety":"2026-12-31-thursday"};
+  const cycles = {"openai":"2027-01-01-friday","claude":"2026-12-31-thursday","gemini":"2026-12-31-thursday","gsplat":"2026-12-31-thursday","pico":"2026-12-19-saturday","seedance":"2026-12-26-saturday","ai-safety":"2026-12-31-thursday"};
   const read = key => {
     try { return JSON.parse(localStorage.getItem(key)) || null; }
     catch (_) { return null; }
